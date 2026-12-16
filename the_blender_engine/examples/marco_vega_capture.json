@@ -1,8 +1,0 @@
-{
-  "capture_id": "CAP-01",
-  "asset_name": "Marco Vega 3D Model",
-  "asset_slug": "marco_vega",
-  "asset_type": "character",
-  "source_model_path": "the_character_engine/marco_vega/3d/marco_vega.glb",
-  "output_dir": "the_character_engine/marco_vega/pics/blender_captures"
-}

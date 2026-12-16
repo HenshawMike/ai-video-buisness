@@ -1,0 +1,18 @@
+{
+  "shot_id": "SHOT_05",
+  "start_s": 40.0,
+  "end_s": 50.0,
+  "duration_s": 10.0,
+  "shot_purpose": "Dave escalates — proposes the table spending confession",
+  "environment_slug": "the_barister_interior",
+  "environment_plate": "the_environment_asset/the_barister_interior/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Dave",
+    "Bonny",
+    "King"
+  ],
+  "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium shot centered on Dave slapping the table excitedly. Lighting: Warm amber glow from overhead fan. Characters on screen: Dave, Bonny, King. Props: round wooden table, bottles. Physical animation (anticipation, action, follow-through): Dave claps both hands together and leans over the center of the table; King smiles approvingly and sits upright like a committee chairman.. Object & environment physics: Bottles rattle faintly on the wood from Dave's light palm slap.. Acting/dialogue beat: Dave (mischievous energy): \"Wait! Everybody confess the dumbest money you spent this month!\" | King (delighted chairman tone): \"Now we're talking. Chike, you're first.\". Audio/SFX cue: light palm slap on wooden table; bottles clinking slightly.",
+  "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium shot centered on Dave slapping the table excitedly. Characters: Dave, Bonny, King. Moment: Dave claps both hands together and leans over the center of the table; King smiles approvingly and sits upright like a committee chairman.. Lighting: Warm amber glow from overhead fan.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

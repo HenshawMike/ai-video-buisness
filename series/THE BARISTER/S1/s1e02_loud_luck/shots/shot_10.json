@@ -1,0 +1,20 @@
+{
+  "shot_id": "SHOT_10",
+  "start_s": 90.0,
+  "end_s": 100.0,
+  "duration_s": 10.0,
+  "shot_purpose": "Warm group laugh & signature bar closer",
+  "environment_slug": "the_barister_interior",
+  "environment_plate": "the_environment_asset/the_barister_interior/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "King",
+    "Chike",
+    "Dave",
+    "Bonny",
+    "Iva"
+  ],
+  "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Wide group shot of all five friends laughing under the spinning brass ceiling fan and THE BARISTER header. Lighting: Warm nostalgic amber evening glow. Characters on screen: King, Chike, Dave, Bonny, Iva. Props: unbranded bottles, round wooden table. Physical animation (anticipation, action, follow-through): Chike slides Dave's chilled malt bottle gently back toward him; King smirks and raises his glass; everyone laughs together as the ceiling fan sweeps overhead.. Object & environment physics: Bottle glides smoothly across wood; warm Highlife guitar enters.. Acting/dialogue beat: Chike (dry affectionate deadpan): \"Drink your malt, billionaire.\" | King (warm amused toast): \"To surviving our own bright ideas.\". Audio/SFX cue: warm group laughter; five bottles clinking; Highlife acoustic guitar outro.",
+  "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Wide group shot of all five friends laughing under the spinning brass ceiling fan and THE BARISTER header. Characters: King, Chike, Dave, Bonny, Iva. Moment: Chike slides Dave's chilled malt bottle gently back toward him; King smirks and raises his glass; everyone laughs together as the ceiling fan sweeps overhead.. Lighting: Warm nostalgic amber evening glow.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "fade_to_black"
+}

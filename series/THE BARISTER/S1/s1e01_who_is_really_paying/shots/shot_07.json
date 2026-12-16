@@ -1,0 +1,18 @@
+{
+  "shot_id": "SHOT_07",
+  "start_s": 60.0,
+  "end_s": 70.0,
+  "duration_s": 10.0,
+  "shot_purpose": "Bonny exposes Dave's weekend betting slips (paying for a dream)",
+  "environment_slug": "the_barister_interior",
+  "environment_plate": "the_environment_asset/the_barister_interior/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Dave",
+    "Bonny",
+    "Iva"
+  ],
+  "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Quick two-shot from Bonny pointing calmly toward Dave's glowing phone. Lighting: Cool phone glow against warm bar amber. Characters on screen: Dave, Bonny, Iva. Props: Dave's smartphone. Physical animation (anticipation, action, follow-through): Dave laughs at Chike — then freezes mid-laugh as Bonny points at his phone; Dave quickly flips his phone face-down defensively.. Object & environment physics: Phone thuds flat onto the wooden tabletop.. Acting/dialogue beat: Bonny (surgical, playful call-out): \"Don't laugh, Dave. How much went to weekend football tickets?\" | Dave (defensive fast Lagos Pidgin): \"Fifteen k is investment! One good weekend and I'm out of this bracket!\". Audio/SFX cue: phone flipped face-down on table.",
+  "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Quick two-shot from Bonny pointing calmly toward Dave's glowing phone. Characters: Dave, Bonny, Iva. Moment: Dave laughs at Chike — then freezes mid-laugh as Bonny points at his phone; Dave quickly flips his phone face-down defensively.. Lighting: Cool phone glow against warm bar amber.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "prop_id": "PR-02",
+    "name": "Bar Counter and 3-Door Glass Fridge",
+    "slug": "bar_counter_and_fridge",
+    "category": "bar_equipment",
+    "era_variant": "mid_2003_2004",
+    "notes": "Hero bar counter + under-counter 3-door black glass beverage refrigerator + blank retro bottles for THE BARISTER."
+  },
+  "safety_and_rights": {
+    "commercial_use": true,
+    "logo_policy": "blank"
+  },
+  "description": "Warm worn wooden bar counter with an under-counter 3-door black-framed glass beverage refrigerator glowing softly inside, stocked with blank unbranded green, amber, and clear glass bottles, drinking tumblers, metal shaker, and backlit wooden wall bottle shelves.",
+  "palette": {
+    "primary": "#6B3E22",
+    "secondary": "#1A1B1E",
+    "accent": "#E2A244"
+  }
+}

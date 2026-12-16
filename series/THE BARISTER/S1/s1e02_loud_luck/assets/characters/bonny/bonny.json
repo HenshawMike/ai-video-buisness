@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "character_id": "TB-04",
+    "name": "Bonny",
+    "role": "outspoken challenger and unconventional thinker (THE BARISTER)",
+    "genre_flavor": "conversational drama",
+    "era_variant": "mid_2003_2004",
+    "notes": "Permanent cast member #4 of THE BARISTER. Original fictional Nigerian PS2 character; all brand logos removed."
+  },
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "is_adult": true,
+    "commercial_use": true,
+    "logo_policy": "blank"
+  },
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "16:9"
+  },
+  "identity": {
+    "age_range": "26-30",
+    "sex_presentation": "woman",
+    "height_cm": 172,
+    "build": "poised confident athletic-slim",
+    "posture": "self-assured upright relaxed stance"
+  },
+  "body": {
+    "shoulder_width": "medium poised",
+    "torso": "structured confident proportions",
+    "arms": "graceful proportional low-poly arms",
+    "legs": "proportional tapered legs",
+    "neck": "slender upright neck"
+  },
+  "skin": {
+    "monk_scale": 9,
+    "fitzpatrick": "VI",
+    "undertone": "warm",
+    "tone_description": "deep rich mahogany Nigerian skin",
+    "hex_base": "#4F2D1E",
+    "hex_shadow": "#2E180F",
+    "hex_highlight": "#714632",
+    "marks": []
+  },
+  "face": {
+    "likeness": { "mode": "none_original_design" },
+    "shape": "striking sculpted oval with high cheekbones and strong calm presence",
+    "brows": { "shape": "clean sculpted natural", "thickness": "medium", "color_hex": "#121010" },
+    "eyes": { "size": "deep expressive direct eyes", "color_hex": "#18100C" },
+    "nose": "sculpted natural nose with tiny subtle nose stud",
+    "mouth": { "lips": "full", "resting": "cool composed unbothered expression" },
+    "jaw_chin": "clean confident jawline",
+    "facial_hair": "none",
+    "glasses": "none"
+  },
+  "hair": {
+    "texture_type": "4C",
+    "style": "voluminous dark natural curly afro with face-framing bangs",
+    "length": "medium-full chin-grazing volume",
+    "color_hex": "#121010",
+    "construction": "solid_sculpted_chunk",
+    "hairline": "covered by sculpted curly bangs"
+  },
+  "clothing": {
+    "layers": [
+      {
+        "slot": "top",
+        "garment": "rich chocolate-brown textured sherpa-style lapel jacket worn open over a blank matte black mock-neck top",
+        "color_hex": "#5C3422",
+        "material_look": "matte textured fleece over matte cotton",
+        "fit": "stylish structured relaxed fit",
+        "ps2_translation": "painted_on_texture"
+      },
+      {
+        "slot": "bottom",
+        "garment": "tailored dark black straight trousers",
+        "color_hex": "#161618",
+        "material_look": "matte woven crepe",
+        "fit": "tailored straight",
+        "ps2_translation": "painted_on_texture"
+      }
+    ]
+  },
+  "footwear": {
+    "type": "chunky matte black low-heel ankle boots",
+    "color_hex": "#18181A",
+    "sole": "block low-poly heel"
+  },
+  "accessories": [
+    {
+      "item": "large chunky matte gold hoop earrings",
+      "color_hex": "#C5A049",
+      "placement": "both ears",
+      "ps2_translation": "separate_mesh"
+    },
+    {
+      "item": "tiny silver nose stud",
+      "color_hex": "#D8DCE0",
+      "placement": "right nostril",
+      "ps2_translation": "painted_on_texture"
+    }
+  ],
+  "palette": {
+    "primary": "#5C3422",
+    "secondary": "#161618",
+    "accent": "#C5A049",
+    "outline": "#121010"
+  },
+  "voice_personality": {
+    "voice": "Kore — clear rich alto, crisp authoritative cosmopolitan Nigerian English",
+    "temperament": "direct, independent, sharp-witted, impatient with weak logic",
+    "backstory_one_line": "Self-made retail and supply entrepreneur who built her business from scratch and never lets weak reasoning slide."
+  },
+  "scene": {
+    "location": "THE BARISTER Nigerian neighbourhood bar",
+    "time_of_day": "evening",
+    "ui_overlay": []
+  },
+  "consistency": {
+    "identity_lock_tokens": [
+      "TB-04 Bonny",
+      "voluminous dark curly afro with bangs and large chunky gold hoop earrings",
+      "chocolate-brown textured lapel jacket over blank black mock-neck top",
+      "deep rich mahogany skin, poised confident posture"
+    ]
+  }
+}

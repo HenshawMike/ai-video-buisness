@@ -1,0 +1,17 @@
+{
+  "shot_id": "SHOT_02",
+  "start_s": 10.0,
+  "end_s": 20.0,
+  "duration_s": 10.0,
+  "shot_purpose": "Chike's deadpan reaction & King enters professor mode",
+  "environment_slug": "the_barister_interior",
+  "environment_plate": "the_environment_asset/the_barister_interior/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Chike",
+    "King"
+  ],
+  "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium two-shot of Chike and King reacting side-by-side. Lighting: Warm amber glow from backlit bar shelves behind them. Characters on screen: Chike, King. Props: unbranded bottle, King's clear glasses. Physical animation (anticipation, action, follow-through): Chike takes a slow calm sip and glances at Dave; King adjusts his clear glasses and leans back with poised authority.. Object & environment physics: Glass bottle clinks softly onto the wood.. Acting/dialogue beat: Chike (completely flat deadpan): \"And where will you sleep next month? Inside his comment section?\" | King (analytical, smooth): \"Dave, did he mention his uncle's connections or the ten thousand who lost?\". Audio/SFX cue: bottle set down; light chuckle from Bonny.",
+  "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium two-shot of Chike and King reacting side-by-side. Characters: Chike, King. Moment: Chike takes a slow calm sip and glances at Dave; King adjusts his clear glasses and leans back with poised authority.. Lighting: Warm amber glow from backlit bar shelves behind them.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

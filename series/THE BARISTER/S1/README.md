@@ -1,20 +1,15 @@
 # THE BARISTER — Season 1 (`S1`)
 
-Every Season 1 episode compiled with `"series_folder": "THE BARISTER"` and `"season": "S1"` in `the_script_engine/` is automatically exported here as a **100% self-contained episode folder**:
+Every Season 1 episode compiled with `"series_folder": "THE BARISTER"` and `"season": "S1"` in `the_script_engine/` is automatically exported here as a **100% self-contained episode folder** (including all bundled character sheets, environment plates, prop sheets, compiled 10s shots, audio manifests, and final upload folder).
 
-```text
-S1/
-└── ep_01_<slug>/
-    ├── README.md                    # Episode upload packet & dynamic asset checklist
-    ├── recommended_assets.json      # Dynamic Ready vs. Missing asset report
-    ├── assets/                      # ALL studio assets needed for this episode (auto-bundled!)
-    │   ├── characters/              # Turnaround sheets + JSONs for characters in this ep
-    │   ├── environments/            # Establishing shots + JSONs for sets in this ep
-    │   ├── props/                   # Hero prop sheets + JSONs for props in this ep
-    │   └── motions/                 # Motion specs linked to this ep
-    ├── shots/                       # shot_01.json .. shot_N.json + all_shots.json
-    ├── audio/                       # voice_batch_manifest.json + generated TTS WAVs
-    └── final_upload/                # Final stitched MP4 ready for TikTok / Reels / YouTube
-```
+## Season 1 Episodes (Psychology of Money Arc)
 
-*Awaiting Season 1 Episode 1!*
+### 1. **[S1E01 — Who Is Really Paying?](s1e01_who_is_really_paying/README.md)**
+- **Runtime & Format:** `100s` (`10 × 10s` Google AI Studio shots) · `16:9` · `30 fps` · Clean Cinematic Frame (Zero Game HUD)
+- **Hook:** Chike offers King one bottle of beer → King turns it into an absurdly serious financial interrogation until Dave forces the whole table to confess their worst spending habits of the month.
+- **Bundled Assets:** `s1e01_who_is_really_paying/assets/` (all 5 cast sheets + bar interior plate + 2 hero prop sheets) · `shots/` (10 shot JSONs) · `audio/` (22 voice lines) · `final_upload/`
+
+### 2. **[S1E02 — Loud Luck](s1e02_loud_luck/README.md)**
+- **Runtime & Format:** `100s` (`10 × 10s` Google AI Studio shots) · `16:9` · `30 fps` · Clean Cinematic Frame (Zero Game HUD)
+- **Hook:** Dave shows a viral 22-year-old "overnight SUV" video and announces he's putting his rent money in → sparking a sharp five-way bar clash on luck, connections, Nigerian systemic risk, and Iva exposing the scam in one glance.
+- **Bundled Assets:** `s1e02_loud_luck/assets/` (all 5 cast sheets + bar interior plate + 2 hero prop sheets) · `shots/` (10 shot JSONs) · `audio/` (19 voice lines) · `final_upload/`

@@ -1,0 +1,17 @@
+{
+  "shot_id": "SHOT_04",
+  "start_s": 30.0,
+  "end_s": 40.0,
+  "duration_s": 10.0,
+  "shot_purpose": "Dave defends 'being bold' vs. playing it safe",
+  "environment_slug": "the_barister_interior",
+  "environment_plate": "the_environment_asset/the_barister_interior/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Dave",
+    "Bonny"
+  ],
+  "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium close-up on Dave gesturing broadly with both forearms. Lighting: Warm amber overhead fan light. Characters on screen: Dave, Bonny. Props: Dave's smartphone. Physical animation (anticipation, action, follow-through): Dave throws both hands wide in classic Lagos bar emphasis, leaning excitedly toward Bonny and Chike.. Object & environment physics: Wired earphones bounce slightly against his plaid shirt.. Acting/dialogue beat: Dave (passionate, persuasive): \"Exactly! If it works, you're a genius. Everybody big took one crazy risk!\" | Bonny (cool, grounded): \"Only if losing doesn't wipe you out for five years, Dave.\". Audio/SFX cue: hand clap emphasis.",
+  "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium close-up on Dave gesturing broadly with both forearms. Characters: Dave, Bonny. Moment: Dave throws both hands wide in classic Lagos bar emphasis, leaning excitedly toward Bonny and Chike.. Lighting: Warm amber overhead fan light.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

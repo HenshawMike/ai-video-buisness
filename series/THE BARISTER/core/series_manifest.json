@@ -3,8 +3,8 @@
   "series_rank": 1,
   "series_id": "SER-01",
   "series_name": "THE BARISTER",
-  "slug": "01_the_barister",
-  "status": "AWAITING_ENVIRONMENTS_AND_PROPS_BEFORE_EP01",
+  "slug": "THE BARISTER",
+  "status": "SEASON_1_IN_PRODUCTION",
   "visual_identity": "PlayStation 2-era (2000-2006) 3D animation — clean cinematic frame (zero health bars, zero game HUD)",
   "cultural_identity": "Nigerian",
   "core_cast_size": 5,
@@ -12,7 +12,7 @@
     "men": 3,
     "women": 2
   },
-  "episodes_created": 0,
+  "episodes_created": 2,
   "required_assets_before_ep01": {
     "characters": [
       {
