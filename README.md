@@ -81,11 +81,12 @@ Every character is defined once in a structured JSON spec and compiled into cons
         └── the_shortcut.compiled.json
 └── series/                            # Flagship series & auto-exported upload packets
     ├── README.md
-    ├── 01_the_barister/               # SERIES #1 (LOCKED) — THE BARISTER (5-cast Nigerian PS2 series, awaiting assets & EP-01)
-    │   ├── README.md                  # Pre-EP01 asset readiness dashboard
-    │   ├── SERIES_BIBLE.md            # Complete 14-deliverable Master Foundation Bible (3M / 2F)
-    │   └── series_manifest.json       # Machine-readable Series #1 lock & asset tracker
-    └── ep_01_the_shortcut/
+    ├── THE BARISTER/                  # SERIES #1 (LOCKED) — Nigerian PS2 conversational series
+    │   ├── README.md                  # Show hub
+    │   ├── core/                      # Permanent Bibles (SERIES, CHARACTER, ENVIRONMENT_AND_PROP) & manifest
+    │   └── S1/                        # Season 1 episodes (auto-bundles all required assets, shots, audio & final MP4 per ep)
+    └── 9JA/
+        └── ep_01_the_shortcut/        # Standalone 60s Nigerian PS2 episode packet
         ├── README.md
         ├── recommended_assets.json    # Dynamic Ready vs. Missing asset checklist per episode
         ├── shots/                     # shot_01.json .. shot_12.json + all_shots.json

@@ -14,6 +14,7 @@ import copy
 import json
 import os
 import re
+import shutil
 import sys
 
 CORE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -738,16 +739,85 @@ def compile_script(input_path, strict_refs=False, write_output=True):
 
         compiled["output_dir"] = os.path.relpath(ep_dir, STUDIO_ROOT)
 
-        # Auto-export compiled shots & upload packet to studio-level series/ folder
+        # Auto-export compiled shots, bundled assets & upload packet to studio-level series/ folder
         if shot_prompts:
             ep_tag = f"{slugify(spec['episode_id'])}_{spec['slug']}"
-            series_ep_dir = os.path.join(SERIES_ROOT, ep_tag)
+            s_folder = str(spec.get("series_folder", "")).strip()
+            s_season = str(spec.get("season", "")).strip()
+            if s_folder and s_season:
+                series_ep_dir = os.path.join(SERIES_ROOT, s_folder, s_season, ep_tag)
+            elif s_folder:
+                series_ep_dir = os.path.join(SERIES_ROOT, s_folder, ep_tag)
+            else:
+                series_ep_dir = os.path.join(SERIES_ROOT, ep_tag)
+
             shots_dir = os.path.join(series_ep_dir, "shots")
             audio_dir = os.path.join(series_ep_dir, "audio")
             upload_dir = os.path.join(series_ep_dir, "final_upload")
+            assets_dir = os.path.join(series_ep_dir, "assets")
             os.makedirs(shots_dir, exist_ok=True)
             os.makedirs(audio_dir, exist_ok=True)
             os.makedirs(upload_dir, exist_ok=True)
+            os.makedirs(os.path.join(assets_dir, "characters"), exist_ok=True)
+            os.makedirs(os.path.join(assets_dir, "environments"), exist_ok=True)
+            os.makedirs(os.path.join(assets_dir, "props"), exist_ok=True)
+            os.makedirs(os.path.join(assets_dir, "motions"), exist_ok=True)
+
+            # Bundle all ready studio assets needed for this episode directly into assets/
+            bundled_files = []
+            for cslug, cinfo in resolved_assets["characters"].items():
+                if cinfo.get("found"):
+                    c_dst = os.path.join(assets_dir, "characters", cslug)
+                    os.makedirs(c_dst, exist_ok=True)
+                    src_j = os.path.join(STUDIO_ROOT, cinfo["json_path"])
+                    if os.path.isfile(src_j):
+                        shutil.copy2(src_j, os.path.join(c_dst, os.path.basename(src_j)))
+                        bundled_files.append(os.path.relpath(os.path.join(c_dst, os.path.basename(src_j)), series_ep_dir))
+                    for spath in cinfo.get("sheets", []):
+                        src_img = os.path.join(STUDIO_ROOT, spath)
+                        if os.path.isfile(src_img):
+                            shutil.copy2(src_img, os.path.join(c_dst, os.path.basename(src_img)))
+                            bundled_files.append(os.path.relpath(os.path.join(c_dst, os.path.basename(src_img)), series_ep_dir))
+
+            for eslug, einfo in resolved_assets["environments"].items():
+                if einfo.get("found"):
+                    e_dst = os.path.join(assets_dir, "environments", eslug)
+                    os.makedirs(e_dst, exist_ok=True)
+                    src_j = os.path.join(STUDIO_ROOT, einfo["json_path"])
+                    if os.path.isfile(src_j):
+                        shutil.copy2(src_j, os.path.join(e_dst, os.path.basename(src_j)))
+                        bundled_files.append(os.path.relpath(os.path.join(e_dst, os.path.basename(src_j)), series_ep_dir))
+                    if einfo.get("establishing_shot"):
+                        src_img = os.path.join(STUDIO_ROOT, einfo["establishing_shot"])
+                        if os.path.isfile(src_img):
+                            shutil.copy2(src_img, os.path.join(e_dst, os.path.basename(src_img)))
+                            bundled_files.append(os.path.relpath(os.path.join(e_dst, os.path.basename(src_img)), series_ep_dir))
+
+            for pslug, pinfo in resolved_assets["props"].items():
+                if pinfo.get("found"):
+                    p_dst = os.path.join(assets_dir, "props", pslug)
+                    os.makedirs(p_dst, exist_ok=True)
+                    src_j = os.path.join(STUDIO_ROOT, pinfo["json_path"])
+                    if os.path.isfile(src_j):
+                        shutil.copy2(src_j, os.path.join(p_dst, os.path.basename(src_j)))
+                        bundled_files.append(os.path.relpath(os.path.join(p_dst, os.path.basename(src_j)), series_ep_dir))
+                    pics_dir = os.path.join(PROP_ENGINE_ROOT, pslug, "pics")
+                    if os.path.isdir(pics_dir):
+                        for pf in sorted(os.listdir(pics_dir)):
+                            if pf.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+                                shutil.copy2(os.path.join(pics_dir, pf), os.path.join(p_dst, pf))
+                                bundled_files.append(os.path.relpath(os.path.join(p_dst, pf), series_ep_dir))
+
+            for mslug, minfo in resolved_assets["motions"].items():
+                if minfo.get("found"):
+                    m_dst = os.path.join(assets_dir, "motions", mslug)
+                    os.makedirs(m_dst, exist_ok=True)
+                    src_j = os.path.join(STUDIO_ROOT, minfo["json_path"])
+                    if os.path.isfile(src_j):
+                        shutil.copy2(src_j, os.path.join(m_dst, os.path.basename(src_j)))
+                        bundled_files.append(os.path.relpath(os.path.join(m_dst, os.path.basename(src_j)), series_ep_dir))
+
+            compiled["bundled_assets_count"] = len(bundled_files)
 
             for sp in shot_prompts:
                 shot_file = os.path.join(shots_dir, f"{sp['shot_id'].lower()}.json")
