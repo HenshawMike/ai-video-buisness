@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "S1E01_SH05",
+  "episode_id": "S1E01",
+  "title": "The Chaos Escalation",
+  "duration_seconds": 10,
+  "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
+  "camera_perspective": {
+    "mode": "ots_to_whip_pan",
+    "observer": "AH-02_Maya_to_table_pan",
+    "targets_in_frame": ["AH-01_Cole", "AH-03_Leo"],
+    "axis_side": "aisle_side_180_locked",
+    "framing": "Starts Over-The-Shoulder past Maya's olive bomber onto Cole caught mid-sip, then executes a crisp movie whip-pan right across the tabletop onto Leo",
+    "camera_motion": "0.0s-3.5s steady OTS on Cole; 3.5s-4.0s fast energetic pan across table to Leo; 4.0s-10.0s tight medium on Leo leaning in with a wicked grin",
+    "lens_feel": "40mm dynamic cinema lens with crisp motion cadence"
+  },
+  "environmental_motion": {
+    "window_traffic": "Passing white delivery van (VEH-04) headlights flash briefly across the rain-streaked glass behind Cole",
+    "background_npcs": "Counter regular (NPC-02) glances over slightly at the sudden slap of Leo's phone on the table",
+    "atmosphere": "Warm amber booth lighting, soft smartphone screen glow lighting up Leo's chin"
+  },
+  "character_blocking": {
+    "AH-01_Cole": "Freezes mid-sip, lowers mug slightly, blinks rapidly behind his glasses, visibly defensive for the first time",
+    "AH-03_Leo": "At 4.0s slaps his smartphone screen-up onto the Formica table with a huge mischievous grin, pointing energetically between Cole and Maya"
+  },
+  "audio_and_dialogue": {
+    "ambience": "Diner hum, crisp slap of smartphone hitting Formica table at 4.1s",
+    "spoken_lines": [
+      { "speaker": "Cole", "voice_id": "Charon", "start_sec": 0.4, "end_sec": 3.4, "delivery": "flustered, defensive, faster than usual", "line": "That's— that's not a scoreboard, that's basic math—" },
+      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 3.8, "end_sec": 9.7, "delivery": "gleeful instigator, loud playful grin", "line": "Oh, we're doing math? Banking apps out. Right now. Worst impulse purchase this month — loser pays tonight AND next Tuesday." }
+    ]
+  },
+  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic shot inside a 2 AM diner. Opens over Maya's olive bomber shoulder onto Cole (clear rectangular glasses, charcoal overshirt), who freezes mid-sip and stammers defensively: 'That's— that's not a scoreboard, that's basic math—'. At 3.5 seconds, the camera executes a crisp movie whip-pan right across the Formica tabletop to Leo (burgundy hoodie with mustard stripes, neck headphones), who lights up with a huge mischievous grin and slaps his smartphone screen-up onto the table: 'Oh, we're doing math? Banking apps out. Right now. Worst impulse purchase this month — loser pays tonight AND next Tuesday.' Authentic PS2 low-poly character animation, crisp lip-sync, subtle phone screen glow, ZERO health bars, ZERO game HUD."
+}

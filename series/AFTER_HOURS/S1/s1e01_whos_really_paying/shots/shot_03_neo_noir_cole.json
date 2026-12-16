@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "S1E01_SH03",
+  "episode_id": "S1E01",
+  "title": "The Neo-Noir Turn",
+  "duration_seconds": 10,
+  "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
+  "camera_perspective": {
+    "mode": "1_seeing_1",
+    "observer": "AH-03_Leo",
+    "targets_in_frame": ["AH-01_Cole"],
+    "axis_side": "aisle_side_180_locked",
+    "framing": "Tight reverse subtle low-angle medium close-up on Cole leaning forward under the amber pendant lamp, rain-streaked diner window directly behind him",
+    "camera_motion": "Very slow creeping push-in (15cm over 10s) to turn a $12 coffee debate into a deadpan Neo-Noir interrogation",
+    "lens_feel": "65mm cinematic portrait close-up"
+  },
+  "environmental_motion": {
+    "window_traffic": "Dark slate-blue PS2 commuter sedan (VEH-02) cruises past outside the rain-streaked window; its warm halogen headlights sweep across the wet glass and catch a crisp reflection on Cole's clear rectangular glasses at 6.0s",
+    "background_npcs": "None in frame (window exterior view)",
+    "atmosphere": "Heavy rain streaks sliding down window glass, neon cyan/red reflections blurring on wet asphalt behind Cole"
+  },
+  "character_blocking": {
+    "AH-01_Cole": "Leans forward slowly with elbows planted on the Formica, steeples his fingers thoughtfully, then taps the table twice with one index finger at 5.2s while locking intense calm eye contact"
+  },
+  "audio_and_dialogue": {
+    "ambience": "Rain pattering against glass, low whoosh of a passing car on wet asphalt at 5.5s, faint diner hum",
+    "spoken_lines": [
+      { "speaker": "Cole", "voice_id": "Charon", "start_sec": 0.4, "end_sec": 5.0, "delivery": "calm, surgical, dead-serious", "line": "Nobody goes broke from one big mistake, Leo. It's the quiet favors. You pay tonight, now there's an invisible tab on this table." },
+      { "speaker": "Cole", "voice_id": "Charon", "start_sec": 5.6, "end_sec": 9.7, "delivery": "quietly piercing, leaning in", "line": "Tell me honestly — when was the last time you spent money without calculating it ten minutes later?" }
+    ]
+  },
+  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic reverse close-up (subtle low angle) of Cole (clear rectangular glasses, tapered fade, open charcoal overshirt over blank white tee) seated in a red-vinyl diner booth under a warm amber pendant lamp. Very slow creeping camera push-in. Directly behind Cole through the large rain-streaked diner window, a low-poly dark PS2 sedan passes on the wet 2 AM neon street, sweeping warm headlights across the glass and glinting off Cole's clear glasses. Cole leans forward, steeples his fingers, and speaks with deadpan Neo-Noir calm: 'Nobody goes broke from one big mistake, Leo. It's the quiet favors. You pay tonight, now there's an invisible tab on this table.' He taps the Formica table twice and asks softly: 'Tell me honestly — when was the last time you spent money without calculating it ten minutes later?' Authentic PS2 low-poly lighting and lip-sync, ZERO health bars, ZERO game HUD."
+}

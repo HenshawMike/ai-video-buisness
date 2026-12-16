@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "S1E01_SH06",
+  "episode_id": "S1E01",
+  "title": "The Punchline Pull-Back",
+  "duration_seconds": 10,
+  "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
+  "camera_perspective": {
+    "mode": "establishing_pullback",
+    "observer": "neutral_cinema_camera",
+    "targets_in_frame": ["AH-01_Cole", "AH-03_Leo", "AH-02_Maya"],
+    "axis_side": "aisle_side_180_locked",
+    "framing": "Wide 3-shot master matching Shot 01's framing, gliding slowly backward into the checkered diner aisle as a glowing Night Transit Bus passes outside",
+    "camera_motion": "Slow, graceful cinematic dolly pull-back (approx 1.5m over 10 seconds) bookending Shot 01",
+    "lens_feel": "35mm cinematic PS2 cutscene lens"
+  },
+  "environmental_motion": {
+    "window_traffic": "Boxy silver-and-navy PS2 Night Transit Bus (VEH-03) rolls smoothly left-to-right outside the rain-streaked window, sweeping warm interior cabin light across the wet street and diner glass",
+    "background_npcs": "Waitress (NPC-01) wipes the chrome counter calmly in background-right; lone regular (NPC-02) sips coffee",
+    "atmosphere": "Gentle 2 AM rain, warm glowing amber booth contrasting with cool neon rain outside"
+  },
+  "character_blocking": {
+    "AH-02_Maya": "After a beat of dead silence, calmly slides her phone face-down under a paper napkin without blinking",
+    "AH-01_Cole": "Stares straight ahead in stoic defeat, pulls a crisp folded bill from his overshirt pocket at 4.5s, and slides it neatly under the receipt",
+    "AH-03_Leo": "Bursts out laughing at 8.0s, leaning back into the red vinyl booth and raising his coffee mug in victory"
+  },
+  "audio_and_dialogue": {
+    "ambience": "One full beat of comedic silence, steady 2 AM rain on glass, low rumble of passing night transit bus outside",
+    "spoken_lines": [
+      { "speaker": "Maya", "voice_id": "Kore", "start_sec": 2.3, "end_sec": 3.7, "delivery": "completely flat, deadpan", "line": "I'm leaving." },
+      { "speaker": "Cole", "voice_id": "Charon", "start_sec": 5.3, "end_sec": 7.6, "delivery": "quiet, resigned defeat", "line": "Keep your apps closed. I'll pay." },
+      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 8.2, "end_sec": 9.6, "delivery": "bursting out laughing, victorious", "line": "Thought so." }
+    ]
+  },
+  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic wide shot inside a 24-hour neon diner at 2 AM, slowly pulling backward down the checkered aisle as a glowing boxy PS2 night transit bus rolls smoothly past the rain-streaked window on the left. In the warm red-vinyl corner booth, one beat of dead silence hangs over Cole, Maya, and Leo. Maya calmly slides her phone face-down under a paper napkin and says flatly, 'I'm leaving.' Cole stares straight ahead, silently pulls a folded bill from his charcoal overshirt pocket, slides it under the receipt, and says quietly, 'Keep your apps closed. I'll pay.' Leo bursts out laughing and raises his coffee mug in victory: 'Thought so.' Behind the counter on the right, the low-poly waitress wipes the bar. Authentic PS2 low-poly 3D animation, warm amber glow vs cool rainy neon street, ZERO health bars, ZERO game HUD."
+}

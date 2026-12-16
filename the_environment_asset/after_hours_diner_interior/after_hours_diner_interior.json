@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "env_id": "ENV-06",
+    "name": "After Hours 24-Hour Diner Interior",
+    "slug": "after_hours_diner_interior",
+    "env_type": "interior",
+    "era_variant": "mid_2003_2004",
+    "notes": "Permanent primary interior booth set for Series #1 AFTER HOURS — timeless global-city 24-hour neon midnight diner."
+  },
+  "safety_and_rights": { "location_type": "fictional", "commercial_use": true, "signage_policy": "blank", "strip_bystanders_and_plates": true },
+  "render_target": { "aspect_ratio": "16:9", "empty_set": true },
+  "atmosphere": {
+    "time_of_day": "night",
+    "weather": "rain",
+    "fog_hex": "#161C28",
+    "lighting_mood": "warm tungsten overhead diner pendant and under-counter fluorescent glow contrasting rain-streaked cyan and amber neon city lights outside the large booth window"
+  },
+  "palette": { "walls": "#C9BEAA", "floor": "#2C2E33", "accent": "#9E2A2B", "shadow": "#121620" },
+  "architecture_and_zones": {
+    "main_booth": "Foreground/midground red-vinyl corner diner booth with worn Formica tabletop, chrome edge trim, ceramic coffee mugs, chrome napkin dispenser, and glass salt/pepper shakers",
+    "window": "Large rain-streaked glass diner window right beside the booth overlooking a wet neon-lit global metropolis street at 2 AM",
+    "counter": "Background classic chrome-and-wood diner service counter with vinyl swivel stools, glowing glass pie display, steaming coffee pot, and retro checkered tile floor"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "asset_id": "AH-VEH-01",
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "pack_name": "after_hours_night_traffic_vehicles",
+  "era_style": "Mid-PS2 (2003-2004) 3D low-poly vehicles (GTA Vice City / San Andreas / Silent Hill 2 vehicle poly budget), chunky faceted wheel wells, baked reflections, warm glowing headlights and red brake lights",
+  "logo_policy": "blank",
+  "signage_policy": "blank",
+  "ui_overlay": [],
+  "vehicles": [
+    {
+      "vehicle_id": "VEH-01",
+      "name": "Boxy Yellow City Taxi",
+      "visual_design": "Early-2000s boxy 4-door yellow cab with blank illuminated roof light, dark tinted windows, steel hubcaps, warm amber headlights, glowing red taillights, blank license plate"
+    },
+    {
+      "vehicle_id": "VEH-02",
+      "name": "Late-90s Dark Commuter Sedan",
+      "visual_design": "Low-poly dark slate-blue 4-door boxy sedan, slightly weathered matte-satin paint, warm halogen headlights, red rear lights, blank license plate"
+    },
+    {
+      "vehicle_id": "VEH-03",
+      "name": "Night City Transit Bus",
+      "visual_design": "Boxy low-poly metropolitan transit bus in muted silver-and-navy livery with blank destination marquee, warm interior fluorescent window glow, dual headlights"
+    },
+    {
+      "vehicle_id": "VEH-04",
+      "name": "Late-Night Delivery Box Van",
+      "visual_design": "Compact low-poly white-and-grey urban cargo van with weathered lower panels, blank side panel, warm headlights, amber roof clearance lights"
+    }
+  ],
+  "negative": [
+    "photorealism",
+    "raytracing",
+    "brand badges",
+    "readable license plates",
+    "readable text",
+    "health bars",
+    "game HUD",
+    "watermark"
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "schema_version": "2.0",
   "_how_to_use": "Motion files only contain what differs. Everything else inherits these defaults. Keys starting with underscore are hints and are ignored by the compiler.",
-
   "meta": {
     "motion_id": "",
     "name": "",
@@ -14,14 +13,12 @@
     "revision": 1,
     "notes": ""
   },
-
   "character_link": {
     "character_slug": "",
     "_slug_hint": "Optional folder name inside the_character_engine/ (e.g. 'mia', 'jake', 'marco_vega') to auto-link character sheet and identity lock tokens",
     "character_summary_override": "",
     "character_sheet_override": ""
   },
-
   "safety_and_rights": {
     "source_type": "original_preset",
     "_source_type_options": "original_preset | self_recorded | consenting_adult_real | licensed_stock | synthetic_mannequin",
@@ -31,7 +28,6 @@
     "commercial_use": false,
     "ai_disclosure_label": true
   },
-
   "pose_and_reaction_reference": {
     "mode": "none_preset",
     "_mode_options": "none_preset | pose_image | reaction_video",
@@ -47,7 +43,6 @@
       "timing_beat": ""
     }
   },
-
   "ps2_motion_rules": {
     "fps": 30,
     "motion_blur": false,
@@ -56,7 +51,6 @@
     "foot_grounding": "clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow",
     "transitions": "crisp 0.15s game-engine state transitions between poses"
   },
-
   "body_and_gestures": {
     "gesture_preset": "street_talk_hand_chop",
     "_preset_options": "street_talk_hand_chop | unbothered_chin_nod | suspicious_side_eye | broad_palm_shrug | walk_in_and_stop | lean_in_confrontation | laugh_and_head_shake | startled_recoil | custom",
@@ -65,14 +59,12 @@
     "secondary_gesture": "",
     "ending_stance": "settles cleanly back into PS2 idle breathing sway"
   },
-
   "facial_and_lipsync": {
     "expression_arc": "neutral -> expressive reaction -> composed settle",
     "brow_and_eye_acting": "expressive low-poly brow shifts and quick eye glances (PS2+ upgrade without photoreal face muscles)",
     "lipsync_style": "4-to-5 discrete audio-synced PS2 mouth-flap shapes, zero realistic Pixar cheek deformation",
     "blink_style": "crisp 2-frame texture-swap blinks"
   },
-
   "environmental_interaction": {
     "wind": {
       "enabled": false,
@@ -96,7 +88,6 @@
       "ps2_translation": "flat rotating low-res grey alpha dust puff sprites near feet"
     }
   },
-
   "timeline_beats": [
     {
       "time": "0-2s",
@@ -105,21 +96,30 @@
       "env_trigger": ""
     }
   ],
-
   "camera_and_timing": {
     "duration_sec": 6,
-    "aspect_ratio": "9:16",
+    "aspect_ratio": "16:9",
     "shot_type": "medium full-body PS2 cutscene shot",
     "camera_motion": "steady eye-level PS2 cutscene camera with subtle linear push-in on reaction beat, zero handheld shake"
   },
-
+  "camera_perspective": {
+    "mode": "group_master",
+    "_mode_options": "group_master | ots_1_seeing_1 | ots_1_seeing_2 | ots_1_seeing_3 | pov_1_seeing_2 | pov_1_seeing_3",
+    "observer_character_slug": "",
+    "observer_screen_side": "left",
+    "_observer_side_options": "left | right",
+    "target_character_slugs": [],
+    "background_sector": "bar_counter",
+    "_sector_options": "bar_counter | tall_windows | tv_ac_corner | reverse_room",
+    "enforce_180_rule": true
+  },
   "audio_and_dialogue": {
     "spoken_line": "",
+    "spoken_lines": [],
     "voice_direction": "clear expressive delivery synced to PS2 mouth-flap timing",
     "sfx": [],
     "ambience": ""
   },
-
   "consistency": {
     "motion_lock_tokens": [],
     "must_keep": [
@@ -136,7 +136,6 @@
       "30 fps crisp look with zero cinematic motion blur"
     ]
   },
-
   "negative": [
     "photorealistic",
     "Unreal Engine 5",

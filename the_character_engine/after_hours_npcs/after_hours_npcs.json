@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "asset_id": "AH-NPC-01",
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "pack_name": "after_hours_diner_npcs",
+  "era_style": "Mid-PS2 (2003-2004) 3D low-poly character models, vertex-lit, retro 256x256/512x512 baked textures, clean cinematic frame",
+  "logo_policy": "blank",
+  "ui_overlay": [],
+  "npcs": [
+    {
+      "npc_id": "NPC-01",
+      "role": "Night-Shift Diner Server",
+      "location": "Behind chrome counter / refilling coffee pots",
+      "visual_design": "Mid-40s woman, hair tied in practical low bun, pale cream collared diner shirt with blank dark-teal waist apron, sensible dark flats, holding glass coffee carafe"
+    },
+    {
+      "npc_id": "NPC-02",
+      "role": "Lone Counter Regular",
+      "location": "Seated on far chrome swivel stool at counter",
+      "visual_design": "Late-50s man, salt-and-pepper short hair, worn brown corduroy jacket over muted flannel shirt, dark trousers, hunched casually over a diner mug"
+    },
+    {
+      "npc_id": "NPC-03",
+      "role": "Night-Shift Courier",
+      "location": "Secondary booth or counter edge, checking wristwatch",
+      "visual_design": "Early-30s man, blank dark-navy baseball cap, matte slate utility windbreaker, dark work pants, scuffed boots, small canvas messenger bag"
+    },
+    {
+      "npc_id": "NPC-04",
+      "role": "Late-Night Quiet Patron",
+      "location": "Far background booth near the rain-streaked window",
+      "visual_design": "Mid-20s woman, shoulder-length dark hair tucked behind ears, oversized muted heather-grey knit sweater, dark jeans, blank paperback notebook"
+    }
+  ],
+  "negative": [
+    "photorealism",
+    "Unreal Engine 5",
+    "health bars",
+    "minimap",
+    "game HUD",
+    "brand logos",
+    "readable text",
+    "watermark"
+  ]
+}

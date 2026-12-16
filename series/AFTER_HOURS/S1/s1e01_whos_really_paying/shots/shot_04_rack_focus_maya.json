@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "S1E01_SH04",
+  "episode_id": "S1E01",
+  "title": "The Surgical Counter-Punch",
+  "duration_seconds": 10,
+  "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
+  "camera_perspective": {
+    "mode": "2_shot_rack_focus",
+    "observer": "side_bench_cinema_camera",
+    "targets_in_frame": ["AH-03_Leo", "AH-02_Maya"],
+    "axis_side": "aisle_side_180_locked",
+    "framing": "Intimate side-angle two-shot along the right red-vinyl bench: Leo in close foreground profile/3-quarter, Maya beside him in midground",
+    "camera_motion": "Locked cinema frame with a smooth deliberate rack-focus at 2.8s shifting from Leo (foreground) to Maya (midground)",
+    "lens_feel": "85mm shallow-depth cinema lens for crisp foreground-to-midground rack-focus"
+  },
+  "environmental_motion": {
+    "window_traffic": "Distant red brake-light glow pulses softly through the window behind Maya",
+    "background_npcs": "Quiet patron (NPC-04) barely visible out-of-focus in far corner",
+    "atmosphere": "Warm amber rim light on Maya's cheek and silver hoop earrings"
+  },
+  "character_blocking": {
+    "AH-03_Leo": "Opens mouth to argue, pauses awkwardly, eyes dart down to his coffee mug as his confidence deflates",
+    "AH-02_Maya": "At 2.8s sets her mug down with a crisp clink, leans forward resting her chin lightly, then points two sharp fingers across the table toward Cole on her punchline"
+  },
+  "audio_and_dialogue": {
+    "ambience": "Quiet diner hum, crisp ceramic clink of Maya setting her mug down at 3.0s",
+    "spoken_lines": [
+      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 0.6, "end_sec": 2.5, "delivery": "caught off guard, stumbling", "line": "I... okay, hold on—" },
+      { "speaker": "Maya", "voice_id": "Kore", "start_sec": 3.1, "end_sec": 9.6, "delivery": "sharp, amused, surgically direct", "line": "No, wait. He's actually onto something — just backwards. You're not afraid of owing twelve dollars, Cole. You're afraid of not controlling the scoreboard." }
+    ]
+  },
+  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic side-angle two-shot along a red-vinyl diner booth bench at 2 AM. Foreground sharp on Leo (burgundy hoodie, neck headphones) as his grin drops and he glances down awkwardly at his mug, stammering: 'I... okay, hold on—'. At 3 seconds, smooth movie rack-focus shifts past Leo to Maya (sleek dark chin-length bob, silver hoops, olive cropped bomber over black turtleneck) seated beside him. Maya sets her ceramic mug down with a quiet clink, leans forward, and points two fingers across the table toward Cole off-screen, saying sharply: 'No, wait. He's actually onto something — just backwards. You're not afraid of owing twelve dollars, Cole. You're afraid of not controlling the scoreboard.' Authentic PS2 low-poly 3D animation, warm amber booth lighting with cool rain window reflections behind Maya, ZERO health bars, ZERO game HUD."
+}

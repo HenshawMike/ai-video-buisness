@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "character_id": "AH-03",
+    "name": "Leo",
+    "role": "chaotic hustler and comedic catalyst (AFTER HOURS)",
+    "genre_flavor": "conversational drama",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional universal global-city PS2 character; all brand logos removed."
+  },
+  "safety_and_rights": { "subject_type": "fictional", "is_adult": true, "commercial_use": true, "logo_policy": "blank" },
+  "render_target": { "tool": "any image model with reference-image input", "aspect_ratio": "16:9" },
+  "identity": { "age_range": "23-27", "sex_presentation": "man", "height_cm": 176, "build": "lean agile expressive", "posture": "casual animated stance" },
+  "skin": { "monk_scale": 3, "fitzpatrick": "II", "undertone": "neutral", "tone_description": "light warm-neutral skin", "hex_base": "#D9B296", "hex_shadow": "#A47E64", "hex_highlight": "#F0CEB6", "marks": [] },
+  "face": {
+    "likeness": { "mode": "none_original_design" },
+    "shape": "youthful expressive oval with animated brows",
+    "brows": { "shape": "expressive slightly raised", "thickness": "medium", "color_hex": "#2A1F18" },
+    "eyes": { "size": "bright alert expressive eyes", "color_hex": "#3B2D22" },
+    "nose": "medium slightly upturned nose",
+    "mouth": { "lips": "medium", "resting": "playful curious half-grin" },
+    "jaw_chin": "clean youthful jaw",
+    "facial_hair": "clean-shaven",
+    "glasses": "none"
+  },
+  "hair": { "texture_type": "2C", "style": "messy tousled dark-brown chunky layered hair", "length": "short-medium", "color_hex": "#2A1F18", "construction": "solid_sculpted_chunk", "hairline": "covered by messy sculpted fringe" },
+  "clothing": {
+    "layers": [
+      { "slot": "top", "garment": "vintage matte burgundy pullover hoodie with mustard-gold sleeve stripe accents, completely blank chest (zero logos)", "color_hex": "#6E2832", "material_look": "matte heavy fleece", "fit": "relaxed casual", "ps2_translation": "painted_on_texture" },
+      { "slot": "bottom", "garment": "faded medium-dark denim jeans", "color_hex": "#2E3A4A", "material_look": "matte denim", "fit": "relaxed straight", "ps2_translation": "painted_on_texture" }
+    ]
+  },
+  "footwear": { "type": "chunky retro matte white-and-burgundy unbranded sneakers", "color_hex": "#D8D6D2", "sole": "chunky low-poly wedge sole" },
+  "accessories": [
+    { "item": "matte dark grey over-ear headphones resting around neck", "color_hex": "#24262A", "placement": "around neck", "ps2_translation": "separate_mesh" }
+  ],
+  "palette": { "primary": "#6E2832", "secondary": "#D49E38", "accent": "#2E3A4A", "outline": "#1C1816" },
+  "voice_personality": { "voice": "Puck — energetic mid-high tenor, fast expressive global English cadence", "temperament": "hilarious, restless, impulsive" },
+  "scene": { "location": "24-hour neon midnight diner booth", "time_of_day": "night", "ui_overlay": [] },
+  "consistency": { "identity_lock_tokens": ["AH-03 Leo", "messy tousled dark-brown hair chunk and matte headphones around neck", "blank vintage burgundy hoodie with mustard stripe", "faded denim jeans and chunky retro sneakers"] }
+}

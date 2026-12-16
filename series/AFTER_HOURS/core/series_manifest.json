@@ -1,0 +1,28 @@
+{
+  "schema_version": "2.0",
+  "series_rank": 1,
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "slug": "AFTER_HOURS",
+  "status": "S1E01_SCRIPT_READY",
+  "setting": "Universal Global Metropolis — 24-Hour Neon Midnight Diner",
+  "language": "Clean Global English",
+  "visual_identity": "Mid-PS2 (2003-2004) 3D animation — clean cinematic frame (zero health bars, zero game HUD)",
+  "core_cast_size": 3,
+  "episodes_created": 1,
+  "core_assets": {
+    "characters": [
+      { "id": "AH-01", "name": "Cole", "slug": "cole", "voice_id": "Charon", "sheet": "the_character_engine/cole/pics/cole_character_sheet.jpg", "status": "ready" },
+      { "id": "AH-02", "name": "Maya", "slug": "maya", "voice_id": "Kore", "sheet": "the_character_engine/maya/pics/maya_character_sheet.jpg", "status": "ready" },
+      { "id": "AH-03", "name": "Leo", "slug": "leo", "voice_id": "Puck", "sheet": "the_character_engine/leo/pics/leo_character_sheet.jpg", "status": "ready" }
+    ],
+    "environments": [
+      { "id": "ENV-06", "slug": "after_hours_diner_interior", "plate": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot.jpg", "live_traffic_plate": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg", "status": "ready" },
+      { "id": "ENV-01", "slug": "midnight_diner_corner", "plate": "the_environment_asset/midnight_diner_corner/pics/establishing_shot.jpg", "status": "ready" }
+    ],
+    "background_packs": [
+      { "id": "AH-NPC-01", "slug": "after_hours_npcs", "sheet": "the_character_engine/after_hours_npcs/pics/diner_npcs_sheet.jpg", "count": 4, "status": "ready" },
+      { "id": "AH-VEH-01", "slug": "after_hours_traffic_vehicles", "sheet": "the_prop_engine/after_hours_traffic_vehicles/pics/night_traffic_vehicles_sheet.jpg", "count": 4, "status": "ready" }
+    ]
+  }
+}

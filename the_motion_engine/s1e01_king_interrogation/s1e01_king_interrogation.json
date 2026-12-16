@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "motion_id": "MO-03",
+    "name": "S1E01 King Interrogation",
+    "category": "dialogue_reaction",
+    "motion_tier": "upgraded_ps2_plus",
+    "era_variant": "mid_2003_2004",
+    "notes": "THE BARISTER S1E01 — King turns Chike's beer offer into an absurd financial interrogation, gets roasted by Dave over his Friday shoes, and delivers a smug closing toast."
+  },
+  "character_link": {
+    "character_slug": "king"
+  },
+  "safety_and_rights": {
+    "source_type": "original_preset",
+    "is_adult": true,
+    "commercial_use": true
+  },
+  "body_and_gestures": {
+    "gesture_preset": "street_talk_hand_chop",
+    "starting_stance": "seated upright at the worn wooden bar table inside THE BARISTER, setting down an unbranded beer bottle",
+    "primary_action": "slowly turns head toward Chike adjusting his clear glasses with two fingers, leans forward raising one index finger like a committee chairman while interrogating the table, then stiffens defensively adjusting his striped tie when Dave exposes his Friday shoe splurge",
+    "secondary_gesture": "expressive PS2+ brow scrutiny, crisp 2-frame texture-swap blinks on sharp pauses, and a smug satisfied nod on the closing toast",
+    "ending_stance": "leans back comfortably in his bucket chair with a composed confident half-smile"
+  },
+  "facial_and_lipsync": {
+    "expression_arc": "composed neutral -> suspiciously intense scrutiny -> flustered defensive -> smug satisfied",
+    "brow_and_eye_acting": "expressive low-poly raised-brow scrutiny, tight defensive furrow, and crisp 2-frame texture-swap blinks",
+    "lipsync_style": "4-state audio-synced PS2 mouth-flap shapes driven by voice amplitude",
+    "blink_style": "crisp 2-frame texture-swap blinks"
+  },
+  "environmental_interaction": {
+    "wind": {
+      "enabled": true,
+      "strength": "light_breeze",
+      "direction": "gentle overhead vintage brass ceiling fan circulation",
+      "hair_ps2_translation": "solid sculpted dark afro chunk stays completely rigid",
+      "cloth_ps2_translation": "cream short-sleeve shirt and burgundy-navy striped tie stay firm with subtle shoulder shift only"
+    },
+    "water_and_wetness": {
+      "enabled": false
+    }
+  },
+  "timeline_beats": [
+    {
+      "time": "0-3.5s",
+      "action": "King sets his bottle down, freezes on Chike's beer offer, adjusts his clear glasses, and interrogates Chike across the wooden table",
+      "expression": "suspiciously serious scrutiny",
+      "env_trigger": "ceiling fan blades sweeping overhead"
+    },
+    {
+      "time": "3.5-7.0s",
+      "action": "King leans in raising one lecturing finger to frame the beer as financial ruin, then gets caught off-guard adjusting his tie when Dave roasts his Friday shoe purchase",
+      "expression": "confident professor -> flustered defensive",
+      "env_trigger": "warm amber bar shelf glow behind him"
+    },
+    {
+      "time": "7.0-10s",
+      "action": "King pauses silently on Iva's closing remark, then settles back with a smug chuckle as Chike orders five cold ones",
+      "expression": "smug satisfied half-smile",
+      "env_trigger": "bottles clinking on wooden table"
+    }
+  ],
+  "camera_and_timing": {
+    "duration_sec": 10,
+    "aspect_ratio": "16:9",
+    "shot_type": "seated medium over-the-shoulder PS2 cutscene shot",
+    "camera_motion": "steady eye-level PS2 cutscene camera with subtle linear push-in on interrogation beats, zero handheld shake"
+  },
+  "camera_perspective": {
+    "mode": "ots_1_seeing_2",
+    "observer_character_slug": "king",
+    "observer_screen_side": "left",
+    "target_character_slugs": [
+      "chike",
+      "dave"
+    ],
+    "background_sector": "bar_counter",
+    "enforce_180_rule": true
+  },
+  "audio_and_dialogue": {
+    "spoken_line": "Wait first. Why? No, answer me. Who is paying?",
+    "spoken_lines": [
+      "Wait first. Why?",
+      "No, answer me. Who is paying?",
+      "Bonny, this is how financial problems start. Small-small decisions.",
+      "Chike, when last did you buy yourself something without calculating afterwards?",
+      "Now we're talking. Chike, you're first.",
+      "Naira is falling! Monday that shoe is double!",
+      "Now you're learning."
+    ],
+    "voice_direction": "warm baritone, smooth educated urban Nigerian English cadence (Port Harcourt/Lagos), measured emphasis (Charon)",
+    "sfx": [
+      "glass bottle set on wooden table",
+      "gentle ceiling fan air whoosh",
+      "warm table laughter"
+    ],
+    "ambience": "warm evening Nigerian neighbourhood bar murmur with subtle Highlife guitar and humming drink fridge"
+  },
+  "consistency": {
+    "motion_lock_tokens": [
+      "MO-03 TB-01 King S1E01 bar interrogation cutscene",
+      "4-state audio-synced PS2 mouth-flap lip-sync and crisp 2-frame eye blinks",
+      "adjusting clear glasses and seated lecturing gestures inside THE BARISTER"
+    ]
+  }
+}

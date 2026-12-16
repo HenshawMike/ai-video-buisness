@@ -1,0 +1,35 @@
+{
+  "schema_version": "2.0",
+  "shot_id": "S1E01_SH01",
+  "episode_id": "S1E01",
+  "title": "The Establishing Hook",
+  "duration_seconds": 10,
+  "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
+  "camera_perspective": {
+    "mode": "establishing_group",
+    "observer": "neutral_cinema_camera",
+    "targets_in_frame": ["AH-01_Cole", "AH-03_Leo", "AH-02_Maya"],
+    "axis_side": "aisle_side_180_locked",
+    "framing": "Wide 3-shot master from checkered aisle looking into the glowing amber corner booth",
+    "camera_motion": "Slow smooth cinematic dolly-in (approx 1.2m over 10 seconds) toward the Formica tabletop and paper check",
+    "lens_feel": "35mm cinematic PS2 cutscene lens"
+  },
+  "environmental_motion": {
+    "window_traffic": "Boxy yellow PS2 city taxi (VEH-01) glides left-to-right outside the rain-streaked glass, sweeping warm headlights across the wet street",
+    "background_npcs": "Night-shift diner waitress (NPC-01) pours coffee behind the chrome counter on frame-right; lone regular (NPC-02) sips quietly at far stool",
+    "atmosphere": "Gentle 2 AM rain streaks on window glass, warm amber pendant lamp glow, subtle steam rising from three diner mugs"
+  },
+  "character_blocking": {
+    "AH-01_Cole": "Seated left bench (window side), elbows near table; at 4.5s places flat palm firmly beside the paper check and looks up slowly over his clear rectangular glasses",
+    "AH-03_Leo": "Seated right bench (aisle side), casual posture; at 1.0s reaches across the table to pick up the paper diner check",
+    "AH-02_Maya": "Seated right bench (window side), relaxed, holding warm coffee mug with both hands, watching with subtle amusement"
+  },
+  "audio_and_dialogue": {
+    "ambience": "Soft 2 AM rain tapping diner glass, distant passing car tires on wet asphalt, faint clink of coffee pot behind counter",
+    "spoken_lines": [
+      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 1.2, "end_sec": 3.4, "delivery": "casual, upbeat", "line": "Relax, I've got this one." },
+      { "speaker": "Cole", "voice_id": "Charon", "start_sec": 5.5, "end_sec": 7.6, "delivery": "deadpan, calm, unblinking", "line": "Wait. Why?" }
+    ]
+  },
+  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic cutscene inside a 24-hour rain-slicked neon diner at 2 AM. Slow smooth cinematic dolly-in from the checkered floor aisle toward a glowing red-vinyl corner booth. Seated left: Cole (clear rectangular glasses, charcoal overshirt over white tee). Seated right: Leo (burgundy hoodie with mustard sleeve stripes, neck headphones) and Maya (olive cropped bomber, black turtleneck, silver hoops). Outside the rain-streaked window on the left, a boxy yellow PS2 taxi glides past with glowing headlights; on the right behind the chrome counter, a low-poly waitress pours coffee. Leo reaches across the Formica table for the paper check and says casually, 'Relax, I've got this one.' Cole firmly places his flat palm on the table beside the receipt, looks up slowly over his glasses, and asks deadpan, 'Wait. Why?' Authentic PS2 low-poly 3D animation, warm amber pendant light vs cool wet neon outside, crisp lip-sync, natural hand weights, ZERO health bars, ZERO game HUD, ZERO text overlays."
+}

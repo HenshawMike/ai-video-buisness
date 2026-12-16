@@ -1,0 +1,35 @@
+{
+  "schema_version": "2.0",
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "episode_id": "S1E01",
+  "episode_slug": "s1e01_whos_really_paying",
+  "title": "Who's Really Paying?",
+  "theme": "The Psychology of Money — invisible tabs, financial control, and late-night impulse spending",
+  "total_duration_seconds": 60,
+  "shot_count": 6,
+  "shot_duration_seconds": 10,
+  "visual_standard": "Mid-PS2 (2003-2004) 3D cinematic animation — clean frame (ZERO health bars, ZERO minimaps, ZERO game HUD)",
+  "keyframe_strategy": "Nano Banana AI-rendered 3D PS2 Scene Keyframes from locked turnaround sheets + ENV-06-LIVE (NO 2D sprite cutouts)",
+  "locked_assets": {
+    "environment_live": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+    "environment_base": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot.jpg",
+    "cast": {
+      "cole": { "id": "AH-01", "voice_id": "Charon", "seat": "left_bench_window_side", "sheet": "the_character_engine/cole/pics/cole_character_sheet.jpg" },
+      "maya": { "id": "AH-02", "voice_id": "Kore", "seat": "right_bench_window_side", "sheet": "the_character_engine/maya/pics/maya_character_sheet.jpg" },
+      "leo": { "id": "AH-03", "voice_id": "Puck", "seat": "right_bench_aisle_side", "sheet": "the_character_engine/leo/pics/leo_character_sheet.jpg" }
+    },
+    "background_packs": {
+      "npcs": "the_character_engine/after_hours_npcs/pics/diner_npcs_sheet.jpg",
+      "vehicles": "the_prop_engine/after_hours_traffic_vehicles/pics/night_traffic_vehicles_sheet.jpg"
+    }
+  },
+  "shots": [
+    { "shot_id": "S1E01_SH01", "file": "shots/shot_01_establishing_hook.json", "keyframe": "keyframes/shot_01_establishing_hook.jpg", "keyframe_status": "pending_quota_reset", "timecode": "00:00-00:10", "camera_style": "Wide Cinematic Dolly-In (3-Shot Master)", "perspective_mode": "establishing_group" },
+    { "shot_id": "S1E01_SH02", "file": "shots/shot_02_interrogation_ots.json", "keyframe": "keyframes/shot_02_interrogation_ots.jpg", "keyframe_status": "pending_quota_reset", "timecode": "00:10-00:20", "camera_style": "Over-The-Shoulder (Cole -> Leo & Maya)", "perspective_mode": "1_seeing_2" },
+    { "shot_id": "S1E01_SH03", "file": "shots/shot_03_neo_noir_cole.json", "keyframe": "keyframes/shot_03_neo_noir_cole.jpg", "keyframe_status": "ready", "timecode": "00:20-00:30", "camera_style": "Tight Subtle Low-Angle Close-Up (Leo -> Cole + Passing Headlights)", "perspective_mode": "1_seeing_1" },
+    { "shot_id": "S1E01_SH04", "file": "shots/shot_04_rack_focus_maya.json", "keyframe": "keyframes/shot_04_rack_focus_maya.jpg", "keyframe_status": "pending_quota_reset", "timecode": "00:30-00:40", "camera_style": "Side-Bench Two-Shot with Rack-Focus (Leo -> Maya)", "perspective_mode": "2_shot_rack_focus" },
+    { "shot_id": "S1E01_SH05", "file": "shots/shot_05_chaos_whip_pan.json", "keyframe": "keyframes/shot_05_chaos_whip_pan.jpg", "keyframe_status": "ready", "timecode": "00:40-00:50", "camera_style": "OTS Maya -> Cole then Whip-Pan to Leo", "perspective_mode": "ots_to_whip_pan" },
+    { "shot_id": "S1E01_SH06", "file": "shots/shot_06_punchline_pullback.json", "keyframe": "keyframes/shot_06_punchline_pullback.jpg", "keyframe_status": "pending_quota_reset", "timecode": "00:50-01:00", "camera_style": "Slow Cinematic Pull-Back Wide Master + Passing Night Bus", "perspective_mode": "establishing_pullback" }
+  ]
+}

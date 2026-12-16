@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "character_id": "AH-02",
+    "name": "Maya",
+    "role": "razor-sharp realist and BS-detector (AFTER HOURS)",
+    "genre_flavor": "conversational drama",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional universal global-city PS2 character; all brand logos removed."
+  },
+  "safety_and_rights": { "subject_type": "fictional", "is_adult": true, "commercial_use": true, "logo_policy": "blank" },
+  "render_target": { "tool": "any image model with reference-image input", "aspect_ratio": "16:9" },
+  "identity": { "age_range": "25-29", "sex_presentation": "woman", "height_cm": 171, "build": "poised athletic-slim", "posture": "calm self-assured upright stance" },
+  "skin": { "monk_scale": 7, "fitzpatrick": "V", "undertone": "warm", "tone_description": "rich warm brown skin", "hex_base": "#7E5035", "hex_shadow": "#50301E", "hex_highlight": "#A36F50", "marks": [] },
+  "face": {
+    "likeness": { "mode": "none_original_design" },
+    "shape": "clean sculpted oval with high cheekbones and cool direct presence",
+    "brows": { "shape": "clean slightly arched", "thickness": "medium", "color_hex": "#161210" },
+    "eyes": { "size": "sharp expressive dark eyes", "color_hex": "#1E1410" },
+    "nose": "proportional sculpted nose",
+    "mouth": { "lips": "full", "resting": "dry composed unbothered expression" },
+    "jaw_chin": "clean defined chin",
+    "facial_hair": "none",
+    "glasses": "none"
+  },
+  "hair": { "texture_type": "3C", "style": "sleek sculpted dark chin-length bob with clean side part", "length": "chin-length", "color_hex": "#161210", "construction": "solid_sculpted_chunk", "hairline": "clean natural hairline" },
+  "clothing": {
+    "layers": [
+      { "slot": "top", "garment": "matte olive-green cropped bomber jacket worn open over a completely blank matte black turtleneck", "color_hex": "#4E5942", "material_look": "matte nylon bomber over matte cotton", "fit": "structured stylish fit", "ps2_translation": "painted_on_texture" },
+      { "slot": "bottom", "garment": "dark black straight-leg cargo trousers", "color_hex": "#18191C", "material_look": "matte cotton twill", "fit": "relaxed straight", "ps2_translation": "painted_on_texture" }
+    ]
+  },
+  "footwear": { "type": "chunky matte black low-poly lace-up boots", "color_hex": "#17181A", "sole": "thick lug block sole" },
+  "accessories": [
+    { "item": "small chunky matte silver hoop earrings", "color_hex": "#C8CFD6", "placement": "both ears", "ps2_translation": "separate_mesh" }
+  ],
+  "palette": { "primary": "#4E5942", "secondary": "#18191C", "accent": "#C8CFD6", "outline": "#141416" },
+  "voice_personality": { "voice": "Kore — clear rich alto, dry witty global English cadence", "temperament": "sharp, grounded, fearless" },
+  "scene": { "location": "24-hour neon midnight diner booth", "time_of_day": "night", "ui_overlay": [] },
+  "consistency": { "identity_lock_tokens": ["AH-02 Maya", "sleek dark chin-length bob chunk and small silver hoops", "matte olive bomber jacket over blank black turtleneck", "black straight trousers and chunky black boots"] }
+}

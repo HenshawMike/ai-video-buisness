@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "character_id": "AH-01",
+    "name": "Cole",
+    "role": "smooth overthinker and late-night diner strategist (AFTER HOURS)",
+    "genre_flavor": "conversational drama",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional universal global-city PS2 character; all brand logos removed."
+  },
+  "safety_and_rights": { "subject_type": "fictional", "is_adult": true, "commercial_use": true, "logo_policy": "blank" },
+  "render_target": { "tool": "any image model with reference-image input", "aspect_ratio": "16:9" },
+  "identity": { "age_range": "26-30", "sex_presentation": "man", "height_cm": 182, "build": "lean upright", "posture": "composed analytical stance" },
+  "skin": { "monk_scale": 5, "fitzpatrick": "III", "undertone": "warm", "tone_description": "warm light-tan olive skin", "hex_base": "#C69876", "hex_shadow": "#8D6448", "hex_highlight": "#E0B99A", "marks": [] },
+  "face": {
+    "likeness": { "mode": "none_original_design" },
+    "shape": "sharp sculpted oval with defined jaw",
+    "brows": { "shape": "clean straight", "thickness": "medium", "color_hex": "#1B1715" },
+    "eyes": { "size": "sharp observant eyes", "color_hex": "#2B211B" },
+    "nose": "straight medium bridge",
+    "mouth": { "lips": "medium", "resting": "composed slight analytical half-smile" },
+    "jaw_chin": "clean square chin",
+    "facial_hair": "light neatly trimmed stubble",
+    "glasses": "clean matte clear-frame rectangular glasses"
+  },
+  "hair": { "texture_type": "2B", "style": "neat tapered fade with slightly textured dark top chunk", "length": "short", "color_hex": "#1B1715", "construction": "solid_sculpted_chunk", "hairline": "clean sharp hairline" },
+  "clothing": {
+    "layers": [
+      { "slot": "top", "garment": "open matte charcoal utility overshirt worn over a completely blank off-white crew-neck t-shirt", "color_hex": "#2B2E34", "material_look": "matte heavy cotton twill", "fit": "tailored relaxed", "ps2_translation": "painted_on_texture" },
+      { "slot": "bottom", "garment": "dark slate slim-straight trousers", "color_hex": "#1D1F24", "material_look": "matte twill", "fit": "straight", "ps2_translation": "painted_on_texture" }
+    ]
+  },
+  "footwear": { "type": "clean matte dark charcoal retro sneakers", "color_hex": "#24262A", "sole": "chunky off-white rubber block sole" },
+  "accessories": [
+    { "item": "clear rectangular glasses", "color_hex": "#DCE2E8", "placement": "worn on face", "ps2_translation": "separate_mesh" },
+    { "item": "minimalist dark metal wristwatch", "color_hex": "#222428", "placement": "left wrist", "ps2_translation": "painted_on_texture" }
+  ],
+  "palette": { "primary": "#2B2E34", "secondary": "#E5E2DC", "accent": "#C69876", "outline": "#16181C" },
+  "voice_personality": { "voice": "Charon — smooth baritone, global English, articulate analytical cadence", "temperament": "confident, sharp, over-analytical" },
+  "scene": { "location": "24-hour neon midnight diner booth", "time_of_day": "night", "ui_overlay": [] },
+  "consistency": { "identity_lock_tokens": ["AH-01 Cole", "clear rectangular glasses and tapered dark fade", "open matte charcoal overshirt over blank white tee", "dark slate trousers and chunky retro sneakers"] }
+}

@@ -198,6 +198,31 @@ def validate(m, base_dir=HERE, strict_refs=False):
     if mode in ("pose_image", "reaction_video") and not g(m, "pose_and_reaction_reference.reference_files", []):
         errs.append(f"mode '{mode}' requires at least one file in pose_and_reaction_reference.reference_files")
 
+    # Camera perspective validation gates (1-seeing-1, 1-seeing-2, 1-seeing-3, POV & 180-degree rule)
+    PERSPECTIVE_MODES = {"group_master", "ots_1_seeing_1", "ots_1_seeing_2", "ots_1_seeing_3", "pov_1_seeing_2", "pov_1_seeing_3"}
+    OBSERVER_SIDES = {"left", "right"}
+    BG_SECTORS = {"bar_counter", "tall_windows", "tv_ac_corner", "reverse_room"}
+    cp = g(m, "camera_perspective", {}) or {}
+    pmode = cp.get("mode", "group_master")
+    if pmode not in PERSPECTIVE_MODES:
+        errs.append(f"invalid camera_perspective.mode: '{pmode}'")
+    pside = cp.get("observer_screen_side", "left")
+    if pside not in OBSERVER_SIDES:
+        errs.append(f"invalid camera_perspective.observer_screen_side: '{pside}'")
+    psec = cp.get("background_sector", "bar_counter")
+    if psec not in BG_SECTORS:
+        errs.append(f"invalid camera_perspective.background_sector: '{psec}'")
+    if pmode != "group_master":
+        obs = (cp.get("observer_character_slug") or "").strip()
+        tgts = [t.strip() for t in (cp.get("target_character_slugs") or []) if t.strip()]
+        if not obs:
+            errs.append(f"camera_perspective.mode '{pmode}' requires observer_character_slug")
+        if obs and obs in tgts:
+            errs.append(f"camera_perspective: observer '{obs}' cannot also be in target_character_slugs")
+        min_targets = 3 if pmode.endswith("_3") else (2 if pmode.endswith("_2") else 1)
+        if len(tgts) < min_targets:
+            errs.append(f"camera_perspective.mode '{pmode}' requires at least {min_targets} target_character_slugs (got {len(tgts)})")
+
     # Reference file checks
     slug = motion_slug(m)
     search_dirs = [STUDIO_ROOT, base_dir, os.path.join(MOTION_ROOT, slug), os.path.join(MOTION_ROOT, slug, "pics")]
@@ -287,15 +312,38 @@ def sections(m, char_info):
         f"[{b.get('time', '')}] {j(b.get('action'), b.get('expression'), b.get('env_trigger'))}."
         for b in beats
     )
+    cp = g(m, "camera_perspective", {}) or {}
+    pmode = cp.get("mode", "group_master")
+    persp_txt = ""
+    if pmode != "group_master":
+        obs = cp.get("observer_character_slug", "")
+        tgts = ", ".join(cp.get("target_character_slugs", []))
+        side = cp.get("observer_screen_side", "left")
+        sec = human(cp.get("background_sector", "bar_counter"))
+        if pmode.startswith("ots_"):
+            persp_txt = (
+                f"over-the-shoulder perspective ({human(pmode)}): camera positioned directly behind {obs}'s back/shoulder "
+                f"on the foreground {side} edge (slightly darkened and softly out of focus) looking across the table at {tgts} "
+                f"against the {sec} background sector, preserving 180-degree eyeline continuity"
+            )
+        else:
+            persp_txt = (
+                f"first-person POV perspective ({human(pmode)}): camera seeing directly through {obs}'s eyes "
+                f"across the table toward {tgts} against the {sec} background sector"
+            )
+
     s["camera"] = j(
         f"single continuous {g(m, 'camera_and_timing.duration_sec')}s shot at {g(m, 'ps2_motion_rules.fps')} fps",
         f"{g(m, 'camera_and_timing.aspect_ratio')} frame",
         g(m, "camera_and_timing.shot_type"),
+        persp_txt,
         g(m, "camera_and_timing.camera_motion"),
     )
     aud = g(m, "audio_and_dialogue")
+    lines_list = [ln for ln in (g(aud, "spoken_lines", []) or []) if str(ln).strip()]
+    spoken_txt = " / ".join(f"\"{ln}\"" for ln in lines_list) if lines_list else (f"\"{g(aud, 'spoken_line')}\"" if g(aud, "spoken_line") else "")
     s["audio"] = j(
-        f"spoken dialogue ({g(aud, 'voice_direction')}): \"{g(aud, 'spoken_line')}\"" if g(aud, "spoken_line") else "",
+        f"spoken dialogue ({g(aud, 'voice_direction')}): {spoken_txt}" if spoken_txt else "",
         ("SFX: " + ", ".join(g(aud, "sfx", []))) if g(aud, "sfx") else "",
         f"ambience: {g(aud, 'ambience')}" if g(aud, "ambience") else "",
     )
