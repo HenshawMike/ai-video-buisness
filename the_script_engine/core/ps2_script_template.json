@@ -1,0 +1,163 @@
+{
+  "schema_version": "2.0",
+  "engine": "the_script_engine",
+  "episode_id": "EP-00",
+  "title": "",
+  "slug": "",
+  "series_arc": "Nigerian PS2-Era Animation Universe",
+  "part_number": 1,
+  "total_parts": 1,
+
+  "creative_direction": {
+    "core_vision": "Distinctive Nigerian 3D animated storytelling universe in authentic 2000-2006 PlayStation 2 visual style; entertain first, provoke thought second, leave audiences with something worth remembering.",
+    "aesthetic_lock": "lost Nigerian PS2 game brought to life through modern physical animation techniques — low-poly 3D models, matte 256px/512px retro textures, atmospheric lighting, 30 fps unblurred crispness, zero photorealistic CGI",
+    "storytelling_dimensions": {
+      "cultural_storytelling": [],
+      "social_commentary": [],
+      "moral_storytelling": []
+    },
+    "underlying_message": "",
+    "message_delivery": "organic_through_events_never_preached",
+    "tone_balance": [
+      "Nigerian humour",
+      "drama",
+      "emotional storytelling",
+      "social criticism",
+      "nostalgia",
+      "cultural pride"
+    ],
+    "global_accessibility": "Deeply authentic for Nigerian audiences while remaining universally understandable and compelling to international viewers."
+  },
+
+  "creative_boundaries": {
+    "nigerian_rooted_not_western_ideology": true,
+    "avoid_preaching_and_grandstanding": true,
+    "avoid_simplistic_heroes_and_villains": true,
+    "avoid_poverty_crime_stereotypes": true,
+    "respect_cultural_context_without_hostility": true,
+    "clean_cinematic_frame": true,
+    "allow_game_hud": false,
+    "allow_health_bars": false
+  },
+
+  "source_inspiration": {
+    "source_type": "everyday_observation",
+    "raw_gist_or_data": "",
+    "verified_facts": [],
+    "cultural_context_notes": "",
+    "dramatization_bridge": {
+      "human_conflict": "",
+      "how_data_appears_organically": "",
+      "show_dont_lecture": true
+    },
+    "fictionalization_and_legal_gate": {
+      "commercial_use": true,
+      "fictionalize_real_entities": true,
+      "no_living_public_figures": true,
+      "no_real_brand_names": true,
+      "avoid_defamation": true,
+      "named_real_entities_replaced": []
+    }
+  },
+
+  "format_and_pacing": {
+    "platform": "tiktok_reels_shorts",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "target_duration_s": 60.0,
+    "speaking_rate_wps": 2.2,
+    "min_silence_and_reaction_ratio": 0.18,
+    "max_hook_end_s": 3.0,
+    "max_locations": 2,
+    "max_speaking_characters": 3,
+    "max_words_per_dialogue_line": 26,
+    "ending_style": "quiet_reflective_payoff",
+    "captions": {
+      "enabled": true,
+      "style": "clean_mobile_subtitles_no_game_box",
+      "max_chars_per_line": 36
+    }
+  },
+
+  "language_and_voice": {
+    "primary_languages": ["Nigerian Standard English", "Nigerian Pidgin"],
+    "indigenous_flavor": [],
+    "global_intelligibility": true,
+    "banned_tourist_cliches": [
+      "excessive filler 'my brother how far na' in every sentence",
+      "flat robotic American monotone"
+    ]
+  },
+
+  "cast": [
+    {
+      "character_id": "CH-01",
+      "name": "",
+      "character_slug": "",
+      "is_linked_in_character_engine": false,
+      "age_group": "adult",
+      "role_in_story": "protagonist",
+      "social_status": "",
+      "psychology": {
+        "personality": "",
+        "ambition": "",
+        "strength": "",
+        "weakness_or_flaw": "",
+        "fear": "",
+        "hidden_subtext": "",
+        "relationship_arc": ""
+      },
+      "speech_profile": {
+        "nse_ratio": 0.6,
+        "pidgin_ratio": 0.35,
+        "indigenous_ratio": 0.05,
+        "regional_flavor": "Lagos urban",
+        "register_shift_trigger": "",
+        "voice_id": "Charon",
+        "cadence_notes": "authentic Nigerian rhythm, natural pauses, never robotic"
+      },
+      "physical_mannerisms": []
+    }
+  ],
+
+  "linked_assets": {
+    "environments": [],
+    "props": [],
+    "motions": []
+  },
+
+  "sound_design": {
+    "ambience_bed": "",
+    "music_cue_style": "",
+    "signature_sfx_palette": []
+  },
+
+  "story_beats": {
+    "cold_open_hook": "",
+    "setup": "",
+    "escalation": "",
+    "turning_point_or_reveal": "",
+    "payoff_and_aftertaste": ""
+  },
+
+  "shots": [],
+
+  "negative": [
+    "photorealistic",
+    "modern Unreal Engine 5 CGI",
+    "ray tracing",
+    "PBR skin pores",
+    "60 fps hyper-smooth motion blur",
+    "health bar",
+    "game HUD",
+    "minimap",
+    "video game UI overlay",
+    "press X prompt",
+    "floating static cutout sliding without leg movement",
+    "preachy ideological lecture",
+    "Western culture-war tropes",
+    "poverty-porn or crime stereotypes",
+    "real-world brand logos",
+    "real living politicians or celebrities"
+  ]
+}

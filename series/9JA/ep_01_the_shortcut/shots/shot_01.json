@@ -1,0 +1,17 @@
+{
+  "shot_id": "SHOT_01",
+  "start_s": 0.0,
+  "end_s": 4.5,
+  "duration_s": 4.5,
+  "shot_purpose": "Cold-open hook & Nigerian road establishing shot",
+  "environment_slug": "nigerian_road",
+  "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Chidi",
+    "Uncle Tunde"
+  ],
+  "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Low-angle wide establishing shot along the dusty Nigerian expressway shoulder. Lighting: Warm golden late-afternoon Nigerian sun, subtle heat haze over asphalt. Characters on screen: Chidi, Uncle Tunde. Props: worn brown CV envelope, vulcanizer bench and stacked tires. Physical animation (anticipation, action, follow-through): Chidi walks in with weary alternating-leg steps, shoulders slumped, stops beside the vulcanizer shed and dips his head with tired follow-through.. Object & environment physics: Light wind sways chunky low-poly mango leaves; a passing vehicle kicks up low-poly road dust.. Acting/dialogue beat: Chidi (tired, half-laughing at himself): \"Uncle Tunde, four interviews. Four 'we'll call you.'\". Audio/SFX cue: distant danfo horn; dry gravel footsteps; afternoon cicadas.",
+  "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Low-angle wide establishing shot along the dusty Nigerian expressway shoulder. Characters: Chidi, Uncle Tunde. Moment: Chidi walks in with weary alternating-leg steps, shoulders slumped, stops beside the vulcanizer shed and dips his head with tired follow-through.. Lighting: Warm golden late-afternoon Nigerian sun, subtle heat haze over asphalt.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

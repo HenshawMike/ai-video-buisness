@@ -1,0 +1,16 @@
+{
+  "shot_id": "SHOT_06",
+  "start_s": 25.5,
+  "end_s": 31.5,
+  "duration_s": 6.0,
+  "shot_purpose": "Bola dismisses hesitation and pushes the shortcut",
+  "environment_slug": "nigerian_road",
+  "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Bola"
+  ],
+  "video_prompt": "Clean cinematic 9:16 frame, 6.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Slightly low-angle medium close-up on Bola inside the car. Lighting: Dim interior with warm window rim light. Characters on screen: Bola. Props: steering wheel. Physical animation (anticipation, action, follow-through): Bola throws a broad dismissive forearm wave, chuckles, then leans forward urgently with narrowed eyes.. Object & environment physics: Engine idles steadily.. Acting/dialogue beat: Bola (impatient, fast Lagos street Pidgin): \"Abeg, leave university grammar! Sign one clearing paper, collect alert, disappear. Everybody dey do am!\". Audio/SFX cue: low engine rumble.",
+  "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Slightly low-angle medium close-up on Bola inside the car. Characters: Bola. Moment: Bola throws a broad dismissive forearm wave, chuckles, then leans forward urgently with narrowed eyes.. Lighting: Dim interior with warm window rim light.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

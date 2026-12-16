@@ -1,0 +1,285 @@
+{
+  "schema_version": "2.0",
+  "_how_to_use": "Character files only contain what differs. Everything else inherits these defaults. Keys starting with underscore are hints and are ignored by the compiler.",
+
+  "meta": {
+    "character_id": "",
+    "name": "",
+    "role": "",
+    "genre_flavor": "action",
+    "_genre_options": "action | jrpg | horror | comedy | racing | sports | stealth | fighting",
+    "era_variant": "mid_2003_2004",
+    "_era_options": "early_2000_2002 | mid_2003_2004 | late_2005_2006",
+    "revision": 1,
+    "notes": ""
+  },
+
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "_subject_type_options": "fictional | self | consenting_adult_real | licensed",
+    "is_adult": true,
+    "consent_confirmed": false,
+    "public_figure": false,
+    "commercial_use": false,
+    "ai_disclosure_label": true,
+    "logo_policy": "blank",
+    "_logo_policy_options": "blank | generic_invented | original_owned | reference_personal_use_only"
+  },
+
+  "render_target": {
+    "tool": "",
+    "model_version": "",
+    "seed": null,
+    "aspect_ratio": "9:16",
+    "game_window": "4:3 pillarbox inside canvas",
+    "views": ["front", "three_quarter", "side", "back"],
+    "sheet_pose": "neutral A-pose turnaround character sheet",
+    "sheet_background": "flat neutral grey #808080 background, no scene, no UI",
+    "background": "neutral grey for character sheet, scene for story frames"
+  },
+
+  "ps2_technical": {
+    "triangle_budget": 8000,
+    "lod": "single",
+    "texture": {
+      "face_px": 512,
+      "body_px": 256,
+      "indexed_colors": 256,
+      "filtering": "bilinear",
+      "mipmaps": "limited",
+      "atlas": true,
+      "baked_detail": ["cloth folds", "shadows", "pockets", "stubble"]
+    },
+    "shading": {
+      "lighting": "vertex_lit_fixed_function",
+      "light_count": 2,
+      "global_illumination": false,
+      "pbr": false,
+      "specular": "fake_env_map_on_metal_only",
+      "subsurface": false,
+      "cel_outline": false
+    },
+    "shadow": "blob",
+    "self_shadowing": false,
+    "geometry": {
+      "facets": "visible at elbows, knees and shoulders",
+      "hands": "mitten_simplified_fingers",
+      "feet": "wedge",
+      "accessories_as": "flat_single_sided_planes",
+      "seams": "visible at neck and waist"
+    },
+    "rig": {
+      "bones": 40,
+      "skin_weights_per_vertex": 3,
+      "twist_artifact": "candy_wrapper_at_wrist",
+      "ik": "feet_only",
+      "ragdoll": false
+    },
+    "artifacts": ["aliasing jaggies", "texture blur", "seam lines", "z-fighting on overlaps", "stiff neck", "pop-in behind fog"],
+    "output": {
+      "interlaced_480i_softness": true,
+      "fog": "soft distance fog",
+      "colour_banding": true
+    }
+  },
+
+  "identity": {
+    "age_range": "25-35",
+    "sex_presentation": "",
+    "height_cm": 175,
+    "build": "average",
+    "posture": "stiff default stance"
+  },
+
+  "body": {
+    "head_to_body_ratio": "1:6.5",
+    "shoulder_width": "medium",
+    "torso": "",
+    "arms": "",
+    "legs": "",
+    "hands_size": "slightly oversized",
+    "feet_size": "slightly oversized",
+    "neck": "short and stiff"
+  },
+
+  "skin": {
+    "monk_scale": null,
+    "_monk_hint": "Monk Skin Tone scale, 1 (lightest) to 10 (darkest)",
+    "fitzpatrick": "",
+    "undertone": "",
+    "_undertone_options": "warm | cool | neutral | olive | red",
+    "tone_description": "",
+    "_tone_description_hint": "plain-English complexion anchor paired with hexes (e.g. 'deep warm espresso-brown skin', 'light neutral ivory skin')",
+    "hex_base": "",
+    "hex_shadow": "",
+    "hex_highlight": "",
+    "finish": "waxy matte",
+    "baked_shadow_strength": "medium",
+    "marks": [],
+    "tone_lock": true,
+    "lighting_compensation": "keep midtones at hex_base, never grey out or wash out the skin, highlights stay near hex_highlight"
+  },
+
+  "face": {
+    "likeness": {
+      "mode": "none_original_design",
+      "_mode_options": "none_original_design | reference_image",
+      "reference_images": [],
+      "strength": 0.7,
+      "anchors": {
+        "face_shape": "",
+        "brow_shape": "",
+        "eye_shape_and_spacing": "",
+        "nose": "",
+        "lips": "",
+        "jaw_and_chin": "",
+        "hairline": "",
+        "facial_hair": "",
+        "glasses": "",
+        "distinguishing_marks": ""
+      },
+      "ps2_stylization_floor": "keep low-poly texture-level detail, never add pores, individual lashes or photoreal skin"
+    },
+    "shape": "oval",
+    "forehead": "medium",
+    "brows": { "shape": "straight", "thickness": "medium", "color_hex": "" },
+    "eyes": {
+      "rendering": "flat_textured",
+      "_rendering_options": "flat_textured | simple_spheres",
+      "size": "medium",
+      "spacing": "average",
+      "color_hex": "",
+      "highlight": "single painted dot"
+    },
+    "nose": "simple wedge",
+    "mouth": { "lips": "medium", "resting": "closed neutral", "lipsync": "mouth flap, 2 to 3 shapes" },
+    "jaw_chin": "",
+    "cheeks": "flat painted shading",
+    "ears": "simple",
+    "facial_hair": "none",
+    "glasses": "none",
+    "marks": [],
+    "expression_set": ["neutral", "angry", "happy", "surprised", "sad"],
+    "expression_in_use": "neutral",
+    "eye_direction": "forward",
+    "blink": "texture swap"
+  },
+
+  "hair": {
+    "texture_type": "",
+    "_texture_hint": "1A straight to 4C tightly coiled",
+    "style": "",
+    "length": "",
+    "color_hex": "",
+    "construction": "solid_sculpted_chunk",
+    "_construction_options": "solid_sculpted_chunk | alpha_cards | hybrid",
+    "hairline": "",
+    "edge_treatment": "hard cut edges with alpha fringe",
+    "physics": "none",
+    "sorting_artifacts": false,
+    "accessories": []
+  },
+
+  "clothing": {
+    "layers": [
+      {
+        "slot": "top",
+        "_slot_options": "undershirt | top | outerwear | bottom | belt | gloves | headwear | other",
+        "garment": "",
+        "color_hex": "",
+        "material_look": "",
+        "pattern": "",
+        "fit": "",
+        "reference_image": "",
+        "ps2_translation": "painted_on_texture",
+        "_translation_options": "painted_on_texture | separate_mesh | flat_card",
+        "logo_policy_override": "",
+        "wear": ""
+      }
+    ]
+  },
+
+  "footwear": {
+    "type": "",
+    "color_hex": "",
+    "sole": "wedge block",
+    "laces": "painted on",
+    "reference_image": "",
+    "logo_policy_override": "",
+    "wear": ""
+  },
+
+  "accessories": [],
+
+  "palette": {
+    "primary": "",
+    "secondary": "",
+    "accent": "",
+    "outline": "",
+    "max_colors": 16,
+    "banding": true,
+    "saturation": "muted"
+  },
+
+  "animation": {
+    "idle": "stiff breathing sway",
+    "walk": "floaty with foot sliding on turns",
+    "run": "",
+    "signature_move": "",
+    "secondary_motion": "hair and clothes follow the body rigidly",
+    "loop_style": "canned loops",
+    "fps": 30
+  },
+
+  "voice_personality": {
+    "voice": "",
+    "catchphrase": "",
+    "temperament": "",
+    "backstory_one_line": "",
+    "speech_style": "short subtitled lines in a bordered dialogue box"
+  },
+
+  "pose_and_camera": {
+    "pose": "stiff idle",
+    "camera": "third-person over-the-shoulder game camera",
+    "framing": "full body",
+    "angle": "eye level",
+    "lens": "wide game field of view"
+  },
+
+  "scene": {
+    "location": "",
+    "time_of_day": "",
+    "fog": "soft",
+    "props": [],
+    "ui_overlay": [],
+    "lighting_mood": "flat ambient with one directional light"
+  },
+
+  "consistency": {
+    "identity_lock_tokens": [],
+    "must_keep": ["skin hex values", "hair silhouette", "palette", "signature accessory"],
+    "may_vary": ["pose", "expression", "scene"],
+    "reference_sheet_first": true,
+    "drift_checklist": [
+      "skin tone matches hex_base",
+      "hair construction and silhouette unchanged",
+      "outfit colours and layers unchanged",
+      "footwear unchanged",
+      "still reads as low-poly PS2, not modern render"
+    ]
+  },
+
+  "negative": [
+    "photorealistic", "4k", "ray tracing", "subsurface scattering", "PBR materials",
+    "visible skin pores", "individual hair strands", "cinematic depth of field",
+    "modern game graphics", "smooth high-poly shading", "volumetric lighting", "film grain",
+    "health bar", "game HUD", "minimap", "video game UI overlay"
+  ],
+
+  "export": {
+    "formats": ["png"],
+    "upscale": "none",
+    "post": ["CRT filter", "dither", "4:3 pillarbox", "bitmap font dialogue"]
+  }
+}

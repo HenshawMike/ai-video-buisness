@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "environment_id": "ENV-02",
+    "name": "Nigerian Road",
+    "location_type": "exterior_urban",
+    "genre_flavor": "racing",
+    "era_variant": "mid_2003_2004",
+    "notes": "PS2-era rolling Nigerian dual-carriageway expressway inspired by real highway reference; black-and-white striped median barrier, yellow shoulder line, lush tropical foliage banks, and hazy daytime distance fog."
+  },
+  "safety_and_rights": {
+    "place_type": "public_space_real",
+    "commercial_use": false,
+    "signage_policy": "blank",
+    "strip_bystanders_and_plates": true
+  },
+  "render_target": {
+    "aspect_ratio": "9:16",
+    "social_framing_mode": "full_9_16",
+    "empty_set": true,
+    "staging_zone_clear": "keep foreground asphalt lanes and lower-third road clear for vehicles, characters, or PS2 dialogue box"
+  },
+  "location_reference": {
+    "mode": "reference_image",
+    "reference_images": [
+      "reference_location.jpg"
+    ],
+    "strength": 0.65,
+    "spatial_anchors": {
+      "layout_footprint": "sweeping dual-carriageway highway dipping into a gentle valley and climbing steeply up a straight hill into distant haze",
+      "doors_and_windows": "open highway corridor framed by dense green tropical tree banks on both sides",
+      "floor_and_wall_materials": "sun-faded grey asphalt with bold yellow shoulder line, dashed white lane markers, and thick black-and-white vertical-striped concrete median barrier",
+      "signature_fixtures": "continuous black-and-white painted concrete Jersey barrier running along the center divide",
+      "color_mood": "bright hazy tropical midday light, faded asphalt grey, warm ochre-yellow edge line, deep tropical green foliage, pale misty horizon"
+    },
+    "ps2_stylization_floor": "simplify the real highway into 256px repeating asphalt textures, blocky concrete median segments, and layered alpha-cutout PS2 tree cards; remove all cars, people, and license plates"
+  },
+  "architecture": {
+    "footprint": "long rolling four-lane Nigerian dual-carriageway expressway dipping into a shallow valley and rising up a long straight hill into the distance",
+    "floor": {
+      "material": "sun-faded matte grey asphalt tarmac",
+      "color_description": "dusty medium-grey asphalt",
+      "color_hex": "#6E7276",
+      "tiling_look": "visibly repeating 256px grainy asphalt tiles with painted bold yellow shoulder line #C8A23C and dashed white lane stripes",
+      "wear": "subtle darker baked tire tracks and dusty reddish-brown earth along road edge"
+    },
+    "walls": {
+      "material": "low-poly grassy earthen embankments covered in dense layered tropical foliage cards",
+      "color_description": "deep tropical olive-green bush",
+      "color_hex": "#3B5428",
+      "trim": "narrow dusty gravel and red-earth shoulder verge",
+      "painted_features": "flat layered alpha-cutout tropical trees, palms, and thick roadside shrubbery lining both embankments"
+    },
+    "ceiling_or_overhang": {
+      "style": "open hazy tropical daylight sky",
+      "color_hex": "#C8D0D4",
+      "fixtures": "none"
+    },
+    "boundaries": "steep dense green tree embankments on left and right, road crest dissolving into pale daytime PS2 distance fog ahead"
+  },
+  "atmosphere": {
+    "time_of_day": "day",
+    "weather": "clear",
+    "ps2_weather_translation": "bright hazy West African midday sun with warm pale humidity distance fog swallowing the far hilltop",
+    "lighting": {
+      "mood": "bright flat midday ambient sunlight with soft baked shadows under the median barrier and roadside trees",
+      "key_light_description": "warm hazy tropical sun",
+      "key_light_hex": "#E8DFC8",
+      "ambient_hex": "#9AA4A8",
+      "shadow_tint_hex": "#3B4044"
+    },
+    "fog": {
+      "density": "medium",
+      "draw_distance": "medium 55m clip into pale hazy horizon fog",
+      "color_description": "pale dusty silver-grey haze",
+      "color_hex": "#C8D0D4"
+    },
+    "skybox": {
+      "visible": true,
+      "style": "low-res pale hazy skybox gradient with flat soft daytime clouds"
+    }
+  },
+  "hero_props": [
+    {
+      "slot": "prop_median_barrier",
+      "item": "continuous concrete Jersey median barrier painted in alternating vertical black and white stripes",
+      "placement": "running along the entire center divide down the valley and up the distant hill",
+      "color_description": "weathered black and off-white alternating stripes",
+      "color_hex": "#D8D8D4",
+      "ps2_translation": "blocky_low_poly_mesh",
+      "wear": "baked road dust and grime along the bottom edge"
+    },
+    {
+      "slot": "prop_roadside_trees",
+      "item": "dense clusters of tropical roadside trees and wild highway bush",
+      "placement": "banking both left and right sides of the expressway",
+      "color_description": "deep tropical green and muted olive",
+      "color_hex": "#3B5428",
+      "ps2_translation": "flat_alpha_card"
+    }
+  ],
+  "food_and_consumables": [],
+  "signage_and_decals": {
+    "items": [],
+    "text_treatment": "completely unbranded clean highway with no billboards or readable signs"
+  },
+  "palette": {
+    "primary": "#6E7276",
+    "secondary": "#3B5428",
+    "accent": "#C8A23C",
+    "fog": "#C8D0D4"
+  },
+  "camera_and_framing": {
+    "angle": "wide_establishing",
+    "camera_height": "elevated third-person chase-cam height 2.1m",
+    "lens": "wide PS2 racing game field of view 70 degrees",
+    "composition": "sweeping foreground right-hand lanes with bold yellow edge line leading down the valley and straight up the distant climbing hill"
+  },
+  "ambient_motion_and_audio": {
+    "camera_motion": "steady forward PS2 highway glide along the right lane",
+    "world_motion": "subtle heat-haze shimmer over distant asphalt crest, gentle sway of flat alpha-card roadside leaves",
+    "soundscape": "warm open highway wind, distant tropical cicadas, faint low-fi air rush"
+  },
+  "consistency": {
+    "landmark_lock_tokens": [
+      "ENV-02 Nigerian Road",
+      "alternating black-and-white vertical-striped concrete Jersey median barrier",
+      "bold yellow shoulder edge line on faded grey asphalt dipping into valley and climbing steep distant hill",
+      "dense tropical green PS2 alpha-card foliage lining both embankments under pale hazy midday fog"
+    ]
+  }
+}

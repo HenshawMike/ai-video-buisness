@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "environment_id": "ENV-03",
+    "name": "Dark Slate Elevator Lobby",
+    "location_type": "interior",
+    "genre_flavor": "action",
+    "era_variant": "mid_2003_2004",
+    "notes": "PS2-era dark matte charcoal elevator lobby inspired by uploaded elevator photo; brushed steel double doors, floor indicator, glowing green-and-yellow blank digital wall screen, silver call-button panels, and scuffed concrete floor."
+  },
+  "safety_and_rights": {
+    "place_type": "public_space_real",
+    "commercial_use": false,
+    "signage_policy": "blank",
+    "strip_bystanders_and_plates": true
+  },
+  "render_target": {
+    "aspect_ratio": "16:9",
+    "social_framing_mode": "widescreen_16_9",
+    "empty_set": true,
+    "staging_zone_clear": "keep foreground concrete floor in front of elevator doors wide open and clear for Marco Vega and PS2 dialogue box"
+  },
+  "location_reference": {
+    "mode": "reference_image",
+    "reference_images": [
+      "reference_location.png"
+    ],
+    "strength": 0.68,
+    "spatial_anchors": {
+      "layout_footprint": "modern dark charcoal-walled elevator lobby with recessed brushed-steel double elevator doors on the left-center and a vertical glowing screen flanked by two silver call-button panels on the right wall",
+      "doors_and_windows": "recessed brushed-steel double elevator doors with dark doorway surround and small glowing digital floor indicator box above",
+      "floor_and_wall_materials": "matte charcoal-black textured plaster wall and scuffed medium-dark grey concrete floor",
+      "signature_fixtures": "vertical silver-framed glowing green-and-yellow digital display panel between two slim vertical brushed-silver call-button plates, plus a round white smoke detector on the dark ceiling",
+      "color_mood": "moody cool dark charcoal, brushed silver steel, soft overhead white-cool spill, warm green-yellow screen glow"
+    },
+    "ps2_stylization_floor": "simplify into 256px repeating matte charcoal plaster and concrete floor textures, blocky low-poly elevator doorframe, blurry 128px unbranded pixel screen graphic, zero photorealism or readable brand text"
+  },
+  "architecture": {
+    "footprint": "compact dark-walled elevator lobby with recessed brushed-steel double elevator doors on the left-center and a long matte charcoal wall to the right",
+    "floor": {
+      "material": "scuffed matte dark-grey concrete tiles",
+      "color_description": "muted dark slate concrete",
+      "color_hex": "#3D4046",
+      "tiling_look": "visibly repeating 256px concrete slab tiles with baked grime along baseboards",
+      "wear": "dull worn scuff marks in front of elevator threshold"
+    },
+    "walls": {
+      "material": "matte dark charcoal-black stucco plaster",
+      "color_description": "deep matte charcoal-black",
+      "color_hex": "#222428",
+      "trim": "sharp dark recessed metal elevator doorway frame",
+      "painted_features": "recessed brushed-steel double elevator doors #8D9196 with center seam and blurred painted metal sheen"
+    },
+    "ceiling_or_overhang": {
+      "style": "flat dark matte charcoal ceiling slab",
+      "color_hex": "#1A1B1E",
+      "fixtures": "low-poly 8-sided white plastic smoke detector disk mounted above elevator"
+    },
+    "boundaries": "closed brushed-steel elevator doors and matte dark lobby wall with shadowy corridor fade on far right"
+  },
+  "atmosphere": {
+    "time_of_day": "night",
+    "weather": "clear",
+    "lighting": {
+      "mood": "moody dim cool-grey ambient fill with a soft overhead elevator doorway light pool and subtle green-yellow glow from the right wall display",
+      "key_light_description": "cool overhead fluorescent white-grey",
+      "key_light_hex": "#C6CCD4",
+      "ambient_hex": "#24272E",
+      "shadow_tint_hex": "#101216"
+    },
+    "fog": {
+      "density": "light",
+      "draw_distance": "short 20m dark corridor haze",
+      "color_description": "dark charcoal-slate",
+      "color_hex": "#181A20"
+    },
+    "skybox": {
+      "visible": false
+    }
+  },
+  "hero_props": [
+    {
+      "slot": "prop_elevator_doors",
+      "item": "recessed brushed-steel double elevator doors with small digital floor indicator above",
+      "placement": "left-center of the lobby wall",
+      "color_description": "matte brushed silver-grey steel",
+      "color_hex": "#8D9196",
+      "ps2_translation": "blocky_low_poly_mesh",
+      "wear": "fake blurry vertical metal highlight streaks"
+    },
+    {
+      "slot": "prop_wall_screen",
+      "item": "vertical silver-framed glowing retro digital display screen showing a blurry unbranded green-and-yellow pixel graphic",
+      "placement": "mounted on the dark charcoal wall to the right of the elevator",
+      "color_description": "bright retro green and yellow glow in silver frame",
+      "color_hex": "#4E9A38",
+      "ps2_translation": "flat_alpha_card"
+    },
+    {
+      "slot": "prop_call_panels",
+      "item": "two slim vertical brushed-silver elevator call-button plates with two round painted buttons each",
+      "placement": "flanking the left and right sides of the digital display screen",
+      "color_description": "dull brushed silver",
+      "color_hex": "#B8BCC2",
+      "ps2_translation": "painted_on_surface"
+    }
+  ],
+  "signage_and_decals": {
+    "items": [
+      "small glowing floor indicator showing up arrow and digit 3 above elevator",
+      "blurred unbranded green-and-yellow pixel graphic on wall screen with illegible horizontal bars"
+    ]
+  },
+  "palette": {
+    "primary": "#222428",
+    "secondary": "#8D9196",
+    "accent": "#4E9A38",
+    "fog": "#181A20"
+  },
+  "camera_and_framing": {
+    "angle": "wide_establishing",
+    "camera_height": "third-person eye level 1.65m",
+    "lens": "wide PS2 game field of view 68 degrees",
+    "composition": "angled slight three-quarter view showing brushed-steel elevator doors on left-center, glowing green wall screen and silver call panels on right, and wide open concrete floor foreground"
+  },
+  "consistency": {
+    "landmark_lock_tokens": [
+      "ENV-03 Dark Slate Elevator Lobby",
+      "matte charcoal-black lobby wall with recessed brushed-steel double elevator doors",
+      "glowing unbranded green-and-yellow vertical wall screen flanked by two slim silver call-button plates",
+      "scuffed dark concrete floor and white ceiling smoke detector"
+    ]
+  }
+}

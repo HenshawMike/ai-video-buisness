@@ -1,0 +1,157 @@
+{
+  "schema_version": "2.0",
+  "_how_to_use": "Motion files only contain what differs. Everything else inherits these defaults. Keys starting with underscore are hints and are ignored by the compiler.",
+
+  "meta": {
+    "motion_id": "",
+    "name": "",
+    "category": "dialogue_reaction",
+    "_category_options": "idle | locomotion | dialogue_reaction | action_combat | comedic_beat | environmental_reaction",
+    "motion_tier": "upgraded_ps2_plus",
+    "_motion_tier_options": "authentic_2001_rigid | upgraded_ps2_plus",
+    "era_variant": "mid_2003_2004",
+    "_era_options": "early_2000_2002 | mid_2003_2004 | late_2005_2006",
+    "revision": 1,
+    "notes": ""
+  },
+
+  "character_link": {
+    "character_slug": "",
+    "_slug_hint": "Optional folder name inside the_character_engine/ (e.g. 'mia', 'jake', 'marco_vega') to auto-link character sheet and identity lock tokens",
+    "character_summary_override": "",
+    "character_sheet_override": ""
+  },
+
+  "safety_and_rights": {
+    "source_type": "original_preset",
+    "_source_type_options": "original_preset | self_recorded | consenting_adult_real | licensed_stock | synthetic_mannequin",
+    "is_adult": true,
+    "consent_confirmed": false,
+    "public_figure": false,
+    "commercial_use": false,
+    "ai_disclosure_label": true
+  },
+
+  "pose_and_reaction_reference": {
+    "mode": "none_preset",
+    "_mode_options": "none_preset | pose_image | reaction_video",
+    "reference_files": [],
+    "strength": 0.7,
+    "transfer_rule": "transfer ONLY body posture, hand gesture, head angle, and reaction timing from the reference; ignore the reference person's face, skin, hair, and clothes completely",
+    "motion_anchors": {
+      "head_tilt": "",
+      "brow_and_eye_cue": "",
+      "mouth_cue": "",
+      "hand_and_arm_pose": "",
+      "torso_lean": "",
+      "timing_beat": ""
+    }
+  },
+
+  "ps2_motion_rules": {
+    "fps": 30,
+    "motion_blur": false,
+    "rig_bones_feel": "35-to-45-bone PS2 game rig with slight arcade snappiness and angular joint bends",
+    "hands_grammar": "broad expressive forearm and chunky/mitten-hand gestures rather than micro finger acting",
+    "foot_grounding": "clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow",
+    "transitions": "crisp 0.15s game-engine state transitions between poses"
+  },
+
+  "body_and_gestures": {
+    "gesture_preset": "street_talk_hand_chop",
+    "_preset_options": "street_talk_hand_chop | unbothered_chin_nod | suspicious_side_eye | broad_palm_shrug | walk_in_and_stop | lean_in_confrontation | laugh_and_head_shake | startled_recoil | custom",
+    "starting_stance": "relaxed PS2 idle breathing sway, arms slightly clear of torso",
+    "primary_action": "",
+    "secondary_gesture": "",
+    "ending_stance": "settles cleanly back into PS2 idle breathing sway"
+  },
+
+  "facial_and_lipsync": {
+    "expression_arc": "neutral -> expressive reaction -> composed settle",
+    "brow_and_eye_acting": "expressive low-poly brow shifts and quick eye glances (PS2+ upgrade without photoreal face muscles)",
+    "lipsync_style": "4-to-5 discrete audio-synced PS2 mouth-flap shapes, zero realistic Pixar cheek deformation",
+    "blink_style": "crisp 2-frame texture-swap blinks"
+  },
+
+  "environmental_interaction": {
+    "wind": {
+      "enabled": false,
+      "strength": "none",
+      "_strength_options": "none | light_breeze | medium_gust | strong_wind",
+      "direction": "left to right",
+      "hair_ps2_translation": "hair sways in chunky sculpted clusters and layered alpha-card fringes with stiff spring-bone lag, never individual strand simulation",
+      "cloth_ps2_translation": "loose shirt/jacket hems and straps ripple with subtle low-poly vertex wave while core outfit stays rigid, never modern cloth simulation"
+    },
+    "water_and_wetness": {
+      "enabled": false,
+      "event": "none",
+      "_event_options": "none | puddle_splash | steady_rain | water_drip",
+      "splash_ps2_translation": "burst of chunky flat white translucent alpha-sprite droplet cards and simple expanding puddle rings",
+      "wet_cloth_ps2_translation": "splashed clothing area darkens to a wet-patch texture tint with faint matte-waxy sheen, zero PBR ray-traced wetness or photoreal translucency",
+      "wet_skin_ps2_translation": "subtle painted specular highlight streak on skin, zero photoreal water beads"
+    },
+    "dust_and_impacts": {
+      "enabled": false,
+      "effect": "",
+      "ps2_translation": "flat rotating low-res grey alpha dust puff sprites near feet"
+    }
+  },
+
+  "timeline_beats": [
+    {
+      "time": "0-2s",
+      "action": "",
+      "expression": "",
+      "env_trigger": ""
+    }
+  ],
+
+  "camera_and_timing": {
+    "duration_sec": 6,
+    "aspect_ratio": "9:16",
+    "shot_type": "medium full-body PS2 cutscene shot",
+    "camera_motion": "steady eye-level PS2 cutscene camera with subtle linear push-in on reaction beat, zero handheld shake"
+  },
+
+  "audio_and_dialogue": {
+    "spoken_line": "",
+    "voice_direction": "clear expressive delivery synced to PS2 mouth-flap timing",
+    "sfx": [],
+    "ambience": ""
+  },
+
+  "consistency": {
+    "motion_lock_tokens": [],
+    "must_keep": [
+      "low-poly PS2 mesh, angular facets, and 256/512px texture level throughout the entire clip",
+      "chunky PS2 hair/cloth physics translation (never modern strand or cloth sim)",
+      "30 fps crisp unblurred game feel",
+      "grounded dark blob shadow under feet"
+    ],
+    "drift_checklist": [
+      "character stayed low-poly PS2 from first frame to last frame (no mid-clip Pixar/photoreal drift)",
+      "wind/water effects stayed in PS2 chunky cluster & alpha-sprite style (no modern PBR wetness or strand hair)",
+      "pose/reaction transferred cleanly without copying the reference person's identity",
+      "gestures and mouth-flap lip-sync hit the dialogue beats cleanly",
+      "30 fps crisp look with zero cinematic motion blur"
+    ]
+  },
+
+  "negative": [
+    "photorealistic",
+    "Unreal Engine 5",
+    "Pixar smooth animation",
+    "Disney facial muscles",
+    "individual hair strand simulation",
+    "Marvelous Designer cloth simulation",
+    "PBR wet fabric reflections",
+    "photoreal water beads",
+    "cinematic motion blur",
+    "handheld shaky cam",
+    "60fps smooth interpolation",
+    "4k",
+    "ray tracing",
+    "subsurface scattering",
+    "brand logos"
+  ]
+}

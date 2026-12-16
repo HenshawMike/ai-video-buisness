@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "env_id": "ENV-05",
+    "name": "THE BARISTER Exterior",
+    "slug": "the_barister_exterior",
+    "env_type": "exterior",
+    "era_variant": "mid_2003_2004",
+    "notes": "Permanent exterior facade and Nigerian neighbourhood street for Series #1 THE BARISTER."
+  },
+  "safety_and_rights": {
+    "location_type": "fictional",
+    "commercial_use": true,
+    "signage_policy": "fictional_only",
+    "strip_bystanders_and_plates": true
+  },
+  "render_target": {
+    "aspect_ratio": "16:9",
+    "empty_set": true
+  },
+  "atmosphere": {
+    "time_of_day": "night",
+    "weather": "clear",
+    "fog_hex": "#161B26",
+    "lighting_mood": "deep Nigerian night sky with warm amber doorway spill, illuminated THE BARISTER facade sign, glowing streetlamps, and distant Nigerian city skyline lights"
+  },
+  "palette": {
+    "walls": "#B8A68E",
+    "floor": "#2E3034",
+    "accent": "#E59A38",
+    "shadow": "#12151C"
+  },
+  "architecture_and_zones": {
+    "facade": "Lived-in two-storey Nigerian urban concrete-and-plaster neighbourhood building with tiled veranda step, dark metal railing, tall glowing glass windows, and bold illuminated sign reading THE BARISTER",
+    "street": "Paved Nigerian neighbourhood road with black-and-white painted concrete median curb, roadside drainage channel, utility poles with overhead cables, palm trees, and neighbouring small shops",
+    "skyline": "Residential compounds with pitched roofs and a glowing Nigerian urban city skyline on the dark night horizon"
+  }
+}

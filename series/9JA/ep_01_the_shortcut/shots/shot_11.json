@@ -1,0 +1,17 @@
+{
+  "shot_id": "SHOT_11",
+  "start_s": 51.5,
+  "end_s": 56.0,
+  "duration_s": 4.5,
+  "shot_purpose": "Warm resolution & earned moral line",
+  "environment_slug": "nigerian_road",
+  "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Chidi",
+    "Uncle Tunde"
+  ],
+  "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Warm medium two-shot under the mango tree. Lighting: Golden hour shade with soft warm rim light. Characters on screen: Chidi, Uncle Tunde. Props: plastic cooler, cold sachet of pure water, overturned plastic crate. Physical animation (anticipation, action, follow-through): Chidi walks back naturally and sits on an overturned crate; Uncle Tunde reaches into a cooler without looking and tosses a cold water sachet; Chidi catches it cleanly with natural hand follow-through.. Object & environment physics: Water sachet arcs cleanly through the air into Chidi's hands.. Acting/dialogue beat: Uncle Tunde (quiet smile, warm dry wisdom): \"Fast money always leaves the engine on.\". Audio/SFX cue: soft plastic sachet catch; warm Highlife guitar.",
+  "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Warm medium two-shot under the mango tree. Characters: Chidi, Uncle Tunde. Moment: Chidi walks back naturally and sits on an overturned crate; Uncle Tunde reaches into a cooler without looking and tosses a cold water sachet; Chidi catches it cleanly with natural hand follow-through.. Lighting: Golden hour shade with soft warm rim light.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}

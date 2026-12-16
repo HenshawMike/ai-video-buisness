@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "prop_id": "PR-01",
+    "name": "Retro Boombox",
+    "category": "electronics",
+    "era_variant": "mid_2003_2004",
+    "notes": "Reusable PS2-era street boombox prop for Mia's DJ loft, Marco's rooftop, or Jake's garage; completely unbranded."
+  },
+  "safety_and_rights": {
+    "source_type": "fictional",
+    "commercial_use": false,
+    "logo_policy": "blank"
+  },
+  "ps2_technical": {
+    "triangle_budget": 650,
+    "texture_px": 128
+  },
+  "appearance": {
+    "form_description": "chunky boxy rectangular 1990s-early-2000s portable dual-cassette boombox with thick top carry handle, two large 8-sided circular speaker grilles, central cassette deck, and angled telescopic metal antenna",
+    "scale_reference": "approx 60 cm wide portable street stereo",
+    "material_look": "matte brushed dark silver-grey plastic body with dark charcoal speaker grilles and dull chrome rings",
+    "primary_color_description": "matte brushed gunmetal silver-grey",
+    "primary_color_hex": "#7D828A",
+    "secondary_color_description": "dark charcoal black",
+    "secondary_color_hex": "#1D1E22",
+    "accent_color_description": "warm amber-orange LED equalizer bar",
+    "accent_color_hex": "#E08A2E",
+    "key_details": [
+      "two large octagonal faceted speaker cones behind painted-on mesh grilles",
+      "central dual cassette doors with painted-on translucent dark windows",
+      "row of chunky low-poly top control buttons",
+      "two faceted circular volume and tuning dials",
+      "thin angled telescopic metal antenna on rear right corner",
+      "blank battery compartment panel and recessed vents on back"
+    ],
+    "emissive_details": "small flat glowing amber-orange and green painted LED equalizer bar above cassette deck",
+    "wear": "light baked grime in recesses, subtle scratched paint along corners"
+  },
+  "palette": {
+    "primary": "#7D828A",
+    "secondary": "#1D1E22",
+    "accent": "#E08A2E",
+    "outline": "#141416"
+  },
+  "consistency": {
+    "prop_lock_tokens": [
+      "PR-01 Retro Boombox",
+      "chunky gunmetal-grey dual-cassette boombox with octagonal charcoal speakers",
+      "glowing amber LED equalizer strip and angled telescopic antenna"
+    ]
+  }
+}

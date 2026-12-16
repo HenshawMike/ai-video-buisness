@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "motion_id": "MO-02",
+    "name": "Marco Vega Elevator PS2+ Cutscene",
+    "category": "dialogue_reaction",
+    "motion_tier": "upgraded_ps2_plus",
+    "era_variant": "mid_2003_2004",
+    "notes": "Upgraded PS2+ 10s elevator lobby cutscene for MV-01 Marco Vega set inside ENV-03 Dark Slate Elevator Lobby."
+  },
+  "character_link": {
+    "character_slug": "marco_vega"
+  },
+  "safety_and_rights": {
+    "source_type": "original_preset",
+    "is_adult": true,
+    "commercial_use": false
+  },
+  "body_and_gestures": {
+    "gesture_preset": "street_talk_hand_chop",
+    "starting_stance": "stepping out from the brushed-steel elevator doors in 3/4 view, broad-chested PS2 stance",
+    "primary_action": "walks two brisk athletic steps forward onto the dark concrete lobby floor, turns cleanly toward camera, delivers dry spoken line with expressive PS2+ head-bobs, slight torso lean-in, and broad forearm emphasis",
+    "secondary_gesture": "subtle annoyed brow shift and crisp 2-frame texture-swap blinks on the punchline",
+    "ending_stance": "settles cleanly back into broad-chested PS2 idle breathing sway in front of the dark slate wall"
+  },
+  "facial_and_lipsync": {
+    "expression_arc": "cool neutral -> dry annoyed brow furrow -> composed deadpan settle",
+    "brow_and_eye_acting": "expressive low-poly brow shifts and crisp 2-frame texture-swap blinks synced to pauses",
+    "lipsync_style": "4-state audio-synced PS2 mouth-flap shapes driven by voice amplitude",
+    "blink_style": "crisp 2-frame texture-swap blinks"
+  },
+  "environmental_interaction": {
+    "wind": {
+      "enabled": true,
+      "strength": "light_breeze",
+      "direction": "subtle lobby elevator-shaft draft",
+      "hair_ps2_translation": "minimal stiff chunk sway at hair tips only, core hair chunk stays solid",
+      "cloth_ps2_translation": "fitted compression tee stays completely rigid on torso"
+    },
+    "water_and_wetness": {
+      "enabled": false
+    }
+  },
+  "timeline_beats": [
+    {
+      "time": "0-2.8s",
+      "action": "Elevator chimes; Marco steps forward from the brushed-steel elevator doors in 3/4 view with grounded footsteps and turns to face the camera",
+      "expression": "cool neutral",
+      "env_trigger": "subtle green wall-screen glow pulse"
+    },
+    {
+      "time": "2.8-6.8s",
+      "action": "Marco delivers his line with PS2+ audio-synced 4-state mouth-flap lip-sync, rhythmic head-bobs, slight torso lean-in, and crisp 2-frame eye blinks",
+      "expression": "dry annoyed brow shift",
+      "env_trigger": "overhead fluorescent subtle hum"
+    },
+    {
+      "time": "6.8-10s",
+      "action": "Marco settles back into his broad-chested PS2 idle breathing sway as camera completes slow linear push-in and [X] CONTINUE blinks",
+      "expression": "composed deadpan",
+      "env_trigger": "lobby screen soft pulse"
+    }
+  ],
+  "camera_and_timing": {
+    "duration_sec": 10,
+    "aspect_ratio": "16:9",
+    "shot_type": "medium full-body PS2 cutscene shot",
+    "camera_motion": "smooth linear PS2 cutscene dolly push-in with subtle parallax across the dark slate elevator lobby"
+  },
+  "audio_and_dialogue": {
+    "spoken_line": "Look, man... I was just trying to finish my set. Now I gotta deal with this?",
+    "voice_direction": "calm, low, dry male voice (Charon TTS)",
+    "sfx": [
+      "elevator arrival chime",
+      "four muffled sneaker footsteps on concrete",
+      "subtle lobby fluorescent hum"
+    ],
+    "ambience": "quiet late-night elevator lobby air with subtle corridor slapback reverb"
+  },
+  "consistency": {
+    "motion_lock_tokens": [
+      "MO-02 Marco Vega PS2+ elevator lobby cutscene",
+      "4-state audio-synced PS2 mouth-flap lip-sync and crisp 2-frame eye blinks",
+      "rhythmic PS2+ head-bob and torso lean-in inside Dark Slate Elevator Lobby"
+    ]
+  }
+}

@@ -1,0 +1,683 @@
+{
+  "schema_version": "2.0",
+  "episode_id": "EP-01",
+  "title": "The Shortcut",
+  "slug": "the_shortcut",
+  "metrics": {
+    "mode": "production_packet",
+    "target_duration_s": 60.0,
+    "recommended_word_budget_min": 92,
+    "recommended_word_budget_max": 108,
+    "hard_word_ceiling": 138,
+    "shot_count": 12,
+    "actual_duration_s": 60.0,
+    "total_words": 85,
+    "estimated_speech_s": 38.64,
+    "estimated_silence_and_reaction_s": 21.36,
+    "silence_ratio": 0.356,
+    "silent_reaction_shots": 2
+  },
+  "warnings": [
+    "Linked character 'chidi' not found in the_character_engine/chidi/ (new episode character — generate sheet in the_character_engine before final render)",
+    "Linked character 'uncle_tunde' not found in the_character_engine/uncle_tunde/ (new episode character — generate sheet in the_character_engine before final render)",
+    "Linked character 'bola' not found in the_character_engine/bola/ (new episode character — generate sheet in the_character_engine before final render)"
+  ],
+  "resolved_assets": {
+    "characters": {
+      "chidi": {
+        "found": false,
+        "name": "Chidi"
+      },
+      "uncle_tunde": {
+        "found": false,
+        "name": "Uncle Tunde"
+      },
+      "bola": {
+        "found": false,
+        "name": "Bola"
+      }
+    },
+    "environments": {
+      "nigerian_road": {
+        "found": true,
+        "json_path": "the_environment_asset/nigerian_road/nigerian_road.json",
+        "name": "nigerian_road",
+        "establishing_shot": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg"
+      }
+    },
+    "props": {},
+    "motions": {}
+  },
+  "recommended_assets": {
+    "summary": {
+      "characters_ready": 0,
+      "characters_missing": 3,
+      "environments_ready": 1,
+      "environments_missing": 0,
+      "props_ready": 0,
+      "props_missing": 17,
+      "physics_motion_cues": 6,
+      "voice_lines_needed": 10,
+      "sfx_cues_needed": 29
+    },
+    "characters": [
+      {
+        "name": "Chidi",
+        "slug": "chidi",
+        "role": "protagonist",
+        "shot_appearances": 9,
+        "status": "create_in_character_engine",
+        "target_engine": "the_character_engine",
+        "existing_path": null,
+        "existing_sheets": [],
+        "action_needed": "Create 'chidi.json' in the_character_engine/ and compile with ps2_compile.py"
+      },
+      {
+        "name": "Uncle Tunde",
+        "slug": "uncle_tunde",
+        "role": "mentor_observer",
+        "shot_appearances": 5,
+        "status": "create_in_character_engine",
+        "target_engine": "the_character_engine",
+        "existing_path": null,
+        "existing_sheets": [],
+        "action_needed": "Create 'uncle_tunde.json' in the_character_engine/ and compile with ps2_compile.py"
+      },
+      {
+        "name": "Bola",
+        "slug": "bola",
+        "role": "tempter_foil",
+        "shot_appearances": 5,
+        "status": "create_in_character_engine",
+        "target_engine": "the_character_engine",
+        "existing_path": null,
+        "existing_sheets": [],
+        "action_needed": "Create 'bola.json' in the_character_engine/ and compile with ps2_compile.py"
+      }
+    ],
+    "environments": [
+      {
+        "slug": "nigerian_road",
+        "shot_appearances": 12,
+        "status": "ready",
+        "target_engine": "the_environment_asset",
+        "existing_path": "the_environment_asset/nigerian_road/nigerian_road.json",
+        "establishing_shot": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+        "action_needed": "Ready to use"
+      }
+    ],
+    "props": [
+      {
+        "name": "worn brown CV envelope",
+        "slug": "worn_brown_cv_envelope",
+        "priority": "hero_prop",
+        "shot_appearances": 3,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'worn_brown_cv_envelope.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "cold sachet of pure water",
+        "slug": "cold_sachet_of_pure_water",
+        "priority": "hero_prop",
+        "shot_appearances": 2,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'cold_sachet_of_pure_water.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "lug wrench",
+        "slug": "lug_wrench",
+        "priority": "hero_prop",
+        "shot_appearances": 2,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'lug_wrench.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "blank sunglasses",
+        "slug": "blank_sunglasses",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'blank_sunglasses.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "Bola's dark sedan",
+        "slug": "bola_s_dark_sedan",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'bola_s_dark_sedan.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "brown CV envelope resting on Chidi's lap",
+        "slug": "brown_cv_envelope_resting_on_chidi_s_lap",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'brown_cv_envelope_resting_on_chidi_s_lap.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "distant patrol van",
+        "slug": "distant_patrol_van",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'distant_patrol_van.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "gearshift",
+        "slug": "gearshift",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'gearshift.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "glossy dark-tinted unbranded PS2 sedan",
+        "slug": "glossy_dark_tinted_unbranded_ps2_sedan",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'glossy_dark_tinted_unbranded_ps2_sedan.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "oily cloth rag",
+        "slug": "oily_cloth_rag",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'oily_cloth_rag.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "overturned plastic crate",
+        "slug": "overturned_plastic_crate",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'overturned_plastic_crate.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "plastic cooler",
+        "slug": "plastic_cooler",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'plastic_cooler.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "rubber tire",
+        "slug": "rubber_tire",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'rubber_tire.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "steering wheel",
+        "slug": "steering_wheel",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'steering_wheel.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "thick bundle of naira notes",
+        "slug": "thick_bundle_of_naira_notes",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'thick_bundle_of_naira_notes.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "vibrating phone on dashboard",
+        "slug": "vibrating_phone_on_dashboard",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'vibrating_phone_on_dashboard.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      },
+      {
+        "name": "vulcanizer bench and stacked tires",
+        "slug": "vulcanizer_bench_and_stacked_tires",
+        "priority": "supporting_prop",
+        "shot_appearances": 1,
+        "status": "create_in_prop_engine",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Create 'vulcanizer_bench_and_stacked_tires.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      }
+    ],
+    "motions_and_physics": [
+      {
+        "shot_id": "SHOT_01",
+        "suggested_slug": "the_shortcut_shot_01_motion",
+        "physics_summary": "Light wind sways chunky low-poly mango leaves; a passing vehicle kicks up low-poly road dust.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_01 physics (Light wind sways chunky low-poly mango leaves; a passing vehicle kicks up low-po)"
+      },
+      {
+        "shot_id": "SHOT_02",
+        "suggested_slug": "the_shortcut_shot_02_motion",
+        "physics_summary": "Wrench rotates cleanly on the wheel nut; Chidi leans weight onto wooden post.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_02 physics (Wrench rotates cleanly on the wheel nut; Chidi leans weight onto wooden post.)"
+      },
+      {
+        "shot_id": "SHOT_03",
+        "suggested_slug": "the_shortcut_shot_03_motion",
+        "physics_summary": "Car wheels lock slightly on gravel; front suspension dips heavily then rebounds; chunky low-poly red dust rolls across Chidi's sneakers; driver window slides down.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_03 physics (Car wheels lock slightly on gravel; front suspension dips heavily then rebounds;)"
+      },
+      {
+        "shot_id": "SHOT_09",
+        "suggested_slug": "the_shortcut_shot_09_motion",
+        "physics_summary": "Rear tires spin on gravel, suspension squats hard under acceleration, huge cloud of chunky PS2 red dust explodes behind the speeding car.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_09 physics (Rear tires spin on gravel, suspension squats hard under acceleration, huge cloud)"
+      },
+      {
+        "shot_id": "SHOT_10",
+        "suggested_slug": "the_shortcut_shot_10_motion",
+        "physics_summary": "Dust particles drift lazily across the warm sunlight.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_10 physics (Dust particles drift lazily across the warm sunlight.)"
+      },
+      {
+        "shot_id": "SHOT_11",
+        "suggested_slug": "the_shortcut_shot_11_motion",
+        "physics_summary": "Water sachet arcs cleanly through the air into Chidi's hands.",
+        "status": "recommended_motion_spec",
+        "target_engine": "the_motion_engine",
+        "action_needed": "Optional: create motion spec for SHOT_11 physics (Water sachet arcs cleanly through the air into Chidi's hands.)"
+      }
+    ],
+    "audio": {
+      "voice_lines_to_generate": 10,
+      "unique_voices": [
+        "Charon",
+        "Orus",
+        "Puck"
+      ],
+      "ambience_bed": "Warm late-afternoon Nigerian expressway traffic, distant danfo horn, cicadas, light breeze in mango leaves",
+      "music_cue_style": "Loud Afrobeats bass from Bola's car that cuts abruptly; gentle warm Highlife acoustic guitar on the resolution",
+      "sfx_needed": [
+        "gravel tire skid",
+        "metallic wrench ratchet click",
+        "crinkling paper envelope",
+        "nervous idling car engine",
+        "phone vibration buzz on dashboard",
+        "tires spinning out in dust",
+        "cold water sachet catch",
+        "distant danfo horn",
+        "dry gravel footsteps",
+        "afternoon cicadas",
+        "metallic ratchet click-click-click",
+        "booming Afrobeats bass cutting down as window rolls open",
+        "soft cash tap on leather wheel",
+        "idling car engine",
+        "paper envelope crinkle",
+        "subtle tense low acoustic note",
+        "low engine rumble",
+        "heavy wrench clank on rubber",
+        "brief sudden silence",
+        "sharp phone buzz-buzz-buzz on dashboard",
+        "engine revving nervously",
+        "tires spinning violently on gravel",
+        "engine roaring away",
+        "rolling dust",
+        "settling breeze",
+        "warm Highlife acoustic guitar gently fading in",
+        "soft plastic sachet catch",
+        "warm Highlife guitar",
+        "Highlife guitar resolves cleanly"
+      ]
+    }
+  },
+  "prompts": {
+    "master_writer_prompt": "You are the Head Writer & Director for the Nigerian PS2-Era Animation Universe.\nWrite a 60-second (9:16, 30 fps) animated episode JSON titled \"The Shortcut\" (EP-01).\n\nCORE VISION & AESTHETIC:\n- Distinctive Nigerian 3D animated storytelling universe in authentic 2000-2006 PlayStation 2 visual style; entertain first, provoke thought second, leave audiences with something worth remembering.\n- Visual style: lost Nigerian PS2 game brought to life through modern physical animation techniques — low-poly 3D models, matte 256px/512px retro textures, atmospheric lighting, 30 fps unblurred crispness, zero photorealistic CGI.\n- CLEAN CINEMATIC FRAME: ZERO health bars, ZERO minimaps, ZERO video-game HUD or [X] prompts. This is a show/film, not gameplay.\n\nREAL NIGERIAN DATA / GIST INSPIRATION (everyday_observation):\n- Raw gist/data: Young Nigerian university graduates facing repeated job rejections and unrealistic '5 years experience' requirements while peers flaunt sudden unexplained wealth on Lagos roads.\n- Verified facts: Entry-level Nigerian job listings frequently demand multi-year experience from fresh graduates.; Flashy sudden-wealth pressure is a recurring social tension among Nigerian youth.\n- Dramatization bridge (SHOW, DON'T LECTURE): Exhausted graduate Chidi is tempted by his flashy old coursemate Bola with a suspicious ₦2M 'quick signing' offer right beside Uncle Tunde's vulcanizer shed.\n- How data appears organically: Chidi jokes bitterly about four interviews in one week and Uncle Tunde cracks a dry joke about 'five years experience at twenty-four' — zero textbook lecturing.\n- Legal/safety: Fictionalize all real people, politicians, celebrities, and brands. Zero defamation.\n\nSTORYTELLING DIMENSIONS & BOUNDARIES:\n- Cultural: respect for elders and quiet roadside mentorship, authentic Nigerian code-switching between NSE, Pidgin, and Yoruba/Igbo exclamations, everyday Nigerian hospitality (sharing cold sachet water)\n- Social commentary: youth unemployment and impossible entry-level experience demands, the pressure of flashy instant-success culture on young graduates\n- Moral: integrity and patience under economic pressure, recognizing the hidden price of shortcuts\n- Underlying message (must emerge naturally from events, NEVER preached): Fast money always leaves the engine running — real dignity outlasts shortcuts.\n- Tone balance: dry Nigerian humour, street realism, quiet suspense, emotional warmth, cultural pride\n- Boundaries: Nigerian-rooted (no imported Western culture-war tropes), no simplistic black-and-white villains, no poverty/crime stereotypes.\n\nHARD PACING & ANIMATION MATH:\n- Total spoken word budget: 92–108 words (HARD CEILING: 138 words). Reserve >= 18% of runtime for silent reactions, blinks, and physical beats.\n- Cold-open hook within first 3.0s.\n- Every shot MUST specify real physical animation (anticipation, action, follow-through, alternating-leg walks, Nigerian gestures, object/environment physics) — NEVER static cutout sliding.\n- Language: Nigerian Standard English, Nigerian Pidgin with Yoruba (omo, abeg, oya), Igbo (chai) flavor; globally intelligible while 100% authentic; avoid tourist Pidgin clichés.\n\nCAST:\n- Chidi (protagonist, 24-year-old university graduate job-hunting in Lagos): personality=Sharp, proud, observant, weary from rejection; ambition=Earn an honest breakthrough and make his family proud; flaw=Impatience and quiet envy of peers who seem ahead; speech=70% NSE / 25% Pidgin (Lagos urban graduate); shift_trigger=Stays mostly NSE, drops into softer Pidgin when exhausted or guarded; mannerisms=grips brown CV envelope tightly when tense, glances down at dusty sneakers, slow exhale with shoulder drop\n- Uncle Tunde (mentor_observer, 49-year-old roadside vulcanizer and neighborhood elder): personality=Calm, dry-humoured, unshakeable, street-wise; ambition=Keep his small roadside shop steady and look out for neighborhood youth; flaw=Stubbornly understated — lets people learn the hard way if they refuse to listen; speech=80% NSE / 15% Pidgin (South-West / Lagos elder); shift_trigger=Never loses his calm cadence even when insulted; mannerisms=steady forearm wrench turns, subtle sideways glance without stopping work, calmly wipes oily hands on rag before delivering a truth\n- Bola (tempter_foil, 28-year-old flashy coursemate living on risky shortcuts): personality=Loud, charming on the surface, jittery underneath; ambition=Maintain the illusion of untouchable wealth; flaw=Paranoia and impatience — cracks the second control slips; speech=35% NSE / 55% Pidgin (Flashy Lagos street-posh hybrid); shift_trigger=Opens with smooth fake-posh tone, snaps into raw urgent Pidgin the instant he feels cornered; mannerisms=taps cash bundle on steering wheel, broad dismissive forearm wave, nervous flick of eyes to rearview mirror\n\nLINKED STUDIO ASSETS:\n- Environments: nigerian_road\n- Props: Everyday Nigerian props\n- Ending style: quiet_reflective_payoff\n\nOUTPUT: Return valid JSON matching ps2_script_template.json with populated `shots[]` summing to 60s.",
+    "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities"
+  },
+  "voice_batch_manifest": [
+    {
+      "line_id": "L01_SHOT_01",
+      "shot_id": "SHOT_01",
+      "start_s": 0.0,
+      "speaker": "Chidi",
+      "voice_id": "Charon",
+      "delivery": "tired, half-laughing at himself",
+      "register": "NSE",
+      "text": "Uncle Tunde, four interviews. Four 'we'll call you.'",
+      "pause_after_s": 0.4,
+      "suggested_wav": "audio/l01_shot_01_chidi.wav"
+    },
+    {
+      "line_id": "L02_SHOT_02",
+      "shot_id": "SHOT_02",
+      "start_s": 4.5,
+      "speaker": "Uncle Tunde",
+      "voice_id": "Orus",
+      "delivery": "dry, warm Nigerian elder wit",
+      "register": "NSE",
+      "text": "At least they didn't ask for five years experience.",
+      "pause_after_s": 0.4,
+      "suggested_wav": "audio/l02_shot_02_uncle_tunde.wav"
+    },
+    {
+      "line_id": "L03_SHOT_04",
+      "shot_id": "SHOT_04",
+      "start_s": 14.0,
+      "speaker": "Bola",
+      "voice_id": "Puck",
+      "delivery": "smooth fake-posh slipping into Lagos slang",
+      "register": "NSE/Pidgin",
+      "text": "Chidi! Still carrying brown envelope in this sun? Hop in—two million, clean.",
+      "pause_after_s": 0.4,
+      "suggested_wav": "audio/l03_shot_04_bola.wav"
+    },
+    {
+      "line_id": "L04_SHOT_05",
+      "shot_id": "SHOT_05",
+      "start_s": 21.0,
+      "speaker": "Chidi",
+      "voice_id": "Charon",
+      "delivery": "quiet, genuinely testing the water",
+      "register": "NSE",
+      "text": "Clean... how clean?",
+      "pause_after_s": 0.5,
+      "suggested_wav": "audio/l04_shot_05_chidi.wav"
+    },
+    {
+      "line_id": "L05_SHOT_06",
+      "shot_id": "SHOT_06",
+      "start_s": 25.5,
+      "speaker": "Bola",
+      "voice_id": "Puck",
+      "delivery": "impatient, fast Lagos street Pidgin",
+      "register": "Pidgin",
+      "text": "Abeg, leave university grammar! Sign one clearing paper, collect alert, disappear. Everybody dey do am!",
+      "pause_after_s": 0.3,
+      "suggested_wav": "audio/l05_shot_06_bola.wav"
+    },
+    {
+      "line_id": "L06_SHOT_07",
+      "shot_id": "SHOT_07",
+      "start_s": 31.5,
+      "speaker": "Uncle Tunde",
+      "voice_id": "Orus",
+      "delivery": "flat, unbothered, razor-sharp",
+      "register": "NSE",
+      "text": "Ask him why his car engine is still running.",
+      "pause_after_s": 0.6,
+      "suggested_wav": "audio/l06_shot_07_uncle_tunde.wav"
+    },
+    {
+      "line_id": "L07_SHOT_08",
+      "shot_id": "SHOT_08",
+      "start_s": 36.5,
+      "speaker": "Bola",
+      "voice_id": "Puck",
+      "delivery": "rattled, snapping into raw urgent Pidgin",
+      "register": "Pidgin",
+      "text": "Old man, mind your tyre abeg! Chidi, oya enter or stay here!",
+      "pause_after_s": 0.2,
+      "suggested_wav": "audio/l07_shot_08_bola.wav"
+    },
+    {
+      "line_id": "L08_SHOT_09",
+      "shot_id": "SHOT_09",
+      "start_s": 41.5,
+      "speaker": "Bola",
+      "voice_id": "Puck",
+      "delivery": "muffled, panicked through closing window",
+      "register": "Igbo/NSE",
+      "text": "Chai—I'll call you!",
+      "pause_after_s": 0.5,
+      "suggested_wav": "audio/l08_shot_09_bola.wav"
+    },
+    {
+      "line_id": "L09_SHOT_11",
+      "shot_id": "SHOT_11",
+      "start_s": 51.5,
+      "speaker": "Uncle Tunde",
+      "voice_id": "Orus",
+      "delivery": "quiet smile, warm dry wisdom",
+      "register": "NSE",
+      "text": "Fast money always leaves the engine on.",
+      "pause_after_s": 0.4,
+      "suggested_wav": "audio/l09_shot_11_uncle_tunde.wav"
+    },
+    {
+      "line_id": "L10_SHOT_12",
+      "shot_id": "SHOT_12",
+      "start_s": 56.0,
+      "speaker": "Chidi",
+      "voice_id": "Charon",
+      "delivery": "grounded, quiet determination",
+      "register": "NSE",
+      "text": "Monday. Interview number five.",
+      "pause_after_s": 1.2,
+      "suggested_wav": "audio/l10_shot_12_chidi.wav"
+    }
+  ],
+  "shot_prompts": [
+    {
+      "shot_id": "SHOT_01",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Cold-open hook & Nigerian road establishing shot",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi",
+        "Uncle Tunde"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Low-angle wide establishing shot along the dusty Nigerian expressway shoulder. Lighting: Warm golden late-afternoon Nigerian sun, subtle heat haze over asphalt. Characters on screen: Chidi, Uncle Tunde. Props: worn brown CV envelope, vulcanizer bench and stacked tires. Physical animation (anticipation, action, follow-through): Chidi walks in with weary alternating-leg steps, shoulders slumped, stops beside the vulcanizer shed and dips his head with tired follow-through.. Object & environment physics: Light wind sways chunky low-poly mango leaves; a passing vehicle kicks up low-poly road dust.. Acting/dialogue beat: Chidi (tired, half-laughing at himself): \"Uncle Tunde, four interviews. Four 'we'll call you.'\". Audio/SFX cue: distant danfo horn; dry gravel footsteps; afternoon cicadas.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Low-angle wide establishing shot along the dusty Nigerian expressway shoulder. Characters: Chidi, Uncle Tunde. Moment: Chidi walks in with weary alternating-leg steps, shoulders slumped, stops beside the vulcanizer shed and dips his head with tired follow-through.. Lighting: Warm golden late-afternoon Nigerian sun, subtle heat haze over asphalt.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "start_s": 4.5,
+      "end_s": 9.0,
+      "duration_s": 4.5,
+      "shot_purpose": "Establish mentor warmth and dry Nigerian humour",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Uncle Tunde",
+        "Chidi"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Eye-level medium two-shot under mango tree shade. Lighting: Dappled afternoon shade with warm road bounce light. Characters on screen: Uncle Tunde, Chidi. Props: lug wrench, rubber tire. Physical animation (anticipation, action, follow-through): Uncle Tunde turns a lug nut with steady forearm torque and torso weight shift, giving Chidi a calm sideways glance without stopping.. Object & environment physics: Wrench rotates cleanly on the wheel nut; Chidi leans weight onto wooden post.. Acting/dialogue beat: Uncle Tunde (dry, warm Nigerian elder wit): \"At least they didn't ask for five years experience.\". Audio/SFX cue: metallic ratchet click-click-click.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Eye-level medium two-shot under mango tree shade. Characters: Uncle Tunde, Chidi. Moment: Uncle Tunde turns a lug nut with steady forearm torque and torso weight shift, giving Chidi a calm sideways glance without stopping.. Lighting: Dappled afternoon shade with warm road bounce light.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "whip_pan"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "start_s": 9.0,
+      "end_s": 14.0,
+      "duration_s": 5.0,
+      "shot_purpose": "Disruptive entrance of shortcut temptation",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi",
+        "Bola"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 5.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Wide tracking pan following the dark sedan swerving onto the dusty verge. Lighting: Harsh late-afternoon sun glinting off boxy low-poly car roof. Characters on screen: Chidi, Bola. Props: glossy dark-tinted unbranded PS2 sedan. Physical animation (anticipation, action, follow-through): Chidi anticipates the dust cloud, steps back with alternating foot plant, raises one forearm to shield his face, and brushes his trousers.. Object & environment physics: Car wheels lock slightly on gravel; front suspension dips heavily then rebounds; chunky low-poly red dust rolls across Chidi's sneakers; driver window slides down.. Silent reaction / atmospheric beat. Audio/SFX cue: gravel tire skid; booming Afrobeats bass cutting down as window rolls open.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Wide tracking pan following the dark sedan swerving onto the dusty verge. Characters: Chidi, Bola. Moment: Chidi anticipates the dust cloud, steps back with alternating foot plant, raises one forearm to shield his face, and brushes his trousers.. Lighting: Harsh late-afternoon sun glinting off boxy low-poly car roof.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "start_s": 14.0,
+      "end_s": 21.0,
+      "duration_s": 7.0,
+      "shot_purpose": "Temptation pitch & flashy code-switching",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi",
+        "Bola"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 7.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Over-the-shoulder from Chidi looking into the open driver window. Lighting: Cool interior car shadow contrasting bright roadside sunlight. Characters on screen: Chidi, Bola. Props: blank sunglasses, thick bundle of naira notes. Physical animation (anticipation, action, follow-through): Bola leans across the seat with broad cocky shoulder roll, slides off his sunglasses in one smooth arc, and taps the cash bundle against the steering wheel.. Object & environment physics: Car idles with subtle hood vibration.. Acting/dialogue beat: Bola (smooth fake-posh slipping into Lagos slang): \"Chidi! Still carrying brown envelope in this sun? Hop in—two million, clean.\". Audio/SFX cue: soft cash tap on leather wheel; idling car engine.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Over-the-shoulder from Chidi looking into the open driver window. Characters: Chidi, Bola. Moment: Bola leans across the seat with broad cocky shoulder roll, slides off his sunglasses in one smooth arc, and taps the cash bundle against the steering wheel.. Lighting: Cool interior car shadow contrasting bright roadside sunlight.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "start_s": 21.0,
+      "end_s": 25.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Silent internal temptation beat",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Slow cinematic push-in to tight close-up on Chidi. Lighting: Warm side sun highlighting dust on his collar. Characters on screen: Chidi. Props: worn brown CV envelope. Physical animation (anticipation, action, follow-through): Two full seconds of silence: Chidi's eyes dart down to his dusty shoes, then back to the cash; crisp 2-frame blink; fingers tighten around the brown envelope.. Object & environment physics: Paper envelope crinkles slightly under his grip; breeze lifts shirt collar slightly.. Acting/dialogue beat: Chidi (quiet, genuinely testing the water): \"Clean... how clean?\". Audio/SFX cue: paper envelope crinkle; subtle tense low acoustic note.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Slow cinematic push-in to tight close-up on Chidi. Characters: Chidi. Moment: Two full seconds of silence: Chidi's eyes dart down to his dusty shoes, then back to the cash; crisp 2-frame blink; fingers tighten around the brown envelope.. Lighting: Warm side sun highlighting dust on his collar.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "start_s": 25.5,
+      "end_s": 31.5,
+      "duration_s": 6.0,
+      "shot_purpose": "Bola dismisses hesitation and pushes the shortcut",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Bola"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 6.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Slightly low-angle medium close-up on Bola inside the car. Lighting: Dim interior with warm window rim light. Characters on screen: Bola. Props: steering wheel. Physical animation (anticipation, action, follow-through): Bola throws a broad dismissive forearm wave, chuckles, then leans forward urgently with narrowed eyes.. Object & environment physics: Engine idles steadily.. Acting/dialogue beat: Bola (impatient, fast Lagos street Pidgin): \"Abeg, leave university grammar! Sign one clearing paper, collect alert, disappear. Everybody dey do am!\". Audio/SFX cue: low engine rumble.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Slightly low-angle medium close-up on Bola inside the car. Characters: Bola. Moment: Bola throws a broad dismissive forearm wave, chuckles, then leans forward urgently with narrowed eyes.. Lighting: Dim interior with warm window rim light.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "start_s": 31.5,
+      "end_s": 36.5,
+      "duration_s": 5.0,
+      "shot_purpose": "Uncle Tunde's razor-sharp observation",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Uncle Tunde"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 5.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Static medium shot on Uncle Tunde from the side. Lighting: Cool calm shade under the mango tree. Characters on screen: Uncle Tunde. Props: lug wrench, oily cloth rag. Physical animation (anticipation, action, follow-through): Uncle Tunde sets the wrench down deliberately on the tire, wipes both hands slowly with his rag, and speaks without looking up.. Object & environment physics: Heavy wrench settles onto rubber tire with firm weight.. Acting/dialogue beat: Uncle Tunde (flat, unbothered, razor-sharp): \"Ask him why his car engine is still running.\". Audio/SFX cue: heavy wrench clank on rubber; brief sudden silence.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Static medium shot on Uncle Tunde from the side. Characters: Uncle Tunde. Moment: Uncle Tunde sets the wrench down deliberately on the tire, wipes both hands slowly with his rag, and speaks without looking up.. Lighting: Cool calm shade under the mango tree.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "start_s": 36.5,
+      "end_s": 41.5,
+      "duration_s": 5.0,
+      "shot_purpose": "Bola's status flip & panic crack",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Bola"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 5.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Tight tense close-up cutting from Bola's twitching hand to his eyes flicking to the rearview mirror. Lighting: Harsh glare across windshield. Characters on screen: Bola. Props: gearshift, vibrating phone on dashboard. Physical animation (anticipation, action, follow-through): Bola's fake-posh grin drops instantly; hand grips gearshift tightly; head snaps toward the rearview mirror then back to Chidi.. Object & environment physics: Phone vibrates noisily across the plastic dashboard.. Acting/dialogue beat: Bola (rattled, snapping into raw urgent Pidgin): \"Old man, mind your tyre abeg! Chidi, oya enter or stay here!\". Audio/SFX cue: sharp phone buzz-buzz-buzz on dashboard; engine revving nervously.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Tight tense close-up cutting from Bola's twitching hand to his eyes flicking to the rearview mirror. Characters: Bola. Moment: Bola's fake-posh grin drops instantly; hand grips gearshift tightly; head snaps toward the rearview mirror then back to Chidi.. Lighting: Harsh glare across windshield.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "start_s": 41.5,
+      "end_s": 47.0,
+      "duration_s": 5.5,
+      "shot_purpose": "Visual twist — truth exposed without preaching",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Bola",
+        "Chidi"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 5.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Wide shot down the expressway showing a distant white-and-blue patrol van turning onto the road. Lighting: Faint flashing roof lights shimmering in late-afternoon haze. Characters on screen: Bola, Chidi. Props: distant patrol van, Bola's dark sedan. Physical animation (anticipation, action, follow-through): Bola curses, slams the window switch, and jerks the wheel back onto the asphalt; Chidi takes a stunned half-step back.. Object & environment physics: Rear tires spin on gravel, suspension squats hard under acceleration, huge cloud of chunky PS2 red dust explodes behind the speeding car.. Acting/dialogue beat: Bola (muffled, panicked through closing window): \"Chai—I'll call you!\". Audio/SFX cue: tires spinning violently on gravel; engine roaring away; rolling dust.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Wide shot down the expressway showing a distant white-and-blue patrol van turning onto the road. Characters: Bola, Chidi. Moment: Bola curses, slams the window switch, and jerks the wheel back onto the asphalt; Chidi takes a stunned half-step back.. Lighting: Faint flashing roof lights shimmering in late-afternoon haze.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "start_s": 47.0,
+      "end_s": 51.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Silent realization & emotional pivot",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Medium close-up on Chidi as dust clears around him. Lighting: Warm golden sun breaking softly through settling dust. Characters on screen: Chidi. Props: worn brown CV envelope. Physical animation (anticipation, action, follow-through): Chidi stands still staring down the empty road, exhales slowly as his shoulders drop, looks down at his crumpled brown CV envelope, and carefully smooths the corner flat with both hands.. Object & environment physics: Dust particles drift lazily across the warm sunlight.. Silent reaction / atmospheric beat. Audio/SFX cue: settling breeze; warm Highlife acoustic guitar gently fading in.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Medium close-up on Chidi as dust clears around him. Characters: Chidi. Moment: Chidi stands still staring down the empty road, exhales slowly as his shoulders drop, looks down at his crumpled brown CV envelope, and carefully smooths the corner flat with both hands.. Lighting: Warm golden sun breaking softly through settling dust.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "dissolve"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "start_s": 51.5,
+      "end_s": 56.0,
+      "duration_s": 4.5,
+      "shot_purpose": "Warm resolution & earned moral line",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi",
+        "Uncle Tunde"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Warm medium two-shot under the mango tree. Lighting: Golden hour shade with soft warm rim light. Characters on screen: Chidi, Uncle Tunde. Props: plastic cooler, cold sachet of pure water, overturned plastic crate. Physical animation (anticipation, action, follow-through): Chidi walks back naturally and sits on an overturned crate; Uncle Tunde reaches into a cooler without looking and tosses a cold water sachet; Chidi catches it cleanly with natural hand follow-through.. Object & environment physics: Water sachet arcs cleanly through the air into Chidi's hands.. Acting/dialogue beat: Uncle Tunde (quiet smile, warm dry wisdom): \"Fast money always leaves the engine on.\". Audio/SFX cue: soft plastic sachet catch; warm Highlife guitar.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Warm medium two-shot under the mango tree. Characters: Chidi, Uncle Tunde. Moment: Chidi walks back naturally and sits on an overturned crate; Uncle Tunde reaches into a cooler without looking and tosses a cold water sachet; Chidi catches it cleanly with natural hand follow-through.. Lighting: Golden hour shade with soft warm rim light.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "start_s": 56.0,
+      "end_s": 60.0,
+      "duration_s": 4.0,
+      "shot_purpose": "Lingering grounded ending",
+      "environment_slug": "nigerian_road",
+      "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+      "characters_on_screen": [
+        "Chidi",
+        "Uncle Tunde"
+      ],
+      "video_prompt": "Clean cinematic 9:16 frame, 4.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Slow cinematic pull-back revealing the wide Nigerian road, mango tree, and passing evening traffic. Lighting: Rich golden-hour glow across the expressway. Characters on screen: Chidi, Uncle Tunde. Props: cold sachet of pure water, brown CV envelope resting on Chidi's lap. Physical animation (anticipation, action, follow-through): Chidi smiles quietly, tears the corner of the water sachet, and looks out toward the open road beside Uncle Tunde.. Object & environment physics: Gentle breeze sways the mango leaves; distant cars cruise steadily along the expressway.. Acting/dialogue beat: Chidi (grounded, quiet determination): \"Monday. Interview number five.\". Audio/SFX cue: Highlife guitar resolves cleanly.",
+      "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Slow cinematic pull-back revealing the wide Nigerian road, mango tree, and passing evening traffic. Characters: Chidi, Uncle Tunde. Moment: Chidi smiles quietly, tears the corner of the water sachet, and looks out toward the open road beside Uncle Tunde.. Lighting: Rich golden-hour glow across the expressway.",
+      "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+      "transition_out": "fade_to_black"
+    }
+  ]
+}

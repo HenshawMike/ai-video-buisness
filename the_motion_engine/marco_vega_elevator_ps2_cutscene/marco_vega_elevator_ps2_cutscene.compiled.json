@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.0",
+  "motion_id": "MO-02",
+  "character_slug": "marco_vega",
+  "prompts": {
+    "micro_77_token_safe": "PS2 3D game character, PS2+ upgraded motion, 30 fps no motion blur, low-poly, matte, Marco Vega Elevator PS2+ Cutscene, marco_vega, walks two brisk athletic steps forward onto the dark concrete lobby floor, turns cleanly toward camera, delivers dry spoken line with expressive PS2+ head-bobs, slight torso lean-in, and broad forearm emphasis, chunky PS2 wind/water fx",
+    "short": "PS2 3D game cutscene (upgraded ps2 plus), 10s, 30 fps no motion blur, target character (match attached [character_sheet] reference): MV-01 Marco Vega; center-parted dark curtains hair with thin mustache and chin goatee; fitted blank grey compression tee over muscular build; full black-and-grey tattoo sleeve on right arm and black headphones around neck, light-medium warm olive skin, hair built as solid sculpted chunk, MO-02 Marco Vega PS2+ elevator lobby cutscene; 4-state audio-synced PS2 mouth-flap lip-sync and crisp 2-frame eye blinks; rhythmic PS2+ head-bob and torso lean-in inside Dark Slate Elevator Lobby, walks two brisk athletic steps forward onto the dark concrete lobby floor, turns cleanly toward camera, delivers dry spoken line with expressive PS2+ head-bobs, slight torso lean-in, and broad forearm emphasis, PS2 wind physics (light breeze blowing subtle lobby elevator-shaft draft): minimal stiff chunk sway at hair tips only, core hair chunk stays solid; fitted compression tee stays completely rigid on torso",
+    "medium": "PS2-era 3D game character motion (mid PS2 (2003-2004)), upgraded PS2+ cutscene animation: keeps 100% authentic 2003 low-poly faceted mesh, matte 256px/512px textures, 30 fps unblurred crispness, and chunky hand grammar, upgraded with snappy comedic/dramatic gesture timing, clean foot planting, expressive low-poly brow/eye reactions, and tight 4-to-5-shape audio-synced mouth-flap lip-sync, 35-to-45-bone PS2 game rig with slight arcade snappiness and angular joint bends, broad expressive forearm and chunky/mitten-hand gestures rather than micro finger acting, clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow, crisp 0.15s game-engine state transitions between poses, target character (match attached [character_sheet] reference): MV-01 Marco Vega; center-parted dark curtains hair with thin mustache and chin goatee; fitted blank grey compression tee over muscular build; full black-and-grey tattoo sleeve on right arm and black headphones around neck, light-medium warm olive skin, hair built as solid sculpted chunk, MO-02 Marco Vega PS2+ elevator lobby cutscene; 4-state audio-synced PS2 mouth-flap lip-sync and crisp 2-frame eye blinks; rhythmic PS2+ head-bob and torso lean-in inside Dark Slate Elevator Lobby, start stance: stepping out from the brushed-steel elevator doors in 3/4 view, broad-chested PS2 stance, gesture grammar: broad rhythmic forearm hand-chops on emphasized words, slight torso lean-in, expressive low-poly head bobs, action: walks two brisk athletic steps forward onto the dark concrete lobby floor, turns cleanly toward camera, delivers dry spoken line with expressive PS2+ head-bobs, slight torso lean-in, and broad forearm emphasis, secondary gesture: subtle annoyed brow shift and crisp 2-frame texture-swap blinks on the punchline, end stance: settles cleanly back into broad-chested PS2 idle breathing sway in front of the dark slate wall, expression arc: cool neutral -> dry annoyed brow furrow -> composed deadpan settle, expressive low-poly brow shifts and crisp 2-frame texture-swap blinks synced to pauses, 4-state audio-synced PS2 mouth-flap shapes driven by voice amplitude, crisp 2-frame texture-swap blinks, PS2 wind physics (light breeze blowing subtle lobby elevator-shaft draft): minimal stiff chunk sway at hair tips only, core hair chunk stays solid; fitted compression tee stays completely rigid on torso",
+    "long_video_prompt": "single continuous 10s shot at 30 fps, 16:9 frame, medium full-body PS2 cutscene shot, smooth linear PS2 cutscene dolly push-in with subtle parallax across the dark slate elevator lobby, PS2-era 3D game character motion (mid PS2 (2003-2004)), upgraded PS2+ cutscene animation: keeps 100% authentic 2003 low-poly faceted mesh, matte 256px/512px textures, 30 fps unblurred crispness, and chunky hand grammar, upgraded with snappy comedic/dramatic gesture timing, clean foot planting, expressive low-poly brow/eye reactions, and tight 4-to-5-shape audio-synced mouth-flap lip-sync, 35-to-45-bone PS2 game rig with slight arcade snappiness and angular joint bends, broad expressive forearm and chunky/mitten-hand gestures rather than micro finger acting, clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow, crisp 0.15s game-engine state transitions between poses, target character (match attached [character_sheet] reference): MV-01 Marco Vega; center-parted dark curtains hair with thin mustache and chin goatee; fitted blank grey compression tee over muscular build; full black-and-grey tattoo sleeve on right arm and black headphones around neck, light-medium warm olive skin, hair built as solid sculpted chunk, MO-02 Marco Vega PS2+ elevator lobby cutscene; 4-state audio-synced PS2 mouth-flap lip-sync and crisp 2-frame eye blinks; rhythmic PS2+ head-bob and torso lean-in inside Dark Slate Elevator Lobby, start stance: stepping out from the brushed-steel elevator doors in 3/4 view, broad-chested PS2 stance, gesture grammar: broad rhythmic forearm hand-chops on emphasized words, slight torso lean-in, expressive low-poly head bobs, action: walks two brisk athletic steps forward onto the dark concrete lobby floor, turns cleanly toward camera, delivers dry spoken line with expressive PS2+ head-bobs, slight torso lean-in, and broad forearm emphasis, secondary gesture: subtle annoyed brow shift and crisp 2-frame texture-swap blinks on the punchline, end stance: settles cleanly back into broad-chested PS2 idle breathing sway in front of the dark slate wall, expression arc: cool neutral -> dry annoyed brow furrow -> composed deadpan settle, expressive low-poly brow shifts and crisp 2-frame texture-swap blinks synced to pauses, 4-state audio-synced PS2 mouth-flap shapes driven by voice amplitude, crisp 2-frame texture-swap blinks, PS2 wind physics (light breeze blowing subtle lobby elevator-shaft draft): minimal stiff chunk sway at hair tips only, core hair chunk stays solid; fitted compression tee stays completely rigid on torso, [0-2.8s] Elevator chimes; Marco steps forward from the brushed-steel elevator doors in 3/4 view with grounded footsteps and turns to face the camera, cool neutral, subtle green wall-screen glow pulse. [2.8-6.8s] Marco delivers his line with PS2+ audio-synced 4-state mouth-flap lip-sync, rhythmic head-bobs, slight torso lean-in, and crisp 2-frame eye blinks, dry annoyed brow shift, overhead fluorescent subtle hum. [6.8-10s] Marco settles back into his broad-chested PS2 idle breathing sway as camera completes slow linear push-in and [X] CONTINUE blinks, composed deadpan, lobby screen soft pulse., spoken dialogue (calm, low, dry male voice (Charon TTS)): \"Look, man... I was just trying to finish my set. Now I gotta deal with this?\", SFX: elevator arrival chime, four muffled sneaker footsteps on concrete, subtle lobby fluorescent hum, ambience: quiet late-night elevator lobby air with subtle corridor slapback reverb",
+    "keyframe_pose_prompt": "PS2-era 3D game cutscene starting keyframe still image, 2003 low-poly faceted character, 256px/512px matte textures, blob shadow, 480i CRT, target character (match attached [character_sheet] reference): MV-01 Marco Vega; center-parted dark curtains hair with thin mustache and chin goatee; fitted blank grey compression tee over muscular build; full black-and-grey tattoo sleeve on right arm and black headphones around neck, light-medium warm olive skin, hair built as solid sculpted chunk, pose: stepping out from the brushed-steel elevator doors in 3/4 view, broad-chested PS2 stance, medium full-body PS2 cutscene shot, 16:9 frame"
+  },
+  "negative_prompt": "photorealistic, Unreal Engine 5, Pixar smooth animation, Disney facial muscles, individual hair strand simulation, Marvelous Designer cloth simulation, PBR wet fabric reflections, photoreal water beads, cinematic motion blur, handheld shaky cam, 60fps smooth interpolation, 4k, ray tracing, subsurface scattering, brand logos",
+  "reference_manifest": [
+    {
+      "slot": "character_sheet",
+      "role": "target PS2 character identity, outfit and style lock",
+      "file": "the_character_engine/marco_vega/pics/marco_vega_character_sheet.jpg"
+    }
+  ],
+  "timeline_beats": [
+    {
+      "time": "0-2.8s",
+      "action": "Elevator chimes; Marco steps forward from the brushed-steel elevator doors in 3/4 view with grounded footsteps and turns to face the camera",
+      "expression": "cool neutral",
+      "env_trigger": "subtle green wall-screen glow pulse"
+    },
+    {
+      "time": "2.8-6.8s",
+      "action": "Marco delivers his line with PS2+ audio-synced 4-state mouth-flap lip-sync, rhythmic head-bobs, slight torso lean-in, and crisp 2-frame eye blinks",
+      "expression": "dry annoyed brow shift",
+      "env_trigger": "overhead fluorescent subtle hum"
+    },
+    {
+      "time": "6.8-10s",
+      "action": "Marco settles back into his broad-chested PS2 idle breathing sway as camera completes slow linear push-in and [X] CONTINUE blinks",
+      "expression": "composed deadpan",
+      "env_trigger": "lobby screen soft pulse"
+    }
+  ],
+  "warnings": [
+    "duration_sec=10s exceeds 8s: AI video models tend to drift out of PS2 style past 6-8s; consider splitting into 4-6s cutscene shots"
+  ],
+  "stats": {
+    "words": {
+      "micro": 55,
+      "short": 152,
+      "medium": 334,
+      "long_video_prompt": 499,
+      "keyframe_pose_prompt": 89
+    },
+    "approx_tokens": {
+      "micro": 75,
+      "short": 206,
+      "medium": 451,
+      "long_video_prompt": 674,
+      "keyframe_pose_prompt": 121
+    },
+    "micro_within_77_tokens": true
+  },
+  "drift_checklist": [
+    "character stayed low-poly PS2 from first frame to last frame (no mid-clip Pixar/photoreal drift)",
+    "wind/water effects stayed in PS2 chunky cluster & alpha-sprite style (no modern PBR wetness or strand hair)",
+    "pose/reaction transferred cleanly without copying the reference person's identity",
+    "gestures and mouth-flap lip-sync hit the dialogue beats cleanly",
+    "30 fps crisp look with zero cinematic motion blur"
+  ]
+}

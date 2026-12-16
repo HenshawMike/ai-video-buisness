@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.0",
+  "_how_to_use": "Prop/object files only contain what differs. Everything else inherits these defaults. Keys starting with underscore are hints and are ignored by the compiler.",
+
+  "meta": {
+    "prop_id": "",
+    "name": "",
+    "category": "prop",
+    "_category_options": "prop | vehicle | food | electronics | furniture | product | accessory",
+    "era_variant": "mid_2003_2004",
+    "_era_options": "early_2000_2002 | mid_2003_2004 | late_2005_2006",
+    "revision": 1,
+    "notes": ""
+  },
+
+  "safety_and_rights": {
+    "source_type": "fictional",
+    "_source_type_options": "fictional | owned_object_real | client_product_licensed | generic_reference",
+    "consent_confirmed": false,
+    "commercial_use": false,
+    "logo_policy": "blank",
+    "_logo_policy_options": "blank | generic_invented | original_owned | reference_personal_use_only",
+    "ai_disclosure_label": true
+  },
+
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "16:9",
+    "views": ["front", "three_quarter", "side", "back"],
+    "sheet_background": "flat neutral grey #808080 background, no scene, no UI, no text labels"
+  },
+
+  "ps2_technical": {
+    "triangle_budget": 600,
+    "texture_px": 128,
+    "indexed_colors": 128,
+    "filtering": "bilinear blur with subtle colour banding",
+    "geometry": {
+      "style": "chunky low-poly faceted silhouette with sharp edges and zero micro-bevels",
+      "curves": "6-to-8-sided visibly angular cylinders and wheels/dials",
+      "painted_on_detail": ["buttons", "screws", "vents", "labels", "scratches", "seams"]
+    },
+    "shading": {
+      "lighting": "vertex_lit_fixed_function",
+      "global_illumination": false,
+      "pbr": false,
+      "surface_finish": "matte and waxy-matte with fake blurry sphere-map on metal only",
+      "shadow": "simple dark oval blob shadow underneath"
+    },
+    "output": {
+      "aliased_edges": true,
+      "crt_feel": "soft 480i CRT game asset feel"
+    }
+  },
+
+  "object_reference": {
+    "mode": "none_original_design",
+    "_mode_options": "none_original_design | reference_image",
+    "reference_images": [],
+    "strength": 0.7,
+    "anchors": {
+      "silhouette": "",
+      "key_parts": "",
+      "colors_and_finish": "",
+      "distinctive_markings": ""
+    },
+    "ps2_stylization_floor": "simplify into a low-poly PS2 game prop with blurry 128px painted textures; never add photoreal micro-scratches, PBR reflections, or crisp modern text"
+  },
+
+  "appearance": {
+    "form_description": "",
+    "scale_reference": "",
+    "material_look": "",
+    "primary_color_description": "",
+    "primary_color_hex": "",
+    "secondary_color_description": "",
+    "secondary_color_hex": "",
+    "accent_color_description": "",
+    "accent_color_hex": "",
+    "key_details": [],
+    "emissive_details": "",
+    "wear": "light baked grime and worn edge highlights"
+  },
+
+  "palette": {
+    "primary": "",
+    "secondary": "",
+    "accent": "",
+    "outline": "#141416",
+    "max_colors": 16,
+    "saturation": "muted"
+  },
+
+  "consistency": {
+    "prop_lock_tokens": [],
+    "must_keep": [
+      "overall chunky low-poly silhouette",
+      "primary and accent colour hexes",
+      "key painted-on details and proportions",
+      "authentic PS2 low-poly feel"
+    ],
+    "drift_checklist": [
+      "silhouette and proportions identical across all 4 views",
+      "colours match primary/secondary/accent hexes",
+      "reads as low-poly PS2 prop with blurry painted details, not modern PBR render",
+      "zero unwanted brand logos or garbled text",
+      "clean #808080 neutral grey background with blob shadows and no UI"
+    ]
+  },
+
+  "negative": [
+    "photorealistic",
+    "Unreal Engine 5",
+    "4k",
+    "ray tracing",
+    "PBR materials",
+    "normal maps",
+    "smooth high-poly bevels",
+    "studio product photography",
+    "cinematic depth of field",
+    "people",
+    "hands",
+    "text labels",
+    "HUD",
+    "UI overlay"
+  ]
+}

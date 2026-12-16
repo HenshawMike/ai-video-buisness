@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "character_id": "JK-01",
+    "name": "Jake",
+    "role": "underground street racer and late-night mechanic",
+    "genre_flavor": "action",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional adult PS2 character inspired by black beanie over shoulder-length locs, minimalist silver ring pendant, and all-black streetwear aesthetic; all logos blank."
+  },
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "is_adult": true,
+    "commercial_use": false,
+    "logo_policy": "blank"
+  },
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "9:16"
+  },
+  "identity": {
+    "age_range": "23-28",
+    "sex_presentation": "man",
+    "height_cm": 184,
+    "build": "lean athletic",
+    "posture": "laid-back confident stiff idle stance"
+  },
+  "body": {
+    "shoulder_width": "broad",
+    "torso": "lean athletic V-taper",
+    "arms": "toned athletic with angular low-poly forearms",
+    "legs": "long, simple tapered tube shapes",
+    "neck": "long and stiff"
+  },
+  "skin": {
+    "monk_scale": 8,
+    "fitzpatrick": "VI",
+    "undertone": "warm",
+    "tone_description": "deep rich warm mahogany-brown skin",
+    "hex_base": "#543320",
+    "hex_shadow": "#331E12",
+    "hex_highlight": "#7A4E34",
+    "marks": [
+      "small dark vertical tattoo lettering on inner right bicep, low-resolution painted-on texture"
+    ]
+  },
+  "face": {
+    "likeness": {
+      "mode": "none_original_design"
+    },
+    "shape": "sculpted angular oval with high cheekbones and defined jawline",
+    "brows": {
+      "shape": "cleanly sculpted slight arch",
+      "thickness": "medium",
+      "color_hex": "#160E0B"
+    },
+    "eyes": {
+      "size": "narrow almond",
+      "color_hex": "#21140E"
+    },
+    "nose": "straight medium-broad wedge",
+    "mouth": {
+      "lips": "full",
+      "resting": "relaxed confident slight half-smile"
+    },
+    "jaw_chin": "strong chiseled jaw and chin",
+    "facial_hair": "thin neatly trimmed mustache and short chin beard goatee, painted on",
+    "glasses": "none",
+    "marks": [
+      "small silver diamond stud earrings in both ears, single painted highlight dot"
+    ]
+  },
+  "hair": {
+    "texture_type": "4C",
+    "style": "shoulder-length dark locs spilling out from beneath a fitted slouchy black beanie",
+    "length": "shoulder-length",
+    "color_hex": "#16110F",
+    "construction": "hybrid",
+    "hairline": "covered by fitted black beanie",
+    "edge_treatment": "chunky faceted tubular loc strands",
+    "accessories": [
+      "fitted slouchy matte-black beanie"
+    ]
+  },
+  "clothing": {
+    "layers": [
+      {
+        "slot": "headwear",
+        "garment": "fitted slouchy matte-black knit beanie, completely blank",
+        "color_hex": "#141416",
+        "material_look": "matte knit cotton",
+        "fit": "snug slouchy",
+        "ps2_translation": "separate_mesh"
+      },
+      {
+        "slot": "top",
+        "garment": "fitted plain matte-black short-sleeve crewneck t-shirt, completely blank",
+        "color_hex": "#151517",
+        "material_look": "matte heavy cotton",
+        "fit": "fitted athletic",
+        "ps2_translation": "painted_on_texture"
+      },
+      {
+        "slot": "bottom",
+        "garment": "relaxed charcoal-black straight-leg utility jeans",
+        "color_hex": "#242529",
+        "material_look": "matte washed denim",
+        "fit": "relaxed straight",
+        "ps2_translation": "painted_on_texture",
+        "wear": "subtle baked knee creases"
+      }
+    ]
+  },
+  "footwear": {
+    "type": "chunky black and dark-grey retro high-top sneakers",
+    "color_hex": "#1A1A1D",
+    "sole": "thick sculpted dark-grey wedge block",
+    "wear": "light baked scuffing on toe caps"
+  },
+  "accessories": [
+    {
+      "item": "silver curb chain necklace with minimalist open silver ring pendant",
+      "color_hex": "#D8D8DC",
+      "placement": "resting over upper chest on the black t-shirt",
+      "ps2_translation": "flat_card"
+    }
+  ],
+  "palette": {
+    "primary": "#151517",
+    "secondary": "#543320",
+    "accent": "#D8D8DC",
+    "outline": "#100D0C"
+  },
+  "animation": {
+    "run": "smooth long-stride athletic jog loop with slight foot slide on turns",
+    "signature_move": "cool chin-nod and hand-in-pocket canned animation"
+  },
+  "voice_personality": {
+    "voice": "smooth, low, unbothered",
+    "catchphrase": "Keep up or get left behind.",
+    "temperament": "calm, observant, cool under pressure",
+    "backstory_one_line": "Builds custom midnight street tuners and never misses a shortcut."
+  },
+  "scene": {
+    "location": "warm amber-lit late-night apartment hallway with soft golden glow",
+    "time_of_day": "evening",
+    "props": [
+      "warm hallway wall sconce",
+      "framed abstract canvas on back wall",
+      "wooden doorway trim"
+    ]
+  },
+  "consistency": {
+    "identity_lock_tokens": [
+      "JK-01 Jake",
+      "fitted black slouchy beanie with shoulder-length dark locs spilling out",
+      "silver chain with open ring pendant and small silver stud earrings",
+      "fitted blank black t-shirt, charcoal utility jeans, and thin mustache with chin goatee"
+    ]
+  }
+}

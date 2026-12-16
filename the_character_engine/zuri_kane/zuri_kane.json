@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "character_id": "ZK-01",
+    "name": "Zuri Kane",
+    "role": "ex-courier turned reluctant hero",
+    "genre_flavor": "action",
+    "era_variant": "mid_2003_2004"
+  },
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "logo_policy": "blank"
+  },
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "9:16"
+  },
+  "identity": {
+    "age_range": "26-32",
+    "sex_presentation": "woman",
+    "height_cm": 170,
+    "build": "athletic"
+  },
+  "body": {
+    "shoulder_width": "medium-broad",
+    "torso": "short and boxy",
+    "arms": "slightly long",
+    "legs": "long, simple tube shapes"
+  },
+  "skin": {
+    "monk_scale": 8,
+    "fitzpatrick": "VI",
+    "undertone": "warm",
+    "tone_description": "deep warm espresso-brown skin",
+    "hex_base": "#5A3A28",
+    "hex_shadow": "#3A2418",
+    "hex_highlight": "#7B5139",
+    "marks": ["small scar through left eyebrow, painted on"]
+  },
+  "face": {
+    "shape": "oval with a strong jaw",
+    "brows": { "shape": "straight", "thickness": "thick", "color_hex": "#1E130D" },
+    "eyes": { "size": "narrow", "color_hex": "#2B1B12" },
+    "nose": "broad simple wedge",
+    "mouth": { "lips": "full", "resting": "closed, slightly stern" },
+    "jaw_chin": "square chin",
+    "glasses": "round amber-tinted glasses",
+    "marks": ["scar through left eyebrow"]
+  },
+  "hair": {
+    "texture_type": "4C",
+    "style": "short twists",
+    "length": "short, above the ears",
+    "color_hex": "#1A1210",
+    "construction": "solid_sculpted_chunk",
+    "hairline": "rounded, slightly receding at temples"
+  },
+  "clothing": {
+    "layers": [
+      {
+        "slot": "top",
+        "garment": "olive utility jacket with chest pockets",
+        "color_hex": "#4B5A32",
+        "material_look": "matte canvas",
+        "fit": "boxy",
+        "ps2_translation": "painted_on_texture",
+        "wear": "baked grime at the cuffs"
+      },
+      {
+        "slot": "undershirt",
+        "garment": "plain rust-orange t-shirt",
+        "color_hex": "#B5532A",
+        "material_look": "flat cotton",
+        "ps2_translation": "painted_on_texture"
+      },
+      {
+        "slot": "bottom",
+        "garment": "black cargo pants",
+        "color_hex": "#1B1B1B",
+        "material_look": "flat canvas",
+        "ps2_translation": "painted_on_texture"
+      }
+    ]
+  },
+  "footwear": {
+    "type": "chunky high-top sneakers",
+    "color_hex": "#E8E2D0",
+    "sole": "thick wedge block",
+    "wear": "scuffed toe caps painted on"
+  },
+  "accessories": [
+    {
+      "item": "messenger bag",
+      "color_hex": "#6B4B2A",
+      "placement": "across the chest, strap as a flat card",
+      "ps2_translation": "flat_card"
+    }
+  ],
+  "palette": {
+    "primary": "#4B5A32",
+    "secondary": "#B5532A",
+    "accent": "#E8E2D0",
+    "outline": "#1B1B1B"
+  },
+  "animation": {
+    "run": "arms-pumping loop with foot slide on turns",
+    "signature_move": "slide-under-obstacle canned animation"
+  },
+  "voice_personality": {
+    "voice": "low, dry",
+    "catchphrase": "Delivery's late. Again.",
+    "temperament": "sarcastic but loyal",
+    "backstory_one_line": "Used to deliver packages for the wrong people."
+  },
+  "scene": {
+    "location": "foggy industrial rooftop at dusk",
+    "time_of_day": "dusk",
+    "props": ["rusted water tank", "chain-link fence"]
+  },
+  "consistency": {
+    "identity_lock_tokens": [
+      "ZK-01 Zuri Kane",
+      "round amber glasses",
+      "scar through left eyebrow",
+      "olive jacket over rust-orange tee"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "shot_id": "SHOT_02",
+  "start_s": 4.5,
+  "end_s": 9.0,
+  "duration_s": 4.5,
+  "shot_purpose": "Establish mentor warmth and dry Nigerian humour",
+  "environment_slug": "nigerian_road",
+  "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Uncle Tunde",
+    "Chidi"
+  ],
+  "video_prompt": "Clean cinematic 9:16 frame, 4.5s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Eye-level medium two-shot under mango tree shade. Lighting: Dappled afternoon shade with warm road bounce light. Characters on screen: Uncle Tunde, Chidi. Props: lug wrench, rubber tire. Physical animation (anticipation, action, follow-through): Uncle Tunde turns a lug nut with steady forearm torque and torso weight shift, giving Chidi a calm sideways glance without stopping.. Object & environment physics: Wrench rotates cleanly on the wheel nut; Chidi leans weight onto wooden post.. Acting/dialogue beat: Uncle Tunde (dry, warm Nigerian elder wit): \"At least they didn't ask for five years experience.\". Audio/SFX cue: metallic ratchet click-click-click.",
+  "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Eye-level medium two-shot under mango tree shade. Characters: Uncle Tunde, Chidi. Moment: Uncle Tunde turns a lug nut with steady forearm torque and torso weight shift, giving Chidi a calm sideways glance without stopping.. Lighting: Dappled afternoon shade with warm road bounce light.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "whip_pan"
+}

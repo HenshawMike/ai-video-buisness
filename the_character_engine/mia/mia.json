@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "character_id": "MI-01",
+    "name": "Mia",
+    "role": "night-owl indie DJ and street artist",
+    "genre_flavor": "action",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional adult PS2 character inspired by big curly hair, Y2K trim tank, and starfish pendant aesthetic; all brand text removed."
+  },
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "is_adult": true,
+    "commercial_use": false,
+    "logo_policy": "blank"
+  },
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "9:16"
+  },
+  "identity": {
+    "age_range": "22-26",
+    "sex_presentation": "woman",
+    "height_cm": 165,
+    "build": "slender athletic",
+    "posture": "relaxed confident stiff idle stance"
+  },
+  "body": {
+    "shoulder_width": "narrow-medium",
+    "torso": "slender and compact",
+    "arms": "slender with simple tapered low-poly forearms",
+    "legs": "slender, simple tapered tube shapes",
+    "neck": "slender and stiff"
+  },
+  "skin": {
+    "monk_scale": 7,
+    "fitzpatrick": "V",
+    "undertone": "warm",
+    "tone_description": "rich warm chestnut-brown skin",
+    "hex_base": "#7A4B31",
+    "hex_shadow": "#4E2E1D",
+    "hex_highlight": "#9E6848",
+    "marks": [
+      "small dark silhouette tattoo on upper left shoulder, low-resolution painted-on texture"
+    ]
+  },
+  "face": {
+    "likeness": {
+      "mode": "none_original_design"
+    },
+    "shape": "heart-shaped oval with soft rounded cheeks and tapered chin",
+    "brows": {
+      "shape": "softly arched",
+      "thickness": "medium-full",
+      "color_hex": "#18110E"
+    },
+    "eyes": {
+      "size": "medium almond",
+      "color_hex": "#241610"
+    },
+    "nose": "soft broad button wedge",
+    "mouth": {
+      "lips": "full",
+      "resting": "warm confident closed smile"
+    },
+    "jaw_chin": "softly pointed chin",
+    "facial_hair": "none",
+    "glasses": "none",
+    "marks": [
+      "small silver horseshoe septum ring and tiny nostril stud, painted-on metallic highlight"
+    ]
+  },
+  "hair": {
+    "texture_type": "3C",
+    "style": "big voluminous curly ringlets with wispy curly bangs framing the forehead",
+    "length": "shoulder-length, wide fluffy silhouette",
+    "color_hex": "#14100E",
+    "construction": "hybrid",
+    "hairline": "soft curly bangs covering forehead",
+    "edge_treatment": "chunky alpha-cutout curl fringes around outer silhouette"
+  },
+  "clothing": {
+    "layers": [
+      {
+        "slot": "top",
+        "garment": "fitted black ribbed sleeveless tank top with thin white contrast trim along neckline and armholes, completely blank",
+        "color_hex": "#17171A",
+        "material_look": "matte ribbed cotton",
+        "fit": "fitted cropped",
+        "ps2_translation": "painted_on_texture"
+      },
+      {
+        "slot": "bottom",
+        "garment": "baggy dark-charcoal cargo pants with painted-on side pockets",
+        "color_hex": "#2A2C30",
+        "material_look": "matte washed canvas",
+        "fit": "relaxed baggy",
+        "ps2_translation": "painted_on_texture"
+      }
+    ]
+  },
+  "footwear": {
+    "type": "chunky black and white retro skate sneakers",
+    "color_hex": "#1C1C20",
+    "sole": "thick white rubber wedge block",
+    "wear": "light baked scuffing on toe caps"
+  },
+  "accessories": [
+    {
+      "item": "layered silver chain necklaces with bold silver starfish pendant",
+      "color_hex": "#D4D2CE",
+      "placement": "draped over collarbone and upper chest",
+      "ps2_translation": "flat_card"
+    },
+    {
+      "item": "plain blank black fabric wristband",
+      "color_hex": "#18181B",
+      "placement": "on right wrist",
+      "ps2_translation": "painted_on_texture"
+    }
+  ],
+  "palette": {
+    "primary": "#17171A",
+    "secondary": "#7A4B31",
+    "accent": "#E8E6E1",
+    "outline": "#14100E"
+  },
+  "animation": {
+    "run": "bouncy upbeat jog loop with slight foot slide on turns",
+    "signature_move": "confident head-nod and spin canned animation"
+  },
+  "voice_personality": {
+    "voice": "warm, playful, relaxed",
+    "catchphrase": "Relax—the night just started.",
+    "temperament": "charismatic, quick-witted",
+    "backstory_one_line": "Runs underground rooftop sets and knows every shortcut in the district."
+  },
+  "scene": {
+    "location": "dimly lit late-night bedroom with warm amber lamp glow and venetian blinds",
+    "time_of_day": "night",
+    "props": [
+      "warm bedside desk lamp",
+      "faint fairy lights along back wall",
+      "retro boombox on shelf"
+    ]
+  },
+  "consistency": {
+    "identity_lock_tokens": [
+      "MI-01 Mia",
+      "big voluminous 3C dark curly hair with wispy bangs",
+      "small silver septum ring and silver starfish pendant necklace",
+      "black sleeveless tank top with white trim and baggy charcoal cargo pants"
+    ]
+  }
+}

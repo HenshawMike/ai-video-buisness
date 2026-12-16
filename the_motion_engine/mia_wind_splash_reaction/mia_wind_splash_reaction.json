@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "motion_id": "MO-01",
+    "name": "Mia Wind Splash Reaction",
+    "category": "environmental_reaction",
+    "motion_tier": "upgraded_ps2_plus",
+    "era_variant": "mid_2003_2004",
+    "notes": "Tests PS2+ upgraded motion with wind swaying chunky curly hair clusters and a puddle splash darkening clothes in authentic PS2 alpha-sprite + matte wet-tint style."
+  },
+  "character_link": {
+    "character_slug": "mia"
+  },
+  "safety_and_rights": {
+    "source_type": "original_preset",
+    "is_adult": true,
+    "commercial_use": false
+  },
+  "body_and_gestures": {
+    "gesture_preset": "startled_recoil",
+    "starting_stance": "relaxed PS2 idle sway standing near the wet curb, hands resting loosely at sides",
+    "primary_action": "snappy startled half-step back with forearms raised as a sudden puddle splash hits her lower cargo pants and tank hem, followed by looking down at her wet clothes and snapping back toward the road with an exasperated broad PS2 hand-chop",
+    "secondary_gesture": "shakes water off right hand twice in a crisp arcade gesture and tilts head in disbelief",
+    "ending_stance": "hands on hips in annoyed PS2 idle breathing sway, glaring down the road"
+  },
+  "facial_and_lipsync": {
+    "expression_arc": "relaxed smile -> shocked wide-eyed brow raise -> exasperated squint and annoyed mouth-flap rant",
+    "brow_and_eye_acting": "crisp low-poly brow snap upward on splash impact, then furrowed annoyed brows and sharp side-eye down the street",
+    "lipsync_style": "4-to-5 discrete audio-synced PS2 mouth-flap shapes timed to her dialogue",
+    "blink_style": "rapid 2-frame texture-swap blink on splash impact"
+  },
+  "environmental_interaction": {
+    "wind": {
+      "enabled": true,
+      "strength": "medium_gust",
+      "direction": "left to right across frame",
+      "hair_ps2_translation": "voluminous 3C dark curly hair sways to the right in chunky sculpted clusters and layered alpha-card curl fringes with stiff spring-bone lag, never individual strand simulation",
+      "cloth_ps2_translation": "baggy charcoal cargo pant legs and silver starfish necklace flat-card shift slightly with stiff low-poly vertex lag, never realistic cloth simulation"
+    },
+    "water_and_wetness": {
+      "enabled": true,
+      "event": "puddle_splash",
+      "splash_ps2_translation": "sudden burst of chunky flat white translucent PS2 alpha-sprite water droplet cards arcing up from the curb",
+      "wet_cloth_ps2_translation": "splashed front of charcoal cargo pants and lower black tank hem visibly darken to a matte wet-patch texture tint, zero PBR ray-traced reflections",
+      "wet_skin_ps2_translation": "subtle painted waxy highlight streak on forearms, zero photoreal water beads"
+    },
+    "dust_and_impacts": {
+      "enabled": false
+    }
+  },
+  "timeline_beats": [
+    {
+      "time": "0-1.5s",
+      "action": "Mia stands in relaxed PS2 idle sway at the curb as a medium wind gust sweeps her chunky curly hair clusters to the right",
+      "expression": "relaxed closed smile",
+      "env_trigger": "wind gust sways hair clusters and baggy cargo hems"
+    },
+    {
+      "time": "1.5-3s",
+      "action": "Sudden puddle splash bursts from off-screen left; Mia snaps half a step back with forearms raised defensively",
+      "expression": "wide-eyed shocked brow raise and 2-frame blink",
+      "env_trigger": "chunky white PS2 alpha-sprite splash burst hits lower cargo pants and darkens them to matte wet tint"
+    },
+    {
+      "time": "3-6s",
+      "action": "She glances down at her darkened wet pants, shakes her right hand twice, turns toward the off-screen car with an exasperated broad forearm hand-chop, and settles hands on hips",
+      "expression": "furrowed brows, annoyed mouth-flap rant",
+      "env_trigger": "wet-patch texture stays visibly darkened on cargo pants while wind gently settles hair clusters"
+    }
+  ],
+  "camera_and_timing": {
+    "duration_sec": 6,
+    "aspect_ratio": "9:16",
+    "shot_type": "medium full-body PS2 cutscene shot",
+    "camera_motion": "steady eye-level PS2 cutscene camera with quick linear push-in on the 3s reaction beat, zero handheld shake"
+  },
+  "audio_and_dialogue": {
+    "spoken_line": "Are you serious right now?! My whole fit!",
+    "voice_direction": "warm expressive exasperated female voice synced to PS2 mouth-flap beats",
+    "sfx": [
+      "whooshing off-screen car pass",
+      "chunky lo-fi PS2 water splash burst",
+      "two muffled sneaker step-back scuffs on wet asphalt"
+    ],
+    "ambience": "steady low-fi wind gust and distant night street air"
+  },
+  "consistency": {
+    "motion_lock_tokens": [
+      "MO-01 Mia wind gust and puddle splash PS2+ reaction",
+      "chunky sculpted curly hair cluster sway with zero individual strand physics",
+      "flat white PS2 alpha-sprite splash burst and matte darkened wet-patch cargo pants"
+    ]
+  }
+}

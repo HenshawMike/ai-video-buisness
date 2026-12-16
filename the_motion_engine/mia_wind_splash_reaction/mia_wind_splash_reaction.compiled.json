@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.0",
+  "motion_id": "MO-01",
+  "character_slug": "mia",
+  "prompts": {
+    "micro_77_token_safe": "PS2 3D game character, PS2+ upgraded motion, 30 fps no motion blur, low-poly, matte, Mia Wind Splash Reaction, mia, snappy startled half-step back with forearms raised as a sudden puddle splash hits her lower cargo pants and tank hem, followed by looking down at her wet clothes and snapping back toward the road with an exasperated broad",
+    "short": "PS2 3D game cutscene (upgraded ps2 plus), 6s, 30 fps no motion blur, target character (match attached [character_sheet] reference): MI-01 Mia; big voluminous 3C dark curly hair with wispy bangs; small silver septum ring and silver starfish pendant necklace; black sleeveless tank top with white trim and baggy charcoal cargo pants, rich warm chestnut-brown skin, hair built as hybrid, MO-01 Mia wind gust and puddle splash PS2+ reaction; chunky sculpted curly hair cluster sway with zero individual strand physics; flat white PS2 alpha-sprite splash burst and matte darkened wet-patch cargo pants, snappy startled half-step back with forearms raised as a sudden puddle splash hits her lower cargo pants and tank hem, followed by looking down at her wet clothes and snapping back toward the road with an exasperated broad PS2 hand-chop, PS2 wind physics (medium gust blowing left to right across frame): voluminous 3C dark curly hair sways to the right in chunky sculpted clusters and layered alpha-card curl fringes with stiff spring-bone lag, never individual strand simulation; baggy charcoal cargo pant legs and silver starfish necklace flat-card shift slightly with stiff low-poly vertex lag, never realistic cloth simulation; PS2 water/wetness physics (puddle splash): sudden burst of chunky flat white translucent PS2 alpha-sprite water droplet cards arcing up from the curb; splashed front of charcoal cargo pants and lower black tank hem visibly darken to a matte wet-patch texture tint, zero PBR ray-traced reflections; subtle painted waxy highlight streak on forearms, zero photoreal water beads",
+    "medium": "PS2-era 3D game character motion (mid PS2 (2003-2004)), upgraded PS2+ cutscene animation: keeps 100% authentic 2003 low-poly faceted mesh, matte 256px/512px textures, 30 fps unblurred crispness, and chunky hand grammar, upgraded with snappy comedic/dramatic gesture timing, clean foot planting, expressive low-poly brow/eye reactions, and tight 4-to-5-shape audio-synced mouth-flap lip-sync, 35-to-45-bone PS2 game rig with slight arcade snappiness and angular joint bends, broad expressive forearm and chunky/mitten-hand gestures rather than micro finger acting, clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow, crisp 0.15s game-engine state transitions between poses, target character (match attached [character_sheet] reference): MI-01 Mia; big voluminous 3C dark curly hair with wispy bangs; small silver septum ring and silver starfish pendant necklace; black sleeveless tank top with white trim and baggy charcoal cargo pants, rich warm chestnut-brown skin, hair built as hybrid, MO-01 Mia wind gust and puddle splash PS2+ reaction; chunky sculpted curly hair cluster sway with zero individual strand physics; flat white PS2 alpha-sprite splash burst and matte darkened wet-patch cargo pants, start stance: relaxed PS2 idle sway standing near the wet curb, hands resting loosely at sides, gesture grammar: snappy half-step back, forearms raised defensively in front of chest, wide-eyed brow raise, action: snappy startled half-step back with forearms raised as a sudden puddle splash hits her lower cargo pants and tank hem, followed by looking down at her wet clothes and snapping back toward the road with an exasperated broad PS2 hand-chop, secondary gesture: shakes water off right hand twice in a crisp arcade gesture and tilts head in disbelief, end stance: hands on hips in annoyed PS2 idle breathing sway, glaring down the road, expression arc: relaxed smile -> shocked wide-eyed brow raise -> exasperated squint and annoyed mouth-flap rant, crisp low-poly brow snap upward on splash impact, then furrowed annoyed brows and sharp side-eye down the street, 4-to-5 discrete audio-synced PS2 mouth-flap shapes timed to her dialogue, rapid 2-frame texture-swap blink on splash impact, PS2 wind physics (medium gust blowing left to right across frame): voluminous 3C dark curly hair sways to the right in chunky sculpted clusters and layered alpha-card curl fringes with stiff spring-bone lag, never individual strand simulation; baggy charcoal cargo pant legs and silver starfish necklace flat-card shift slightly with stiff low-poly vertex lag, never realistic cloth simulation; PS2 water/wetness physics (puddle splash): sudden burst of chunky flat white translucent PS2 alpha-sprite water droplet cards arcing up from the curb; splashed front of charcoal cargo pants and lower black tank hem visibly darken to a matte wet-patch texture tint, zero PBR ray-traced reflections; subtle painted waxy highlight streak on forearms, zero photoreal water beads",
+    "long_video_prompt": "single continuous 6s shot at 30 fps, 9:16 frame, medium full-body PS2 cutscene shot, steady eye-level PS2 cutscene camera with quick linear push-in on the 3s reaction beat, zero handheld shake, PS2-era 3D game character motion (mid PS2 (2003-2004)), upgraded PS2+ cutscene animation: keeps 100% authentic 2003 low-poly faceted mesh, matte 256px/512px textures, 30 fps unblurred crispness, and chunky hand grammar, upgraded with snappy comedic/dramatic gesture timing, clean foot planting, expressive low-poly brow/eye reactions, and tight 4-to-5-shape audio-synced mouth-flap lip-sync, 35-to-45-bone PS2 game rig with slight arcade snappiness and angular joint bends, broad expressive forearm and chunky/mitten-hand gestures rather than micro finger acting, clean foot planting with subtle retro arcade weight shift and grounded dark blob shadow, crisp 0.15s game-engine state transitions between poses, target character (match attached [character_sheet] reference): MI-01 Mia; big voluminous 3C dark curly hair with wispy bangs; small silver septum ring and silver starfish pendant necklace; black sleeveless tank top with white trim and baggy charcoal cargo pants, rich warm chestnut-brown skin, hair built as hybrid, MO-01 Mia wind gust and puddle splash PS2+ reaction; chunky sculpted curly hair cluster sway with zero individual strand physics; flat white PS2 alpha-sprite splash burst and matte darkened wet-patch cargo pants, start stance: relaxed PS2 idle sway standing near the wet curb, hands resting loosely at sides, gesture grammar: snappy half-step back, forearms raised defensively in front of chest, wide-eyed brow raise, action: snappy startled half-step back with forearms raised as a sudden puddle splash hits her lower cargo pants and tank hem, followed by looking down at her wet clothes and snapping back toward the road with an exasperated broad PS2 hand-chop, secondary gesture: shakes water off right hand twice in a crisp arcade gesture and tilts head in disbelief, end stance: hands on hips in annoyed PS2 idle breathing sway, glaring down the road, expression arc: relaxed smile -> shocked wide-eyed brow raise -> exasperated squint and annoyed mouth-flap rant, crisp low-poly brow snap upward on splash impact, then furrowed annoyed brows and sharp side-eye down the street, 4-to-5 discrete audio-synced PS2 mouth-flap shapes timed to her dialogue, rapid 2-frame texture-swap blink on splash impact, PS2 wind physics (medium gust blowing left to right across frame): voluminous 3C dark curly hair sways to the right in chunky sculpted clusters and layered alpha-card curl fringes with stiff spring-bone lag, never individual strand simulation; baggy charcoal cargo pant legs and silver starfish necklace flat-card shift slightly with stiff low-poly vertex lag, never realistic cloth simulation; PS2 water/wetness physics (puddle splash): sudden burst of chunky flat white translucent PS2 alpha-sprite water droplet cards arcing up from the curb; splashed front of charcoal cargo pants and lower black tank hem visibly darken to a matte wet-patch texture tint, zero PBR ray-traced reflections; subtle painted waxy highlight streak on forearms, zero photoreal water beads, [0-1.5s] Mia stands in relaxed PS2 idle sway at the curb as a medium wind gust sweeps her chunky curly hair clusters to the right, relaxed closed smile, wind gust sways hair clusters and baggy cargo hems. [1.5-3s] Sudden puddle splash bursts from off-screen left; Mia snaps half a step back with forearms raised defensively, wide-eyed shocked brow raise and 2-frame blink, chunky white PS2 alpha-sprite splash burst hits lower cargo pants and darkens them to matte wet tint. [3-6s] She glances down at her darkened wet pants, shakes her right hand twice, turns toward the off-screen car with an exasperated broad forearm hand-chop, and settles hands on hips, furrowed brows, annoyed mouth-flap rant, wet-patch texture stays visibly darkened on cargo pants while wind gently settles hair clusters., spoken dialogue (warm expressive exasperated female voice synced to PS2 mouth-flap beats): \"Are you serious right now?! My whole fit!\", SFX: whooshing off-screen car pass, chunky lo-fi PS2 water splash burst, two muffled sneaker step-back scuffs on wet asphalt, ambience: steady low-fi wind gust and distant night street air",
+    "keyframe_pose_prompt": "PS2-era 3D game cutscene starting keyframe still image, 2003 low-poly faceted character, 256px/512px matte textures, blob shadow, 480i CRT, target character (match attached [character_sheet] reference): MI-01 Mia; big voluminous 3C dark curly hair with wispy bangs; small silver septum ring and silver starfish pendant necklace; black sleeveless tank top with white trim and baggy charcoal cargo pants, rich warm chestnut-brown skin, hair built as hybrid, pose: relaxed PS2 idle sway standing near the wet curb, hands resting loosely at sides, medium full-body PS2 cutscene shot, 9:16 frame"
+  },
+  "negative_prompt": "photorealistic, Unreal Engine 5, Pixar smooth animation, Disney facial muscles, individual hair strand simulation, Marvelous Designer cloth simulation, PBR wet fabric reflections, photoreal water beads, cinematic motion blur, handheld shaky cam, 60fps smooth interpolation, 4k, ray tracing, subsurface scattering, brand logos",
+  "reference_manifest": [
+    {
+      "slot": "character_sheet",
+      "role": "target PS2 character identity, outfit and style lock",
+      "file": "the_character_engine/mia/pics/mia_character_sheet.jpg"
+    }
+  ],
+  "timeline_beats": [
+    {
+      "time": "0-1.5s",
+      "action": "Mia stands in relaxed PS2 idle sway at the curb as a medium wind gust sweeps her chunky curly hair clusters to the right",
+      "expression": "relaxed closed smile",
+      "env_trigger": "wind gust sways hair clusters and baggy cargo hems"
+    },
+    {
+      "time": "1.5-3s",
+      "action": "Sudden puddle splash bursts from off-screen left; Mia snaps half a step back with forearms raised defensively",
+      "expression": "wide-eyed shocked brow raise and 2-frame blink",
+      "env_trigger": "chunky white PS2 alpha-sprite splash burst hits lower cargo pants and darkens them to matte wet tint"
+    },
+    {
+      "time": "3-6s",
+      "action": "She glances down at her darkened wet pants, shakes her right hand twice, turns toward the off-screen car with an exasperated broad forearm hand-chop, and settles hands on hips",
+      "expression": "furrowed brows, annoyed mouth-flap rant",
+      "env_trigger": "wet-patch texture stays visibly darkened on cargo pants while wind gently settles hair clusters"
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "words": {
+      "micro": 57,
+      "short": 245,
+      "medium": 441,
+      "long_video_prompt": 649,
+      "keyframe_pose_prompt": 87
+    },
+    "approx_tokens": {
+      "micro": 77,
+      "short": 331,
+      "medium": 596,
+      "long_video_prompt": 877,
+      "keyframe_pose_prompt": 118
+    },
+    "micro_within_77_tokens": true
+  },
+  "drift_checklist": [
+    "character stayed low-poly PS2 from first frame to last frame (no mid-clip Pixar/photoreal drift)",
+    "wind/water effects stayed in PS2 chunky cluster & alpha-sprite style (no modern PBR wetness or strand hair)",
+    "pose/reaction transferred cleanly without copying the reference person's identity",
+    "gestures and mouth-flap lip-sync hit the dialogue beats cleanly",
+    "30 fps crisp look with zero cinematic motion blur"
+  ]
+}

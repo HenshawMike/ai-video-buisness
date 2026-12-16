@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.0",
+  "_how_to_use": "Environment files only contain what differs. Everything else inherits these defaults. Keys starting with underscore are hints and are ignored by the compiler.",
+
+  "meta": {
+    "environment_id": "",
+    "name": "",
+    "location_type": "interior",
+    "_location_type_options": "interior | exterior_urban | exterior_nature | hybrid",
+    "genre_flavor": "action",
+    "_genre_options": "action | jrpg | horror | racing | stealth | noir | slice_of_life",
+    "era_variant": "mid_2003_2004",
+    "_era_options": "early_2000_2002 | mid_2003_2004 | late_2005_2006",
+    "revision": 1,
+    "notes": ""
+  },
+
+  "safety_and_rights": {
+    "place_type": "fictional",
+    "_place_type_options": "fictional | public_space_real | private_property_real | licensed_location",
+    "consent_confirmed": false,
+    "commercial_use": false,
+    "signage_policy": "blank",
+    "_signage_policy_options": "blank | generic_invented | original_owned | reference_personal_use_only",
+    "strip_bystanders_and_plates": true,
+    "ai_disclosure_label": true
+  },
+
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "model_version": "",
+    "seed": null,
+    "aspect_ratio": "9:16",
+    "social_framing_mode": "full_9_16",
+    "_social_framing_options": "full_9_16 | 4_3_crt_in_9_16 | widescreen_16_9",
+    "empty_set": true,
+    "staging_zone_clear": "keep foreground and lower-third floor clear for characters or PS2 dialogue box",
+    "angles": ["wide_establishing", "reverse_angle", "corner_detail", "isometric_cutaway"]
+  },
+
+  "ps2_technical": {
+    "scene_triangle_budget": 25000,
+    "geometry": {
+      "architecture_style": "blocky low-poly architectural shells with sharp 90-degree corners and zero micro-bevels",
+      "curves_and_pipes": "6-to-8-sided visibly faceted cylinders and angular arches",
+      "scale_bias": "slightly oversized doorways, wide hallways, and generous open floor space for third-person game camera",
+      "alpha_cards": "flat paper-thin alpha-cutout planes for fences, foliage, grates, and wires",
+      "painted_on_detail": ["windows", "doors", "vents", "cracks", "wall grime", "posters", "switches"]
+    },
+    "texture": {
+      "wall_floor_px": 256,
+      "hero_prop_px": 128,
+      "small_prop_px": 64,
+      "indexed_colors": 256,
+      "filtering": "bilinear blur with weak anisotropic filtering on floors",
+      "tiling": "visibly repeating tile patterns on floors, walls, and asphalt",
+      "color_banding": true
+    },
+    "shading": {
+      "lighting_model": "vertex_lit_fixed_function_with_baked_lightmaps",
+      "light_count": 2,
+      "global_illumination": false,
+      "pbr": false,
+      "normal_maps": false,
+      "baked_shadows": "dark ambient occlusion painted into wall-floor corners and under overhangs",
+      "surface_finish": "matte and waxy-matte surfaces, fake blurry sphere-map on metal only, no ray-traced reflections",
+      "emissive_style": "flat additive glow halo sprites and translucent light cone meshes"
+    },
+    "artifacts": [
+      "aliasing jaggies",
+      "bilinear texture blur",
+      "visible tile seams",
+      "low-res alpha card edges",
+      "distant LOD pop-in behind fog"
+    ],
+    "output": {
+      "interlaced_480i_softness": true,
+      "crt_scanlines": "subtle 480i CRT feel",
+      "bloom": "soft mid-PS2 glow around bright lights only"
+    }
+  },
+
+  "location_reference": {
+    "mode": "none_original_design",
+    "_mode_options": "none_original_design | reference_image",
+    "reference_images": [],
+    "strength": 0.65,
+    "spatial_anchors": {
+      "layout_footprint": "",
+      "doors_and_windows": "",
+      "floor_and_wall_materials": "",
+      "signature_fixtures": "",
+      "color_mood": ""
+    },
+    "ps2_stylization_floor": "simplify the real place into 256px repeating textures and blocky low-poly PS2 geometry; never keep photoreal detail, bystanders, license plates, or real brand logos"
+  },
+
+  "architecture": {
+    "footprint": "",
+    "floor": {
+      "material": "",
+      "color_description": "",
+      "color_hex": "",
+      "tiling_look": "repeating 256px square tiles with baked corner grime",
+      "wear": ""
+    },
+    "walls": {
+      "material": "",
+      "color_description": "",
+      "color_hex": "",
+      "trim": "",
+      "painted_features": ""
+    },
+    "ceiling_or_overhang": {
+      "style": "",
+      "color_hex": "",
+      "fixtures": ""
+    },
+    "boundaries": "classic PS2 closed painted doors, waist-high barriers, or fogged dead-end corridor"
+  },
+
+  "atmosphere": {
+    "time_of_day": "night",
+    "_time_of_day_options": "dawn | day | dusk | night | midnight",
+    "weather": "clear",
+    "_weather_options": "clear | overcast | fog | light_rain | heavy_rain | snow",
+    "ps2_weather_translation": "",
+    "lighting": {
+      "mood": "flat ambient fill with one directional light and baked warm light pools",
+      "key_light_description": "",
+      "key_light_hex": "",
+      "ambient_hex": "",
+      "shadow_tint_hex": ""
+    },
+    "fog": {
+      "density": "medium",
+      "_density_options": "none | light | medium | heavy",
+      "draw_distance": "medium 35m clip into fog",
+      "color_description": "",
+      "color_hex": ""
+    },
+    "skybox": {
+      "visible": false,
+      "style": "low-res painted sky dome with static clouds and flat distant skyline silhouettes"
+    }
+  },
+
+  "hero_props": [
+    {
+      "slot": "prop_1",
+      "item": "",
+      "placement": "",
+      "color_description": "",
+      "color_hex": "",
+      "ps2_translation": "blocky_low_poly_mesh",
+      "_translation_options": "blocky_low_poly_mesh | flat_alpha_card | painted_on_surface",
+      "reference_image": "",
+      "logo_policy_override": "",
+      "wear": ""
+    }
+  ],
+
+  "food_and_consumables": [],
+
+  "signage_and_decals": {
+    "items": [],
+    "text_treatment": "low-res blurred pixel signage or completely blank panels, zero real-world brands"
+  },
+
+  "palette": {
+    "primary": "",
+    "secondary": "",
+    "accent": "",
+    "fog": "",
+    "max_colors": 24,
+    "saturation": "muted moody"
+  },
+
+  "camera_and_framing": {
+    "angle": "wide_establishing",
+    "_angle_options": "wide_establishing | reverse_angle | corner_detail | dialogue_ots_plate | isometric_cutaway",
+    "camera_height": "third-person eye level 1.7m",
+    "lens": "wide PS2 game field of view 68 degrees",
+    "composition": "clear central floor path leading toward focal landmark"
+  },
+
+  "ambient_motion_and_audio": {
+    "fps": 30,
+    "camera_motion": "very slow steady PS2 cutscene dolly push-in",
+    "world_motion": "subtle flickering overhead light, slow drifting low-res fog cards",
+    "soundscape": "low-fi ambient room hum and distant muffled city air",
+    "loop_style": "seamless 10s atmospheric loop"
+  },
+
+  "consistency": {
+    "landmark_lock_tokens": [],
+    "must_keep": [
+      "architectural layout and door/window placement",
+      "floor and wall hex palette",
+      "hero prop placement",
+      "distance fog hex and lighting mood",
+      "authentic low-poly PS2 texture/geometry level"
+    ],
+    "may_vary": [
+      "camera angle",
+      "time of day",
+      "weather"
+    ],
+    "hero_plate_first": true,
+    "drift_checklist": [
+      "reads as 2000-2006 PS2 hardware, not modern Unreal Engine 5",
+      "completely empty set with zero stray people or HUD",
+      "wall, floor, key light, and fog colours match palette hexes",
+      "hero props and food look chunky low-poly with blurry textures, not photoreal",
+      "zero real-world brand logos or garbled readable text"
+    ]
+  },
+
+  "negative": [
+    "photorealistic",
+    "Unreal Engine 5",
+    "4k",
+    "ray tracing",
+    "path tracing",
+    "PBR materials",
+    "normal maps",
+    "screen space reflections",
+    "volumetric god rays",
+    "cinematic bokeh depth of field",
+    "hyper-detailed modern clutter",
+    "people",
+    "characters",
+    "crowds",
+    "HUD",
+    "UI overlay",
+    "film grain"
+  ]
+}

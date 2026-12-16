@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "character_id": "MV-01",
+    "name": "Marco Vega",
+    "role": "late-night gym regular turned reluctant street brawler",
+    "genre_flavor": "action",
+    "era_variant": "mid_2003_2004",
+    "notes": "Original fictional PS2 character inspired by athletic street/gym aesthetic; all brand logos removed."
+  },
+  "safety_and_rights": {
+    "subject_type": "fictional",
+    "is_adult": true,
+    "commercial_use": false,
+    "logo_policy": "blank"
+  },
+  "render_target": {
+    "tool": "any image model with reference-image input",
+    "aspect_ratio": "9:16"
+  },
+  "identity": {
+    "age_range": "22-27",
+    "sex_presentation": "man",
+    "height_cm": 182,
+    "build": "muscular athletic",
+    "posture": "broad-chested stiff idle stance"
+  },
+  "body": {
+    "shoulder_width": "broad",
+    "torso": "V-tapered muscular chest and narrow waist",
+    "arms": "thick muscular with angular low-poly biceps",
+    "legs": "athletic, simple tapered tube shapes",
+    "neck": "thick and stiff"
+  },
+  "skin": {
+    "monk_scale": 4,
+    "fitzpatrick": "III",
+    "undertone": "olive",
+    "tone_description": "light-medium warm olive skin",
+    "hex_base": "#C49A7A",
+    "hex_shadow": "#8A664C",
+    "hex_highlight": "#DFB99B",
+    "marks": [
+      "full black-and-grey tattoo sleeve on right arm, low-resolution painted-on texture"
+    ]
+  },
+  "face": {
+    "likeness": {
+      "mode": "none_original_design"
+    },
+    "shape": "angular oval with sharp cheekbones and defined jaw",
+    "brows": {
+      "shape": "straight, slightly angled",
+      "thickness": "thick",
+      "color_hex": "#1B1614"
+    },
+    "eyes": {
+      "size": "narrow",
+      "color_hex": "#2A1F1A"
+    },
+    "nose": "straight medium wedge",
+    "mouth": {
+      "lips": "medium-full",
+      "resting": "closed, cool neutral"
+    },
+    "jaw_chin": "strong square jaw and chin",
+    "facial_hair": "thin trimmed mustache and small chin goatee patch, painted on",
+    "glasses": "none"
+  },
+  "hair": {
+    "texture_type": "2A",
+    "style": "middle-parted curtains, slightly wavy at the temples, tapered sides and back",
+    "length": "short-medium, grazing upper ears and brow",
+    "color_hex": "#181412",
+    "construction": "solid_sculpted_chunk",
+    "hairline": "center-parted low hairline"
+  },
+  "clothing": {
+    "layers": [
+      {
+        "slot": "top",
+        "garment": "fitted light-grey short-sleeve compression t-shirt, completely blank chest",
+        "color_hex": "#A6A8AB",
+        "material_look": "matte stretch jersey",
+        "fit": "tight fitted",
+        "ps2_translation": "painted_on_texture",
+        "wear": "subtle baked seam lines along shoulders and chest"
+      },
+      {
+        "slot": "bottom",
+        "garment": "black athletic gym shorts",
+        "color_hex": "#1A1B1E",
+        "material_look": "matte nylon",
+        "fit": "relaxed above-knee",
+        "ps2_translation": "painted_on_texture"
+      }
+    ]
+  },
+  "footwear": {
+    "type": "chunky black and grey athletic cross-trainers",
+    "color_hex": "#2B2D30",
+    "sole": "thick sculpted wedge block",
+    "wear": "light baked scuffing along midsole"
+  },
+  "accessories": [
+    {
+      "item": "blank matte black over-ear headphones",
+      "color_hex": "#141416",
+      "placement": "resting around the neck",
+      "ps2_translation": "separate_mesh"
+    },
+    {
+      "item": "black gym backpack",
+      "color_hex": "#19191C",
+      "placement": "slung over right shoulder with thick strap",
+      "ps2_translation": "separate_mesh"
+    }
+  ],
+  "palette": {
+    "primary": "#A6A8AB",
+    "secondary": "#1A1B1E",
+    "accent": "#C49A7A",
+    "outline": "#141416"
+  },
+  "animation": {
+    "run": "heavy athletic jog loop with slight foot slide on turns",
+    "signature_move": "shoulder-check shove canned animation"
+  },
+  "voice_personality": {
+    "voice": "calm, low",
+    "catchphrase": "Just trying to finish my set.",
+    "temperament": "composed, dry humor",
+    "backstory_one_line": "Got dragged into a city-wide mess on his walk home from the gym."
+  },
+  "scene": {
+    "location": "dimly lit metallic elevator interior with warm amber wall panels",
+    "time_of_day": "night",
+    "props": [
+      "brushed steel elevator doors",
+      "recessed overhead fluorescent ceiling light"
+    ]
+  },
+  "consistency": {
+    "identity_lock_tokens": [
+      "MV-01 Marco Vega",
+      "center-parted dark curtains hair with thin mustache and chin goatee",
+      "fitted blank grey compression tee over muscular build",
+      "full black-and-grey tattoo sleeve on right arm and black headphones around neck"
+    ]
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "episode_id": "EP-01",
+  "title": "The Shortcut",
+  "slug": "the_shortcut",
+  "series_arc": "Nigerian PS2-Era Animation Universe",
+  "part_number": 1,
+  "total_parts": 1,
+
+  "creative_direction": {
+    "storytelling_dimensions": {
+      "cultural_storytelling": [
+        "respect for elders and quiet roadside mentorship",
+        "authentic Nigerian code-switching between NSE, Pidgin, and Yoruba/Igbo exclamations",
+        "everyday Nigerian hospitality (sharing cold sachet water)"
+      ],
+      "social_commentary": [
+        "youth unemployment and impossible entry-level experience demands",
+        "the pressure of flashy instant-success culture on young graduates"
+      ],
+      "moral_storytelling": [
+        "integrity and patience under economic pressure",
+        "recognizing the hidden price of shortcuts"
+      ]
+    },
+    "underlying_message": "Fast money always leaves the engine running — real dignity outlasts shortcuts.",
+    "tone_balance": [
+      "dry Nigerian humour",
+      "street realism",
+      "quiet suspense",
+      "emotional warmth",
+      "cultural pride"
+    ]
+  },
+
+  "source_inspiration": {
+    "source_type": "everyday_observation",
+    "raw_gist_or_data": "Young Nigerian university graduates facing repeated job rejections and unrealistic '5 years experience' requirements while peers flaunt sudden unexplained wealth on Lagos roads.",
+    "verified_facts": [
+      "Entry-level Nigerian job listings frequently demand multi-year experience from fresh graduates.",
+      "Flashy sudden-wealth pressure is a recurring social tension among Nigerian youth."
+    ],
+    "cultural_context_notes": "Roadside vulcanizers and artisans often serve as sharp, observant neighborhood elders who read people better than anyone.",
+    "dramatization_bridge": {
+      "human_conflict": "Exhausted graduate Chidi is tempted by his flashy old coursemate Bola with a suspicious ₦2M 'quick signing' offer right beside Uncle Tunde's vulcanizer shed.",
+      "how_data_appears_organically": "Chidi jokes bitterly about four interviews in one week and Uncle Tunde cracks a dry joke about 'five years experience at twenty-four' — zero textbook lecturing.",
+      "show_dont_lecture": true
+    },
+    "fictionalization_and_legal_gate": {
+      "commercial_use": true,
+      "fictionalize_real_entities": true,
+      "no_living_public_figures": true,
+      "no_real_brand_names": true,
+      "avoid_defamation": true,
+      "named_real_entities_replaced": [
+        "All characters, vehicles, and institutions are 100% fictionalized with blank branding."
+      ]
+    }
+  },
+
+  "format_and_pacing": {
+    "platform": "tiktok_reels_shorts",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "target_duration_s": 60.0,
+    "speaking_rate_wps": 2.2,
+    "min_silence_and_reaction_ratio": 0.18,
+    "max_hook_end_s": 3.0,
+    "max_locations": 2,
+    "max_speaking_characters": 3,
+    "ending_style": "quiet_reflective_payoff"
+  },
+
+  "language_and_voice": {
+    "primary_languages": ["Nigerian Standard English", "Nigerian Pidgin"],
+    "indigenous_flavor": ["Yoruba (omo, abeg, oya)", "Igbo (chai)"],
+    "global_intelligibility": true
+  },
+
+  "cast": [
+    {
+      "character_id": "CH-01",
+      "name": "Chidi",
+      "character_slug": "chidi",
+      "is_linked_in_character_engine": false,
+      "age_group": "adult",
+      "role_in_story": "protagonist",
+      "social_status": "24-year-old university graduate job-hunting in Lagos",
+      "psychology": {
+        "personality": "Sharp, proud, observant, weary from rejection",
+        "ambition": "Earn an honest breakthrough and make his family proud",
+        "strength": "Conscience and self-awareness",
+        "weakness_or_flaw": "Impatience and quiet envy of peers who seem ahead",
+        "fear": "Wasting his youth walking the streets with an envelope",
+        "hidden_subtext": "Genuinely tempted by the money even though he senses something is wrong",
+        "relationship_arc": "Respects Uncle Tunde like an older uncle; unsettled by what Bola has become"
+      },
+      "speech_profile": {
+        "nse_ratio": 0.7,
+        "pidgin_ratio": 0.25,
+        "indigenous_ratio": 0.05,
+        "regional_flavor": "Lagos urban graduate",
+        "register_shift_trigger": "Stays mostly NSE, drops into softer Pidgin when exhausted or guarded",
+        "voice_id": "Charon",
+        "cadence_notes": "Measured, weary, warm Nigerian English cadence"
+      },
+      "physical_mannerisms": [
+        "grips brown CV envelope tightly when tense",
+        "glances down at dusty sneakers",
+        "slow exhale with shoulder drop"
+      ]
+    },
+    {
+      "character_id": "CH-02",
+      "name": "Uncle Tunde",
+      "character_slug": "uncle_tunde",
+      "is_linked_in_character_engine": false,
+      "age_group": "adult",
+      "role_in_story": "mentor_observer",
+      "social_status": "49-year-old roadside vulcanizer and neighborhood elder",
+      "psychology": {
+        "personality": "Calm, dry-humoured, unshakeable, street-wise",
+        "ambition": "Keep his small roadside shop steady and look out for neighborhood youth",
+        "strength": "Sees straight through flash and bravado without raising his voice",
+        "weakness_or_flaw": "Stubbornly understated — lets people learn the hard way if they refuse to listen",
+        "fear": "Watching bright young men trade their peace for fast traps",
+        "hidden_subtext": "Spotted the nervous engine idle the moment Bola pulled up",
+        "relationship_arc": "Quiet anchor for Chidi"
+      },
+      "speech_profile": {
+        "nse_ratio": 0.8,
+        "pidgin_ratio": 0.15,
+        "indigenous_ratio": 0.05,
+        "regional_flavor": "South-West / Lagos elder",
+        "register_shift_trigger": "Never loses his calm cadence even when insulted",
+        "voice_id": "Orus",
+        "cadence_notes": "Low, unhurried, dry Nigerian elder wit"
+      },
+      "physical_mannerisms": [
+        "steady forearm wrench turns",
+        "subtle sideways glance without stopping work",
+        "calmly wipes oily hands on rag before delivering a truth"
+      ]
+    },
+    {
+      "character_id": "CH-03",
+      "name": "Bola",
+      "character_slug": "bola",
+      "is_linked_in_character_engine": false,
+      "age_group": "adult",
+      "role_in_story": "tempter_foil",
+      "social_status": "28-year-old flashy coursemate living on risky shortcuts",
+      "psychology": {
+        "personality": "Loud, charming on the surface, jittery underneath",
+        "ambition": "Maintain the illusion of untouchable wealth",
+        "strength": "Persuasive street charisma",
+        "weakness_or_flaw": "Paranoia and impatience — cracks the second control slips",
+        "fear": "Getting caught",
+        "hidden_subtext": "Desperately needs a fall guy to sign clearing papers tonight",
+        "relationship_arc": "Former coursemate whose shiny facade shatters in front of Chidi"
+      },
+      "speech_profile": {
+        "nse_ratio": 0.35,
+        "pidgin_ratio": 0.55,
+        "indigenous_ratio": 0.1,
+        "regional_flavor": "Flashy Lagos street-posh hybrid",
+        "register_shift_trigger": "Opens with smooth fake-posh tone, snaps into raw urgent Pidgin the instant he feels cornered",
+        "voice_id": "Puck",
+        "cadence_notes": "Fast, performative, nervous energy beneath bravado"
+      },
+      "physical_mannerisms": [
+        "taps cash bundle on steering wheel",
+        "broad dismissive forearm wave",
+        "nervous flick of eyes to rearview mirror"
+      ]
+    }
+  ],
+
+  "linked_assets": {
+    "environments": ["nigerian_road"],
+    "props": [],
+    "motions": []
+  },
+
+  "sound_design": {
+    "ambience_bed": "Warm late-afternoon Nigerian expressway traffic, distant danfo horn, cicadas, light breeze in mango leaves",
+    "music_cue_style": "Loud Afrobeats bass from Bola's car that cuts abruptly; gentle warm Highlife acoustic guitar on the resolution",
+    "signature_sfx_palette": [
+      "gravel tire skid",
+      "metallic wrench ratchet click",
+      "crinkling paper envelope",
+      "nervous idling car engine",
+      "phone vibration buzz on dashboard",
+      "tires spinning out in dust",
+      "cold water sachet catch"
+    ]
+  },
+
+  "story_beats": {
+    "cold_open_hook": "Chidi trudges onto the expressway shoulder clutching a worn CV envelope after four rejections in one week.",
+    "setup": "Uncle Tunde jokes dryly about 'five years experience at twenty-four' as Bola's tinted sedan skids up in a cloud of red dust.",
+    "escalation": "Bola flashes cash and pitches a suspicious ₦2M 'quick signing' job; Chidi hesitates, genuinely tempted.",
+    "turning_point_or_reveal": "Uncle Tunde calmly points out Bola's engine is still running; a distant patrol van appears, Bola panics and speeds off.",
+    "payoff_and_aftertaste": "Chidi smooths his crumpled CV, shares a cold sachet of water with Uncle Tunde, and commits to interview number five."
+  },
+
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Cold-open hook & Nigerian road establishing shot",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi", "Uncle Tunde"],
+      "props_in_shot": ["worn brown CV envelope", "vulcanizer bench and stacked tires"],
+      "camera": "Low-angle wide establishing shot along the dusty Nigerian expressway shoulder",
+      "lighting_and_atmosphere": "Warm golden late-afternoon Nigerian sun, subtle heat haze over asphalt",
+      "physical_animation": {
+        "character_action": "Chidi walks in with weary alternating-leg steps, shoulders slumped, stops beside the vulcanizer shed and dips his head with tired follow-through.",
+        "object_and_env_physics": "Light wind sways chunky low-poly mango leaves; a passing vehicle kicks up low-poly road dust."
+      },
+      "dialogue": [
+        {
+          "speaker": "Chidi",
+          "delivery": "tired, half-laughing at himself",
+          "register": "NSE",
+          "text": "Uncle Tunde, four interviews. Four 'we'll call you.'",
+          "pause_after_s": 0.4
+        }
+      ],
+      "sfx": ["distant danfo horn", "dry gravel footsteps", "afternoon cicadas"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_02",
+      "start_s": 4.5,
+      "end_s": 9.0,
+      "duration_s": 4.5,
+      "shot_purpose": "Establish mentor warmth and dry Nigerian humour",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Uncle Tunde", "Chidi"],
+      "props_in_shot": ["lug wrench", "rubber tire"],
+      "camera": "Eye-level medium two-shot under mango tree shade",
+      "lighting_and_atmosphere": "Dappled afternoon shade with warm road bounce light",
+      "physical_animation": {
+        "character_action": "Uncle Tunde turns a lug nut with steady forearm torque and torso weight shift, giving Chidi a calm sideways glance without stopping.",
+        "object_and_env_physics": "Wrench rotates cleanly on the wheel nut; Chidi leans weight onto wooden post."
+      },
+      "dialogue": [
+        {
+          "speaker": "Uncle Tunde",
+          "delivery": "dry, warm Nigerian elder wit",
+          "register": "NSE",
+          "text": "At least they didn't ask for five years experience.",
+          "pause_after_s": 0.4
+        }
+      ],
+      "sfx": ["metallic ratchet click-click-click"],
+      "transition_out": "whip_pan"
+    },
+    {
+      "shot_id": "SHOT_03",
+      "start_s": 9.0,
+      "end_s": 14.0,
+      "duration_s": 5.0,
+      "shot_purpose": "Disruptive entrance of shortcut temptation",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi", "Bola"],
+      "props_in_shot": ["glossy dark-tinted unbranded PS2 sedan"],
+      "camera": "Wide tracking pan following the dark sedan swerving onto the dusty verge",
+      "lighting_and_atmosphere": "Harsh late-afternoon sun glinting off boxy low-poly car roof",
+      "physical_animation": {
+        "character_action": "Chidi anticipates the dust cloud, steps back with alternating foot plant, raises one forearm to shield his face, and brushes his trousers.",
+        "object_and_env_physics": "Car wheels lock slightly on gravel; front suspension dips heavily then rebounds; chunky low-poly red dust rolls across Chidi's sneakers; driver window slides down."
+      },
+      "dialogue": [],
+      "sfx": ["gravel tire skid", "booming Afrobeats bass cutting down as window rolls open"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_04",
+      "start_s": 14.0,
+      "end_s": 21.0,
+      "duration_s": 7.0,
+      "shot_purpose": "Temptation pitch & flashy code-switching",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi", "Bola"],
+      "props_in_shot": ["blank sunglasses", "thick bundle of naira notes"],
+      "camera": "Over-the-shoulder from Chidi looking into the open driver window",
+      "lighting_and_atmosphere": "Cool interior car shadow contrasting bright roadside sunlight",
+      "physical_animation": {
+        "character_action": "Bola leans across the seat with broad cocky shoulder roll, slides off his sunglasses in one smooth arc, and taps the cash bundle against the steering wheel.",
+        "object_and_env_physics": "Car idles with subtle hood vibration."
+      },
+      "dialogue": [
+        {
+          "speaker": "Bola",
+          "delivery": "smooth fake-posh slipping into Lagos slang",
+          "register": "NSE/Pidgin",
+          "text": "Chidi! Still carrying brown envelope in this sun? Hop in—two million, clean.",
+          "pause_after_s": 0.4
+        }
+      ],
+      "sfx": ["soft cash tap on leather wheel", "idling car engine"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_05",
+      "start_s": 21.0,
+      "end_s": 25.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Silent internal temptation beat",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi"],
+      "props_in_shot": ["worn brown CV envelope"],
+      "camera": "Slow cinematic push-in to tight close-up on Chidi",
+      "lighting_and_atmosphere": "Warm side sun highlighting dust on his collar",
+      "physical_animation": {
+        "character_action": "Two full seconds of silence: Chidi's eyes dart down to his dusty shoes, then back to the cash; crisp 2-frame blink; fingers tighten around the brown envelope.",
+        "object_and_env_physics": "Paper envelope crinkles slightly under his grip; breeze lifts shirt collar slightly."
+      },
+      "dialogue": [
+        {
+          "speaker": "Chidi",
+          "delivery": "quiet, genuinely testing the water",
+          "register": "NSE",
+          "text": "Clean... how clean?",
+          "pause_after_s": 0.5
+        }
+      ],
+      "sfx": ["paper envelope crinkle", "subtle tense low acoustic note"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_06",
+      "start_s": 25.5,
+      "end_s": 31.5,
+      "duration_s": 6.0,
+      "shot_purpose": "Bola dismisses hesitation and pushes the shortcut",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Bola"],
+      "props_in_shot": ["steering wheel"],
+      "camera": "Slightly low-angle medium close-up on Bola inside the car",
+      "lighting_and_atmosphere": "Dim interior with warm window rim light",
+      "physical_animation": {
+        "character_action": "Bola throws a broad dismissive forearm wave, chuckles, then leans forward urgently with narrowed eyes.",
+        "object_and_env_physics": "Engine idles steadily."
+      },
+      "dialogue": [
+        {
+          "speaker": "Bola",
+          "delivery": "impatient, fast Lagos street Pidgin",
+          "register": "Pidgin",
+          "text": "Abeg, leave university grammar! Sign one clearing paper, collect alert, disappear. Everybody dey do am!",
+          "pause_after_s": 0.3
+        }
+      ],
+      "sfx": ["low engine rumble"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_07",
+      "start_s": 31.5,
+      "end_s": 36.5,
+      "duration_s": 5.0,
+      "shot_purpose": "Uncle Tunde's razor-sharp observation",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Uncle Tunde"],
+      "props_in_shot": ["lug wrench", "oily cloth rag"],
+      "camera": "Static medium shot on Uncle Tunde from the side",
+      "lighting_and_atmosphere": "Cool calm shade under the mango tree",
+      "physical_animation": {
+        "character_action": "Uncle Tunde sets the wrench down deliberately on the tire, wipes both hands slowly with his rag, and speaks without looking up.",
+        "object_and_env_physics": "Heavy wrench settles onto rubber tire with firm weight."
+      },
+      "dialogue": [
+        {
+          "speaker": "Uncle Tunde",
+          "delivery": "flat, unbothered, razor-sharp",
+          "register": "NSE",
+          "text": "Ask him why his car engine is still running.",
+          "pause_after_s": 0.6
+        }
+      ],
+      "sfx": ["heavy wrench clank on rubber", "brief sudden silence"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_08",
+      "start_s": 36.5,
+      "end_s": 41.5,
+      "duration_s": 5.0,
+      "shot_purpose": "Bola's status flip & panic crack",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Bola"],
+      "props_in_shot": ["gearshift", "vibrating phone on dashboard"],
+      "camera": "Tight tense close-up cutting from Bola's twitching hand to his eyes flicking to the rearview mirror",
+      "lighting_and_atmosphere": "Harsh glare across windshield",
+      "physical_animation": {
+        "character_action": "Bola's fake-posh grin drops instantly; hand grips gearshift tightly; head snaps toward the rearview mirror then back to Chidi.",
+        "object_and_env_physics": "Phone vibrates noisily across the plastic dashboard."
+      },
+      "dialogue": [
+        {
+          "speaker": "Bola",
+          "delivery": "rattled, snapping into raw urgent Pidgin",
+          "register": "Pidgin",
+          "text": "Old man, mind your tyre abeg! Chidi, oya enter or stay here!",
+          "pause_after_s": 0.2
+        }
+      ],
+      "sfx": ["sharp phone buzz-buzz-buzz on dashboard", "engine revving nervously"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_09",
+      "start_s": 41.5,
+      "end_s": 47.0,
+      "duration_s": 5.5,
+      "shot_purpose": "Visual twist — truth exposed without preaching",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Bola", "Chidi"],
+      "props_in_shot": ["distant patrol van", "Bola's dark sedan"],
+      "camera": "Wide shot down the expressway showing a distant white-and-blue patrol van turning onto the road",
+      "lighting_and_atmosphere": "Faint flashing roof lights shimmering in late-afternoon haze",
+      "physical_animation": {
+        "character_action": "Bola curses, slams the window switch, and jerks the wheel back onto the asphalt; Chidi takes a stunned half-step back.",
+        "object_and_env_physics": "Rear tires spin on gravel, suspension squats hard under acceleration, huge cloud of chunky PS2 red dust explodes behind the speeding car."
+      },
+      "dialogue": [
+        {
+          "speaker": "Bola",
+          "delivery": "muffled, panicked through closing window",
+          "register": "Igbo/NSE",
+          "text": "Chai—I'll call you!",
+          "pause_after_s": 0.5
+        }
+      ],
+      "sfx": ["tires spinning violently on gravel", "engine roaring away", "rolling dust"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_10",
+      "start_s": 47.0,
+      "end_s": 51.5,
+      "duration_s": 4.5,
+      "shot_purpose": "Silent realization & emotional pivot",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi"],
+      "props_in_shot": ["worn brown CV envelope"],
+      "camera": "Medium close-up on Chidi as dust clears around him",
+      "lighting_and_atmosphere": "Warm golden sun breaking softly through settling dust",
+      "physical_animation": {
+        "character_action": "Chidi stands still staring down the empty road, exhales slowly as his shoulders drop, looks down at his crumpled brown CV envelope, and carefully smooths the corner flat with both hands.",
+        "object_and_env_physics": "Dust particles drift lazily across the warm sunlight."
+      },
+      "dialogue": [],
+      "sfx": ["settling breeze", "warm Highlife acoustic guitar gently fading in"],
+      "transition_out": "dissolve"
+    },
+    {
+      "shot_id": "SHOT_11",
+      "start_s": 51.5,
+      "end_s": 56.0,
+      "duration_s": 4.5,
+      "shot_purpose": "Warm resolution & earned moral line",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi", "Uncle Tunde"],
+      "props_in_shot": ["plastic cooler", "cold sachet of pure water", "overturned plastic crate"],
+      "camera": "Warm medium two-shot under the mango tree",
+      "lighting_and_atmosphere": "Golden hour shade with soft warm rim light",
+      "physical_animation": {
+        "character_action": "Chidi walks back naturally and sits on an overturned crate; Uncle Tunde reaches into a cooler without looking and tosses a cold water sachet; Chidi catches it cleanly with natural hand follow-through.",
+        "object_and_env_physics": "Water sachet arcs cleanly through the air into Chidi's hands."
+      },
+      "dialogue": [
+        {
+          "speaker": "Uncle Tunde",
+          "delivery": "quiet smile, warm dry wisdom",
+          "register": "NSE",
+          "text": "Fast money always leaves the engine on.",
+          "pause_after_s": 0.4
+        }
+      ],
+      "sfx": ["soft plastic sachet catch", "warm Highlife guitar"],
+      "transition_out": "hard_cut"
+    },
+    {
+      "shot_id": "SHOT_12",
+      "start_s": 56.0,
+      "end_s": 60.0,
+      "duration_s": 4.0,
+      "shot_purpose": "Lingering grounded ending",
+      "environment_slug": "nigerian_road",
+      "characters_on_screen": ["Chidi", "Uncle Tunde"],
+      "props_in_shot": ["cold sachet of pure water", "brown CV envelope resting on Chidi's lap"],
+      "camera": "Slow cinematic pull-back revealing the wide Nigerian road, mango tree, and passing evening traffic",
+      "lighting_and_atmosphere": "Rich golden-hour glow across the expressway",
+      "physical_animation": {
+        "character_action": "Chidi smiles quietly, tears the corner of the water sachet, and looks out toward the open road beside Uncle Tunde.",
+        "object_and_env_physics": "Gentle breeze sways the mango leaves; distant cars cruise steadily along the expressway."
+      },
+      "dialogue": [
+        {
+          "speaker": "Chidi",
+          "delivery": "grounded, quiet determination",
+          "register": "NSE",
+          "text": "Monday. Interview number five.",
+          "pause_after_s": 1.2
+        }
+      ],
+      "sfx": ["Highlife guitar resolves cleanly"],
+      "transition_out": "fade_to_black"
+    }
+  ]
+}

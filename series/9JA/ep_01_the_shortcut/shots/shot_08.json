@@ -1,0 +1,16 @@
+{
+  "shot_id": "SHOT_08",
+  "start_s": 36.5,
+  "end_s": 41.5,
+  "duration_s": 5.0,
+  "shot_purpose": "Bola's status flip & panic crack",
+  "environment_slug": "nigerian_road",
+  "environment_plate": "the_environment_asset/nigerian_road/pics/establishing_shot.jpg",
+  "characters_on_screen": [
+    "Bola"
+  ],
+  "video_prompt": "Clean cinematic 9:16 frame, 5.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: nigerian_road. Camera: Tight tense close-up cutting from Bola's twitching hand to his eyes flicking to the rearview mirror. Lighting: Harsh glare across windshield. Characters on screen: Bola. Props: gearshift, vibrating phone on dashboard. Physical animation (anticipation, action, follow-through): Bola's fake-posh grin drops instantly; hand grips gearshift tightly; head snaps toward the rearview mirror then back to Chidi.. Object & environment physics: Phone vibrates noisily across the plastic dashboard.. Acting/dialogue beat: Bola (rattled, snapping into raw urgent Pidgin): \"Old man, mind your tyre abeg! Chidi, oya enter or stay here!\". Audio/SFX cue: sharp phone buzz-buzz-buzz on dashboard; engine revving nervously.",
+  "keyframe_prompt": "Clean cinematic 9:16 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: nigerian_road. Camera: Tight tense close-up cutting from Bola's twitching hand to his eyes flicking to the rearview mirror. Characters: Bola. Moment: Bola's fake-posh grin drops instantly; hand grips gearshift tightly; head snaps toward the rearview mirror then back to Chidi.. Lighting: Harsh glare across windshield.",
+  "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
+  "transition_out": "hard_cut"
+}
