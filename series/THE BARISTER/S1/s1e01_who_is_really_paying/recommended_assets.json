@@ -4,8 +4,8 @@
     "characters_missing": 0,
     "environments_ready": 1,
     "environments_missing": 0,
-    "props_ready": 2,
-    "props_missing": 9,
+    "props_ready": 8,
+    "props_missing": 0,
     "physics_motion_cues": 0,
     "voice_lines_needed": 22,
     "sfx_cues_needed": 22
@@ -90,85 +90,58 @@
   ],
   "props": [
     {
-      "name": "round wooden table",
+      "name": "unbranded_beer_bottles",
+      "slug": "unbranded_beer_bottles",
+      "priority": "hero_prop",
+      "shot_appearances": 7,
+      "status": "ready",
+      "target_engine": "the_prop_engine",
+      "action_needed": "Ready to use"
+    },
+    {
+      "name": "round_wooden_table",
       "slug": "round_wooden_table",
       "priority": "hero_prop",
       "shot_appearances": 3,
-      "status": "create_in_prop_engine",
+      "status": "ready",
       "target_engine": "the_prop_engine",
-      "action_needed": "Create 'round_wooden_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      "action_needed": "Ready to use"
     },
     {
-      "name": "unbranded beer bottles",
-      "slug": "unbranded_beer_bottles",
-      "priority": "hero_prop",
-      "shot_appearances": 3,
-      "status": "create_in_prop_engine",
-      "target_engine": "the_prop_engine",
-      "action_needed": "Create 'unbranded_beer_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-    },
-    {
-      "name": "bottles",
-      "slug": "bottles",
-      "priority": "hero_prop",
-      "shot_appearances": 2,
-      "status": "create_in_prop_engine",
-      "target_engine": "the_prop_engine",
-      "action_needed": "Create 'bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-    },
-    {
-      "name": "Dave's smartphone",
+      "name": "dave_s_smartphone",
       "slug": "dave_s_smartphone",
       "priority": "hero_prop",
       "shot_appearances": 2,
-      "status": "create_in_prop_engine",
+      "status": "ready",
       "target_engine": "the_prop_engine",
-      "action_needed": "Create 'dave_s_smartphone.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      "action_needed": "Ready to use"
     },
     {
-      "name": "drinking glasses",
+      "name": "drinking_glasses",
       "slug": "drinking_glasses",
       "priority": "hero_prop",
       "shot_appearances": 2,
-      "status": "create_in_prop_engine",
+      "status": "ready",
       "target_engine": "the_prop_engine",
-      "action_needed": "Create 'drinking_glasses.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      "action_needed": "Ready to use"
     },
     {
-      "name": "Chike's keys on table",
-      "slug": "chike_s_keys_on_table",
+      "name": "chike_s_keys",
+      "slug": "chike_s_keys",
       "priority": "supporting_prop",
       "shot_appearances": 1,
-      "status": "create_in_prop_engine",
+      "status": "ready",
       "target_engine": "the_prop_engine",
-      "action_needed": "Create 'chike_s_keys_on_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      "action_needed": "Ready to use"
     },
     {
-      "name": "King's cream pouch",
+      "name": "king_s_cream_pouch",
       "slug": "king_s_cream_pouch",
       "priority": "supporting_prop",
       "shot_appearances": 1,
-      "status": "create_in_prop_engine",
+      "status": "ready",
       "target_engine": "the_prop_engine",
-      "action_needed": "Create 'king_s_cream_pouch.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-    },
-    {
-      "name": "unbranded bottle",
-      "slug": "unbranded_bottle",
-      "priority": "supporting_prop",
-      "shot_appearances": 1,
-      "status": "create_in_prop_engine",
-      "target_engine": "the_prop_engine",
-      "action_needed": "Create 'unbranded_bottle.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-    },
-    {
-      "name": "unbranded bottles",
-      "slug": "unbranded_bottles",
-      "priority": "supporting_prop",
-      "shot_appearances": 1,
-      "status": "create_in_prop_engine",
-      "target_engine": "the_prop_engine",
-      "action_needed": "Create 'unbranded_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+      "action_needed": "Ready to use"
     },
     {
       "name": "bar_ceiling_fan",

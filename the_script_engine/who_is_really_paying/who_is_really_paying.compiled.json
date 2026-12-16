@@ -77,6 +77,30 @@
       "bar_ceiling_fan": {
         "found": true,
         "json_path": "the_prop_engine/bar_ceiling_fan/bar_ceiling_fan.json"
+      },
+      "round_wooden_table": {
+        "found": true,
+        "json_path": "the_prop_engine/round_wooden_table/round_wooden_table.json"
+      },
+      "unbranded_beer_bottles": {
+        "found": true,
+        "json_path": "the_prop_engine/unbranded_beer_bottles/unbranded_beer_bottles.json"
+      },
+      "drinking_glasses": {
+        "found": true,
+        "json_path": "the_prop_engine/drinking_glasses/drinking_glasses.json"
+      },
+      "dave_s_smartphone": {
+        "found": true,
+        "json_path": "the_prop_engine/dave_s_smartphone/dave_s_smartphone.json"
+      },
+      "chike_s_keys": {
+        "found": true,
+        "json_path": "the_prop_engine/chike_s_keys/chike_s_keys.json"
+      },
+      "king_s_cream_pouch": {
+        "found": true,
+        "json_path": "the_prop_engine/king_s_cream_pouch/king_s_cream_pouch.json"
       }
     },
     "motions": {}
@@ -87,8 +111,8 @@
       "characters_missing": 0,
       "environments_ready": 1,
       "environments_missing": 0,
-      "props_ready": 2,
-      "props_missing": 9,
+      "props_ready": 8,
+      "props_missing": 0,
       "physics_motion_cues": 0,
       "voice_lines_needed": 22,
       "sfx_cues_needed": 22
@@ -173,85 +197,58 @@
     ],
     "props": [
       {
-        "name": "round wooden table",
+        "name": "unbranded_beer_bottles",
+        "slug": "unbranded_beer_bottles",
+        "priority": "hero_prop",
+        "shot_appearances": 7,
+        "status": "ready",
+        "target_engine": "the_prop_engine",
+        "action_needed": "Ready to use"
+      },
+      {
+        "name": "round_wooden_table",
         "slug": "round_wooden_table",
         "priority": "hero_prop",
         "shot_appearances": 3,
-        "status": "create_in_prop_engine",
+        "status": "ready",
         "target_engine": "the_prop_engine",
-        "action_needed": "Create 'round_wooden_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+        "action_needed": "Ready to use"
       },
       {
-        "name": "unbranded beer bottles",
-        "slug": "unbranded_beer_bottles",
-        "priority": "hero_prop",
-        "shot_appearances": 3,
-        "status": "create_in_prop_engine",
-        "target_engine": "the_prop_engine",
-        "action_needed": "Create 'unbranded_beer_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-      },
-      {
-        "name": "bottles",
-        "slug": "bottles",
-        "priority": "hero_prop",
-        "shot_appearances": 2,
-        "status": "create_in_prop_engine",
-        "target_engine": "the_prop_engine",
-        "action_needed": "Create 'bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-      },
-      {
-        "name": "Dave's smartphone",
+        "name": "dave_s_smartphone",
         "slug": "dave_s_smartphone",
         "priority": "hero_prop",
         "shot_appearances": 2,
-        "status": "create_in_prop_engine",
+        "status": "ready",
         "target_engine": "the_prop_engine",
-        "action_needed": "Create 'dave_s_smartphone.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+        "action_needed": "Ready to use"
       },
       {
-        "name": "drinking glasses",
+        "name": "drinking_glasses",
         "slug": "drinking_glasses",
         "priority": "hero_prop",
         "shot_appearances": 2,
-        "status": "create_in_prop_engine",
+        "status": "ready",
         "target_engine": "the_prop_engine",
-        "action_needed": "Create 'drinking_glasses.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+        "action_needed": "Ready to use"
       },
       {
-        "name": "Chike's keys on table",
-        "slug": "chike_s_keys_on_table",
+        "name": "chike_s_keys",
+        "slug": "chike_s_keys",
         "priority": "supporting_prop",
         "shot_appearances": 1,
-        "status": "create_in_prop_engine",
+        "status": "ready",
         "target_engine": "the_prop_engine",
-        "action_needed": "Create 'chike_s_keys_on_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+        "action_needed": "Ready to use"
       },
       {
-        "name": "King's cream pouch",
+        "name": "king_s_cream_pouch",
         "slug": "king_s_cream_pouch",
         "priority": "supporting_prop",
         "shot_appearances": 1,
-        "status": "create_in_prop_engine",
+        "status": "ready",
         "target_engine": "the_prop_engine",
-        "action_needed": "Create 'king_s_cream_pouch.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-      },
-      {
-        "name": "unbranded bottle",
-        "slug": "unbranded_bottle",
-        "priority": "supporting_prop",
-        "shot_appearances": 1,
-        "status": "create_in_prop_engine",
-        "target_engine": "the_prop_engine",
-        "action_needed": "Create 'unbranded_bottle.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
-      },
-      {
-        "name": "unbranded bottles",
-        "slug": "unbranded_bottles",
-        "priority": "supporting_prop",
-        "shot_appearances": 1,
-        "status": "create_in_prop_engine",
-        "target_engine": "the_prop_engine",
-        "action_needed": "Create 'unbranded_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py"
+        "action_needed": "Ready to use"
       },
       {
         "name": "bar_ceiling_fan",
@@ -311,7 +308,7 @@
     }
   },
   "prompts": {
-    "master_writer_prompt": "You are the Head Writer & Director for the Nigerian PS2-Era Animation Universe.\nWrite a 100-second (16:9, 30 fps) animated episode JSON titled \"Who Is Really Paying?\" (S1E01).\n\nCORE VISION & AESTHETIC:\n- Distinctive Nigerian 3D animated storytelling universe in authentic 2000-2006 PlayStation 2 visual style; entertain first, provoke thought second, leave audiences with something worth remembering.\n- Visual style: lost Nigerian PS2 game brought to life through modern physical animation techniques — low-poly 3D models, matte 256px/512px retro textures, atmospheric lighting, 30 fps unblurred crispness, zero photorealistic CGI.\n- CLEAN CINEMATIC FRAME: ZERO health bars, ZERO minimaps, ZERO video-game HUD or [X] prompts. This is a show/film, not gameplay.\n\nREAL NIGERIAN DATA / GIST INSPIRATION (everyday_observation):\n- Raw gist/data: Psychology of Money Chapter 1 ('No One's Crazy') mapped to Nigerian behaviour: inflation 'chop life' spending, football betting as paying for a dream, Black Tax guilt, and emotional memory beating spreadsheets.\n- Verified facts: People's personal money habits are driven far more by lived economic experience than spreadsheets.; In high-inflation developing economies, emotional scripts like spending fast, betting for escape, and family obligations shape everyday decisions.\n- Dramatization bridge (SHOW, DON'T LECTURE): Chike offers to buy King one beer; King turns it into a full-blown psychological audit until Dave drags the whole table into confessing their worst spending habits of the month.\n- How data appears organically: Each friend exposes another's hidden Nigerian money script through teasing and banter — Chike's Black Tax, Dave's weekend betting tickets, King's inflation-panic splurge.\n- Legal/safety: Fictionalize all real people, politicians, celebrities, and brands. Zero defamation.\n\nSTORYTELLING DIMENSIONS & BOUNDARIES:\n- Cultural: everyday Nigerian bar hospitality and friendly interrogation, Nigerian family obligation ('Black Tax') and communal expectations, authentic code-switching across five distinct Nigerian personalities\n- Social commentary: Naira inflation panic driving 'chop life now' spending, sports betting as the Nigerian version of paying for a dream, unspoken emotional scripts hidden behind everyday money habits\n- Moral: self-awareness around why we spend, hoard, or gamble, no one is crazy — everyone is reacting to their own financial history\n- Underlying message (must emerge naturally from events, NEVER preached): Nobody is crazy with money — every Nigerian at the table is quietly buying peace, hope, or respect without realizing it.\n- Tone balance: Nigerian humour, playful bar interrogation, conversational banter, sharp social observation, warm friendship\n- Boundaries: Nigerian-rooted (no imported Western culture-war tropes), no simplistic black-and-white villains, no poverty/crime stereotypes.\n\nHARD PACING & ANIMATION MATH:\n- Total spoken word budget: 165–193 words (HARD CEILING: 241 words). Reserve >= 16% of runtime for silent reactions, blinks, and physical beats.\n- Cold-open hook within first 3.0s.\n- Every shot MUST specify real physical animation (anticipation, action, follow-through, alternating-leg walks, Nigerian gestures, object/environment physics) — NEVER static cutout sliding.\n- Language: Nigerian Standard English, Nigerian Pidgin with Yoruba (abeg, oga), Igbo/Naija cadence (na, small-small) flavor; globally intelligible while 100% authentic; avoid tourist Pidgin clichés.\n\nCAST:\n- King (self_appointed_interrogator, Strategy analyst, confident thinker): personality=Confident, articulate, over-analytical; ambition=Sound like the sharpest mind at the table; flaw=Confuses confidence with perfection; secretly splurges out of status/inflation panic; speech=80% NSE / 15% Pidgin (Port Harcourt/Lagos); shift_trigger=None; mannerisms=\n- Chike (practical_realist, Workshop owner, dependable breadwinner): personality=Grounded, blunt, dry-humoured; ambition=Drink his beer in peace; flaw=Calculates every naira yet quietly pays family Black Tax without complaining; speech=55% NSE / 35% Pidgin (Enugu/Lagos); shift_trigger=None; mannerisms=\n- Dave (chaos_instigator, Freelance media hustler): personality=Witty, teasing, socially observant; ambition=Make the argument ten times funnier; flaw=Roasts everyone while quietly funding weekend betting slips; speech=35% NSE / 55% Pidgin (Lagos urban); shift_trigger=None; mannerisms=\n- Bonny (sharp_challenger, Independent business owner): personality=Direct, observant, refuses weak bluffing; ambition=Keep everyone honest; flaw=Zero patience for hypocrisy; speech=75% NSE / 20% Pidgin (Benin/Abuja); shift_trigger=None; mannerisms=\n- Iva (perceptive_closer, UX & brand designer): personality=Warm, observant, quietly devastating; ambition=Spot the real motive beneath the noise; flaw=Enjoys watching the table squirm when she nails the truth; speech=70% NSE / 20% Pidgin (Ibadan/Calabar); shift_trigger=None; mannerisms=\n\nLINKED STUDIO ASSETS:\n- Environments: the_barister_interior\n- Props: bar_counter_and_fridge, bar_ceiling_fan\n- Ending style: warm_comedic_payoff\n\nOUTPUT: Return valid JSON matching ps2_script_template.json with populated `shots[]` summing to 100s.",
+    "master_writer_prompt": "You are the Head Writer & Director for the Nigerian PS2-Era Animation Universe.\nWrite a 100-second (16:9, 30 fps) animated episode JSON titled \"Who Is Really Paying?\" (S1E01).\n\nCORE VISION & AESTHETIC:\n- Distinctive Nigerian 3D animated storytelling universe in authentic 2000-2006 PlayStation 2 visual style; entertain first, provoke thought second, leave audiences with something worth remembering.\n- Visual style: lost Nigerian PS2 game brought to life through modern physical animation techniques — low-poly 3D models, matte 256px/512px retro textures, atmospheric lighting, 30 fps unblurred crispness, zero photorealistic CGI.\n- CLEAN CINEMATIC FRAME: ZERO health bars, ZERO minimaps, ZERO video-game HUD or [X] prompts. This is a show/film, not gameplay.\n\nREAL NIGERIAN DATA / GIST INSPIRATION (everyday_observation):\n- Raw gist/data: Psychology of Money Chapter 1 ('No One's Crazy') mapped to Nigerian behaviour: inflation 'chop life' spending, football betting as paying for a dream, Black Tax guilt, and emotional memory beating spreadsheets.\n- Verified facts: People's personal money habits are driven far more by lived economic experience than spreadsheets.; In high-inflation developing economies, emotional scripts like spending fast, betting for escape, and family obligations shape everyday decisions.\n- Dramatization bridge (SHOW, DON'T LECTURE): Chike offers to buy King one beer; King turns it into a full-blown psychological audit until Dave drags the whole table into confessing their worst spending habits of the month.\n- How data appears organically: Each friend exposes another's hidden Nigerian money script through teasing and banter — Chike's Black Tax, Dave's weekend betting tickets, King's inflation-panic splurge.\n- Legal/safety: Fictionalize all real people, politicians, celebrities, and brands. Zero defamation.\n\nSTORYTELLING DIMENSIONS & BOUNDARIES:\n- Cultural: everyday Nigerian bar hospitality and friendly interrogation, Nigerian family obligation ('Black Tax') and communal expectations, authentic code-switching across five distinct Nigerian personalities\n- Social commentary: Naira inflation panic driving 'chop life now' spending, sports betting as the Nigerian version of paying for a dream, unspoken emotional scripts hidden behind everyday money habits\n- Moral: self-awareness around why we spend, hoard, or gamble, no one is crazy — everyone is reacting to their own financial history\n- Underlying message (must emerge naturally from events, NEVER preached): Nobody is crazy with money — every Nigerian at the table is quietly buying peace, hope, or respect without realizing it.\n- Tone balance: Nigerian humour, playful bar interrogation, conversational banter, sharp social observation, warm friendship\n- Boundaries: Nigerian-rooted (no imported Western culture-war tropes), no simplistic black-and-white villains, no poverty/crime stereotypes.\n\nHARD PACING & ANIMATION MATH:\n- Total spoken word budget: 165–193 words (HARD CEILING: 241 words). Reserve >= 16% of runtime for silent reactions, blinks, and physical beats.\n- Cold-open hook within first 3.0s.\n- Every shot MUST specify real physical animation (anticipation, action, follow-through, alternating-leg walks, Nigerian gestures, object/environment physics) — NEVER static cutout sliding.\n- Language: Nigerian Standard English, Nigerian Pidgin with Yoruba (abeg, oga), Igbo/Naija cadence (na, small-small) flavor; globally intelligible while 100% authentic; avoid tourist Pidgin clichés.\n\nCAST:\n- King (self_appointed_interrogator, Strategy analyst, confident thinker): personality=Confident, articulate, over-analytical; ambition=Sound like the sharpest mind at the table; flaw=Confuses confidence with perfection; secretly splurges out of status/inflation panic; speech=80% NSE / 15% Pidgin (Port Harcourt/Lagos); shift_trigger=None; mannerisms=\n- Chike (practical_realist, Workshop owner, dependable breadwinner): personality=Grounded, blunt, dry-humoured; ambition=Drink his beer in peace; flaw=Calculates every naira yet quietly pays family Black Tax without complaining; speech=55% NSE / 35% Pidgin (Enugu/Lagos); shift_trigger=None; mannerisms=\n- Dave (chaos_instigator, Freelance media hustler): personality=Witty, teasing, socially observant; ambition=Make the argument ten times funnier; flaw=Roasts everyone while quietly funding weekend betting slips; speech=35% NSE / 55% Pidgin (Lagos urban); shift_trigger=None; mannerisms=\n- Bonny (sharp_challenger, Independent business owner): personality=Direct, observant, refuses weak bluffing; ambition=Keep everyone honest; flaw=Zero patience for hypocrisy; speech=75% NSE / 20% Pidgin (Benin/Abuja); shift_trigger=None; mannerisms=\n- Iva (perceptive_closer, UX & brand designer): personality=Warm, observant, quietly devastating; ambition=Spot the real motive beneath the noise; flaw=Enjoys watching the table squirm when she nails the truth; speech=70% NSE / 20% Pidgin (Ibadan/Calabar); shift_trigger=None; mannerisms=\n\nLINKED STUDIO ASSETS:\n- Environments: the_barister_interior\n- Props: bar_counter_and_fridge, bar_ceiling_fan, round_wooden_table, unbranded_beer_bottles, drinking_glasses, dave_s_smartphone, chike_s_keys, king_s_cream_pouch\n- Ending style: warm_comedic_payoff\n\nOUTPUT: Return valid JSON matching ps2_script_template.json with populated `shots[]` summing to 100s.",
     "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities"
   },
   "voice_batch_manifest": [
@@ -596,7 +593,7 @@
         "Bonny",
         "Iva"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Warm medium wide establishing shot of all five friends around the round wooden table under the spinning 5-blade brass ceiling fan. Lighting: Warm amber interior light from brass fan shades contrasting dusk-blue Nigerian street outside tall windows. Characters on screen: King, Chike, Dave, Bonny, Iva. Props: unbranded beer bottles, round wooden table. Physical animation (anticipation, action, follow-through): King sets his nearly empty unbranded bottle on the wood table; Chike nods toward it casually; King freezes, turns his head slowly, and adjusts his clear glasses.. Object & environment physics: Ceiling fan rotates smoothly overhead; faint condensation on chilled bottles; glass clinks softly on wood.. Acting/dialogue beat: Chike (casual, friendly Nigerian warmth): \"King, make I get you another one?\" | King (suspiciously serious): \"Wait first. Why?\" | Chike (baffled, dry laugh): \"What do you mean why? You don finish this one.\". Audio/SFX cue: glass bottle set on wood table; gentle ceiling fan whoosh.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Warm medium wide establishing shot of all five friends around the round wooden table under the spinning 5-blade brass ceiling fan. Lighting: Warm amber interior light from brass fan shades contrasting dusk-blue Nigerian street outside tall windows. Characters on screen: King, Chike, Dave, Bonny, Iva. Props: unbranded_beer_bottles, round_wooden_table. Physical animation (anticipation, action, follow-through): King sets his nearly empty unbranded bottle on the wood table; Chike nods toward it casually; King freezes, turns his head slowly, and adjusts his clear glasses.. Object & environment physics: Ceiling fan rotates smoothly overhead; faint condensation on chilled bottles; glass clinks softly on wood.. Acting/dialogue beat: Chike (casual, friendly Nigerian warmth): \"King, make I get you another one?\" | King (suspiciously serious): \"Wait first. Why?\" | Chike (baffled, dry laugh): \"What do you mean why? You don finish this one.\". Audio/SFX cue: glass bottle set on wood table; gentle ceiling fan whoosh.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Warm medium wide establishing shot of all five friends around the round wooden table under the spinning 5-blade brass ceiling fan. Characters: King, Chike, Dave, Bonny, Iva. Moment: King sets his nearly empty unbranded bottle on the wood table; Chike nods toward it casually; King freezes, turns his head slowly, and adjusts his clear glasses.. Lighting: Warm amber interior light from brass fan shades contrasting dusk-blue Nigerian street outside tall windows.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -614,7 +611,7 @@
         "Chike",
         "Dave"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium three-shot across Chike, King, and Dave leaning in from the aisle chair. Lighting: Warm amber bar counter glow behind them. Characters on screen: King, Chike, Dave. Props: unbranded bottles, Dave's smartphone. Physical animation (anticipation, action, follow-through): Chike throws one open hand out in disbelief; Dave lowers his phone, grins wide, and points at King with rhythmic forearm bounce.. Object & environment physics: Dave's wired earphones sway slightly as he leans forward laughing.. Acting/dialogue beat: Chike (exasperated dry humour): \"Ah! King, na beer. No be land document.\" | Dave (bursting with laughter, Lagos cadence): \"This man wan run background check before he drinks!\" | King (unbothered, leaning forward): \"No, answer me. Who is paying?\". Audio/SFX cue: table laugh; glass clink.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium three-shot across Chike, King, and Dave leaning in from the aisle chair. Lighting: Warm amber bar counter glow behind them. Characters on screen: King, Chike, Dave. Props: unbranded_beer_bottles, dave_s_smartphone. Physical animation (anticipation, action, follow-through): Chike throws one open hand out in disbelief; Dave lowers his phone, grins wide, and points at King with rhythmic forearm bounce.. Object & environment physics: Dave's wired earphones sway slightly as he leans forward laughing.. Acting/dialogue beat: Chike (exasperated dry humour): \"Ah! King, na beer. No be land document.\" | Dave (bursting with laughter, Lagos cadence): \"This man wan run background check before he drinks!\" | King (unbothered, leaning forward): \"No, answer me. Who is paying?\". Audio/SFX cue: table laugh; glass clink.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium three-shot across Chike, King, and Dave leaning in from the aisle chair. Characters: King, Chike, Dave. Moment: Chike throws one open hand out in disbelief; Dave lowers his phone, grins wide, and points at King with rhythmic forearm bounce.. Lighting: Warm amber bar counter glow behind them.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -632,7 +629,7 @@
         "Iva",
         "King"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium two-shot on Bonny and Iva on the dark cushioned bench, cutting to King. Lighting: Warm dusk window bounce highlighting Bonny's gold hoops and Iva's brass medallion. Characters on screen: Bonny, Iva, King. Props: drinking glasses. Physical animation (anticipation, action, follow-through): Bonny sets her glass down cleanly with a dry eye-roll; Iva chuckles softly, resting her chin on her fingers; King raises one index finger like a lecturer.. Object & environment physics: Glass clicks firmly onto the wooden table.. Acting/dialogue beat: Bonny (direct, amused impatience): \"King, just collect the drink abeg.\" | King (dead serious professor tone): \"Bonny, this is how financial problems start. Small-small decisions.\" | Iva (teasing warm irony): \"Financial ruin from one bottle of beer?\". Audio/SFX cue: glass set down on wood.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium two-shot on Bonny and Iva on the dark cushioned bench, cutting to King. Lighting: Warm dusk window bounce highlighting Bonny's gold hoops and Iva's brass medallion. Characters on screen: Bonny, Iva, King. Props: drinking_glasses. Physical animation (anticipation, action, follow-through): Bonny sets her glass down cleanly with a dry eye-roll; Iva chuckles softly, resting her chin on her fingers; King raises one index finger like a lecturer.. Object & environment physics: Glass clicks firmly onto the wooden table.. Acting/dialogue beat: Bonny (direct, amused impatience): \"King, just collect the drink abeg.\" | King (dead serious professor tone): \"Bonny, this is how financial problems start. Small-small decisions.\" | Iva (teasing warm irony): \"Financial ruin from one bottle of beer?\". Audio/SFX cue: glass set down on wood.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium two-shot on Bonny and Iva on the dark cushioned bench, cutting to King. Characters: Bonny, Iva, King. Moment: Bonny sets her glass down cleanly with a dry eye-roll; Iva chuckles softly, resting her chin on her fingers; King raises one index finger like a lecturer.. Lighting: Warm dusk window bounce highlighting Bonny's gold hoops and Iva's brass medallion.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -650,7 +647,7 @@
         "Chike",
         "Dave"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Over-the-shoulder from King onto Chike's face. Lighting: Warm amber key light across Chike's calm face. Characters on screen: King, Chike, Dave. Props: unbranded beer bottles. Physical animation (anticipation, action, follow-through): King leans forward smoothly, locking eye contact; Chike pauses mid-reach for his bottle, gives a crisp 2-frame blink, and lowers his hand slowly.. Object & environment physics: Background bar fridge hums softly.. Acting/dialogue beat: King (calm, probing): \"Chike, when last did you buy yourself something without calculating afterwards?\" | Dave (gleeful whisper-shout): \"Ah! Interview don start!\". Audio/SFX cue: brief awkward silence; soft bar murmur.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Over-the-shoulder from King onto Chike's face. Lighting: Warm amber key light across Chike's calm face. Characters on screen: King, Chike, Dave. Props: unbranded_beer_bottles. Physical animation (anticipation, action, follow-through): King leans forward smoothly, locking eye contact; Chike pauses mid-reach for his bottle, gives a crisp 2-frame blink, and lowers his hand slowly.. Object & environment physics: Background bar fridge hums softly.. Acting/dialogue beat: King (calm, probing): \"Chike, when last did you buy yourself something without calculating afterwards?\" | Dave (gleeful whisper-shout): \"Ah! Interview don start!\". Audio/SFX cue: brief awkward silence; soft bar murmur.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Over-the-shoulder from King onto Chike's face. Characters: King, Chike, Dave. Moment: King leans forward smoothly, locking eye contact; Chike pauses mid-reach for his bottle, gives a crisp 2-frame blink, and lowers his hand slowly.. Lighting: Warm amber key light across Chike's calm face.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -668,7 +665,7 @@
         "Bonny",
         "King"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium shot centered on Dave slapping the table excitedly. Lighting: Warm amber glow from overhead fan. Characters on screen: Dave, Bonny, King. Props: round wooden table, bottles. Physical animation (anticipation, action, follow-through): Dave claps both hands together and leans over the center of the table; King smiles approvingly and sits upright like a committee chairman.. Object & environment physics: Bottles rattle faintly on the wood from Dave's light palm slap.. Acting/dialogue beat: Dave (mischievous energy): \"Wait! Everybody confess the dumbest money you spent this month!\" | King (delighted chairman tone): \"Now we're talking. Chike, you're first.\". Audio/SFX cue: light palm slap on wooden table; bottles clinking slightly.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium shot centered on Dave slapping the table excitedly. Lighting: Warm amber glow from overhead fan. Characters on screen: Dave, Bonny, King. Props: round_wooden_table, unbranded_beer_bottles. Physical animation (anticipation, action, follow-through): Dave claps both hands together and leans over the center of the table; King smiles approvingly and sits upright like a committee chairman.. Object & environment physics: Bottles rattle faintly on the wood from Dave's light palm slap.. Acting/dialogue beat: Dave (mischievous energy): \"Wait! Everybody confess the dumbest money you spent this month!\" | King (delighted chairman tone): \"Now we're talking. Chike, you're first.\". Audio/SFX cue: light palm slap on wooden table; bottles clinking slightly.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium shot centered on Dave slapping the table excitedly. Characters: Dave, Bonny, King. Moment: Dave claps both hands together and leans over the center of the table; King smiles approvingly and sits upright like a committee chairman.. Lighting: Warm amber glow from overhead fan.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -685,7 +682,7 @@
         "Chike",
         "Bonny"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium close-up on Chike shifting his keys slightly on the table. Lighting: Warm side light, grounded serious-funny mood. Characters on screen: Chike, Bonny. Props: unbranded bottle, Chike's keys on table. Physical animation (anticipation, action, follow-through): Chike exhales slowly, scratches the side of his chin-strap beard, and speaks with blunt resignation; Bonny tilts her head knowingly.. Object & environment physics: Keys jingle softly against the worn wood.. Acting/dialogue beat: Chike (blunt, reluctant honesty): \"Forty-five k to fix my cousin's car. I don't even like him.\" | Bonny (sharp knowing smirk): \"You calculate one beer, then pay forty-five k for peace?\". Audio/SFX cue: soft key jingle on wood.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium close-up on Chike shifting his keys slightly on the table. Lighting: Warm side light, grounded serious-funny mood. Characters on screen: Chike, Bonny. Props: unbranded_beer_bottles, chike_s_keys. Physical animation (anticipation, action, follow-through): Chike exhales slowly, scratches the side of his chin-strap beard, and speaks with blunt resignation; Bonny tilts her head knowingly.. Object & environment physics: Keys jingle softly against the worn wood.. Acting/dialogue beat: Chike (blunt, reluctant honesty): \"Forty-five k to fix my cousin's car. I don't even like him.\" | Bonny (sharp knowing smirk): \"You calculate one beer, then pay forty-five k for peace?\". Audio/SFX cue: soft key jingle on wood.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium close-up on Chike shifting his keys slightly on the table. Characters: Chike, Bonny. Moment: Chike exhales slowly, scratches the side of his chin-strap beard, and speaks with blunt resignation; Bonny tilts her head knowingly.. Lighting: Warm side light, grounded serious-funny mood.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -703,7 +700,7 @@
         "Bonny",
         "Iva"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Quick two-shot from Bonny pointing calmly toward Dave's glowing phone. Lighting: Cool phone glow against warm bar amber. Characters on screen: Dave, Bonny, Iva. Props: Dave's smartphone. Physical animation (anticipation, action, follow-through): Dave laughs at Chike — then freezes mid-laugh as Bonny points at his phone; Dave quickly flips his phone face-down defensively.. Object & environment physics: Phone thuds flat onto the wooden tabletop.. Acting/dialogue beat: Bonny (surgical, playful call-out): \"Don't laugh, Dave. How much went to weekend football tickets?\" | Dave (defensive fast Lagos Pidgin): \"Fifteen k is investment! One good weekend and I'm out of this bracket!\". Audio/SFX cue: phone flipped face-down on table.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Quick two-shot from Bonny pointing calmly toward Dave's glowing phone. Lighting: Cool phone glow against warm bar amber. Characters on screen: Dave, Bonny, Iva. Props: dave_s_smartphone. Physical animation (anticipation, action, follow-through): Dave laughs at Chike — then freezes mid-laugh as Bonny points at his phone; Dave quickly flips his phone face-down defensively.. Object & environment physics: Phone thuds flat onto the wooden tabletop.. Acting/dialogue beat: Bonny (surgical, playful call-out): \"Don't laugh, Dave. How much went to weekend football tickets?\" | Dave (defensive fast Lagos Pidgin): \"Fifteen k is investment! One good weekend and I'm out of this bracket!\". Audio/SFX cue: phone flipped face-down on table.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Quick two-shot from Bonny pointing calmly toward Dave's glowing phone. Characters: Dave, Bonny, Iva. Moment: Dave laughs at Chike — then freezes mid-laugh as Bonny points at his phone; Dave quickly flips his phone face-down defensively.. Lighting: Cool phone glow against warm bar amber.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -721,7 +718,7 @@
         "King",
         "Chike"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium shot on King caught off-guard while Dave grins triumphantly. Lighting: Warm bar shelves glowing softly behind King. Characters on screen: Dave, King, Chike. Props: King's cream pouch, bottles. Physical animation (anticipation, action, follow-through): Dave leans across pointing both hands at King; King's smooth posture stiffens slightly, crisp 2-frame blink, adjusts his striped tie defensively.. Object & environment physics: Chike hides a dry laugh behind his glass.. Acting/dialogue beat: Dave (triumphant roast): \"Oga Chairman, tell them about your eighty-k shoes Friday!\" | King (flustered, rationalizing fast): \"Naira is falling! Monday that shoe is double!\". Audio/SFX cue: Chike dry chuckle; table laughter.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Medium shot on King caught off-guard while Dave grins triumphantly. Lighting: Warm bar shelves glowing softly behind King. Characters on screen: Dave, King, Chike. Props: king_s_cream_pouch, unbranded_beer_bottles. Physical animation (anticipation, action, follow-through): Dave leans across pointing both hands at King; King's smooth posture stiffens slightly, crisp 2-frame blink, adjusts his striped tie defensively.. Object & environment physics: Chike hides a dry laugh behind his glass.. Acting/dialogue beat: Dave (triumphant roast): \"Oga Chairman, tell them about your eighty-k shoes Friday!\" | King (flustered, rationalizing fast): \"Naira is falling! Monday that shoe is double!\". Audio/SFX cue: Chike dry chuckle; table laughter.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Medium shot on King caught off-guard while Dave grins triumphantly. Characters: Dave, King, Chike. Moment: Dave leans across pointing both hands at King; King's smooth posture stiffens slightly, crisp 2-frame blink, adjusts his striped tie defensively.. Lighting: Warm bar shelves glowing softly behind King.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -741,7 +738,7 @@
         "Chike",
         "Dave"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Slow subtle push-in on Iva, calm and razor-sharp, with the rest of the table going quiet. Lighting: Warm golden key light on Iva's knowing half-smile. Characters on screen: Iva, Bonny, King, Chike, Dave. Props: drinking glasses. Physical animation (anticipation, action, follow-through): Iva pauses 1.2 seconds letting the laughter fade, leans forward slightly, and counts on three fingers with calm precision; King, Chike, and Dave freeze mid-expression.. Object & environment physics: Background Highlife music drops softly for comedic emphasis; ceiling fan spins steadily.. Acting/dialogue beat: Iva (calm, surgical, warm irony): \"So Chike buys peace, Dave buys hope, King buys respect—and nobody just enjoys their money?\". Audio/SFX cue: sudden quiet beat; ceiling fan hum.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Slow subtle push-in on Iva, calm and razor-sharp, with the rest of the table going quiet. Lighting: Warm golden key light on Iva's knowing half-smile. Characters on screen: Iva, Bonny, King, Chike, Dave. Props: drinking_glasses. Physical animation (anticipation, action, follow-through): Iva pauses 1.2 seconds letting the laughter fade, leans forward slightly, and counts on three fingers with calm precision; King, Chike, and Dave freeze mid-expression.. Object & environment physics: Background Highlife music drops softly for comedic emphasis; ceiling fan spins steadily.. Acting/dialogue beat: Iva (calm, surgical, warm irony): \"So Chike buys peace, Dave buys hope, King buys respect—and nobody just enjoys their money?\". Audio/SFX cue: sudden quiet beat; ceiling fan hum.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Slow subtle push-in on Iva, calm and razor-sharp, with the rest of the table going quiet. Characters: Iva, Bonny, King, Chike, Dave. Moment: Iva pauses 1.2 seconds letting the laughter fade, leans forward slightly, and counts on three fingers with calm precision; King, Chike, and Dave freeze mid-expression.. Lighting: Warm golden key light on Iva's knowing half-smile.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "hard_cut"
@@ -761,7 +758,7 @@
         "Bonny",
         "Iva"
       ],
-      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Wide group shot of all five friends at the table under the glowing THE BARISTER header. Lighting: Rich cozy amber bar glow, evening traffic softly visible outside. Characters on screen: Chike, King, Dave, Bonny, Iva. Props: unbranded beer bottles, round wooden table. Physical animation (anticipation, action, follow-through): Two full seconds of deadpan silence and blinking around the table; Chike exhales, raises his empty bottle toward the bar counter; everyone breaks into warm laughter as King nods approvingly.. Object & environment physics: Ceiling fan blades sweep overhead; bottles clink in a cheerful toast.. Acting/dialogue beat: Chike (dry deadpan surrender): \"Abeg, bartender—bring five cold ones. Nobody calculate anything.\" | King (smug satisfied chuckle): \"Now you're learning.\". Audio/SFX cue: warm group laughter; Highlife guitar swells gently.",
+      "video_prompt": "Clean cinematic 16:9 frame, 10.0s single continuous shot at 30 fps, NO motion blur, authentic 2000-2006 PlayStation 2 3D animation style (low-poly faceted models, matte 256px/512px textures, atmospheric retro lighting, zero health bars, zero game HUD). Location: the_barister_interior. Camera: Wide group shot of all five friends at the table under the glowing THE BARISTER header. Lighting: Rich cozy amber bar glow, evening traffic softly visible outside. Characters on screen: Chike, King, Dave, Bonny, Iva. Props: unbranded_beer_bottles, round_wooden_table. Physical animation (anticipation, action, follow-through): Two full seconds of deadpan silence and blinking around the table; Chike exhales, raises his empty bottle toward the bar counter; everyone breaks into warm laughter as King nods approvingly.. Object & environment physics: Ceiling fan blades sweep overhead; bottles clink in a cheerful toast.. Acting/dialogue beat: Chike (dry deadpan surrender): \"Abeg, bartender—bring five cold ones. Nobody calculate anything.\" | King (smug satisfied chuckle): \"Now you're learning.\". Audio/SFX cue: warm group laughter; Highlife guitar swells gently.",
       "keyframe_prompt": "Clean cinematic 16:9 still frame, authentic 2000-2006 PlayStation 2 3D game cutscene aesthetic, low-poly 3D characters, matte 256px/512px textures, zero health bars, zero HUD, zero modern photorealism. Set: the_barister_interior. Camera: Wide group shot of all five friends at the table under the glowing THE BARISTER header. Characters: Chike, King, Dave, Bonny, Iva. Moment: Two full seconds of deadpan silence and blinking around the table; Chike exhales, raises his empty bottle toward the bar counter; everyone breaks into warm laughter as King nods approvingly.. Lighting: Rich cozy amber bar glow, evening traffic softly visible outside.",
       "negative_prompt": "photorealistic, modern Unreal Engine 5 CGI, ray tracing, PBR skin pores, 60 fps hyper-smooth motion blur, health bar, game HUD, minimap, video game UI overlay, press X prompt, floating static cutout sliding without leg movement, preachy ideological lecture, Western culture-war tropes, poverty-porn or crime stereotypes, real-world brand logos, real living politicians or celebrities",
       "transition_out": "fade_to_black"

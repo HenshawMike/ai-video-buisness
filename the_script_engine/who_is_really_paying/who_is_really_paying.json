@@ -189,7 +189,13 @@
     ],
     "props": [
       "bar_counter_and_fridge",
-      "bar_ceiling_fan"
+      "bar_ceiling_fan",
+      "round_wooden_table",
+      "unbranded_beer_bottles",
+      "drinking_glasses",
+      "dave_s_smartphone",
+      "chike_s_keys",
+      "king_s_cream_pouch"
     ],
     "motions": []
   },
@@ -227,8 +233,8 @@
         "Iva"
       ],
       "props_in_shot": [
-        "unbranded beer bottles",
-        "round wooden table"
+        "unbranded_beer_bottles",
+        "round_wooden_table"
       ],
       "camera": "Warm medium wide establishing shot of all five friends around the round wooden table under the spinning 5-blade brass ceiling fan",
       "lighting_and_atmosphere": "Warm amber interior light from brass fan shades contrasting dusk-blue Nigerian street outside tall windows",
@@ -278,8 +284,8 @@
         "Dave"
       ],
       "props_in_shot": [
-        "unbranded bottles",
-        "Dave's smartphone"
+        "unbranded_beer_bottles",
+        "dave_s_smartphone"
       ],
       "camera": "Medium three-shot across Chike, King, and Dave leaning in from the aisle chair",
       "lighting_and_atmosphere": "Warm amber bar counter glow behind them",
@@ -329,7 +335,7 @@
         "King"
       ],
       "props_in_shot": [
-        "drinking glasses"
+        "drinking_glasses"
       ],
       "camera": "Medium two-shot on Bonny and Iva on the dark cushioned bench, cutting to King",
       "lighting_and_atmosphere": "Warm dusk window bounce highlighting Bonny's gold hoops and Iva's brass medallion",
@@ -378,7 +384,7 @@
         "Dave"
       ],
       "props_in_shot": [
-        "unbranded beer bottles"
+        "unbranded_beer_bottles"
       ],
       "camera": "Over-the-shoulder from King onto Chike's face",
       "lighting_and_atmosphere": "Warm amber key light across Chike's calm face",
@@ -421,8 +427,8 @@
         "King"
       ],
       "props_in_shot": [
-        "round wooden table",
-        "bottles"
+        "round_wooden_table",
+        "unbranded_beer_bottles"
       ],
       "camera": "Medium shot centered on Dave slapping the table excitedly",
       "lighting_and_atmosphere": "Warm amber glow from overhead fan",
@@ -464,8 +470,8 @@
         "Bonny"
       ],
       "props_in_shot": [
-        "unbranded bottle",
-        "Chike's keys on table"
+        "unbranded_beer_bottles",
+        "chike_s_keys"
       ],
       "camera": "Medium close-up on Chike shifting his keys slightly on the table",
       "lighting_and_atmosphere": "Warm side light, grounded serious-funny mood",
@@ -507,7 +513,7 @@
         "Iva"
       ],
       "props_in_shot": [
-        "Dave's smartphone"
+        "dave_s_smartphone"
       ],
       "camera": "Quick two-shot from Bonny pointing calmly toward Dave's glowing phone",
       "lighting_and_atmosphere": "Cool phone glow against warm bar amber",
@@ -549,8 +555,8 @@
         "Chike"
       ],
       "props_in_shot": [
-        "King's cream pouch",
-        "bottles"
+        "king_s_cream_pouch",
+        "unbranded_beer_bottles"
       ],
       "camera": "Medium shot on King caught off-guard while Dave grins triumphantly",
       "lighting_and_atmosphere": "Warm bar shelves glowing softly behind King",
@@ -595,7 +601,7 @@
         "Dave"
       ],
       "props_in_shot": [
-        "drinking glasses"
+        "drinking_glasses"
       ],
       "camera": "Slow subtle push-in on Iva, calm and razor-sharp, with the rest of the table going quiet",
       "lighting_and_atmosphere": "Warm golden key light on Iva's knowing half-smile",
@@ -633,8 +639,8 @@
         "Iva"
       ],
       "props_in_shot": [
-        "unbranded beer bottles",
-        "round wooden table"
+        "unbranded_beer_bottles",
+        "round_wooden_table"
       ],
       "camera": "Wide group shot of all five friends at the table under the glowing THE BARISTER header",
       "lighting_and_atmosphere": "Rich cozy amber bar glow, evening traffic softly visible outside",

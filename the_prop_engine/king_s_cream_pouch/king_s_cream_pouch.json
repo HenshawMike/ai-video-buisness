@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "prop_id": "PR-06",
+    "name": "King's Cream Pouch",
+    "slug": "king_s_cream_pouch",
+    "category": "personal_prop",
+    "era_variant": "mid_2003_2004",
+    "notes": "King's signature blank cream diamond-quilted leather crossbody zip pouch matching TB-01 King's turnaround sheet."
+  },
+  "safety_and_rights": {
+    "commercial_use": true,
+    "logo_policy": "blank"
+  },
+  "description": "Low-poly mid-PS2 compact off-white/cream diamond-quilted matte leather crossbody zip pouch bag with heavy-gauge silver top zipper, front zip pocket, silver D-rings, and narrow matching cream strap (completely blank, zero brand logos).",
+  "palette": {
+    "primary": "#E2D5BE",
+    "secondary": "#B8ADA0",
+    "accent": "#9FA6AD"
+  }
+}

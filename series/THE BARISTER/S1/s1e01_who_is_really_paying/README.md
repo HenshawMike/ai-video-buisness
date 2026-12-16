@@ -8,7 +8,7 @@
 - **Full Script:** [the_script_engine/who_is_really_paying/README.md](../../the_script_engine/who_is_really_paying/README.md)
 
 ## Dynamically Recommended Assets for This Episode
-Summary: **5 ready / 0 missing characters** · **1 ready / 0 missing environments** · **2 ready / 9 missing props** · **0 physics/motion cues** · **22 voice lines** · **22 SFX cues**.
+Summary: **5 ready / 0 missing characters** · **1 ready / 0 missing environments** · **8 ready / 0 missing props** · **0 physics/motion cues** · **22 voice lines** · **22 SFX cues**.
 
 ### Characters (`the_character_engine/`)
 - [x] **King** (`king`, 8 shots) — Ready to use
@@ -21,15 +21,12 @@ Summary: **5 ready / 0 missing characters** · **1 ready / 0 missing environment
 - [x] **`the_barister_interior`** (10 shots) — Ready to use
 
 ### Props (`the_prop_engine/`)
-- [ ] **round wooden table** (`hero_prop`, 3 shots) — Create 'round_wooden_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **unbranded beer bottles** (`hero_prop`, 3 shots) — Create 'unbranded_beer_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **bottles** (`hero_prop`, 2 shots) — Create 'bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **Dave's smartphone** (`hero_prop`, 2 shots) — Create 'dave_s_smartphone.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **drinking glasses** (`hero_prop`, 2 shots) — Create 'drinking_glasses.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **Chike's keys on table** (`supporting_prop`, 1 shots) — Create 'chike_s_keys_on_table.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **King's cream pouch** (`supporting_prop`, 1 shots) — Create 'king_s_cream_pouch.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **unbranded bottle** (`supporting_prop`, 1 shots) — Create 'unbranded_bottle.json' in the_prop_engine/ and compile with ps2_prop_compile.py
-- [ ] **unbranded bottles** (`supporting_prop`, 1 shots) — Create 'unbranded_bottles.json' in the_prop_engine/ and compile with ps2_prop_compile.py
+- [x] **unbranded_beer_bottles** (`hero_prop`, 7 shots) — Ready to use
+- [x] **round_wooden_table** (`hero_prop`, 3 shots) — Ready to use
+- [x] **dave_s_smartphone** (`hero_prop`, 2 shots) — Ready to use
+- [x] **drinking_glasses** (`hero_prop`, 2 shots) — Ready to use
+- [x] **chike_s_keys** (`supporting_prop`, 1 shots) — Ready to use
+- [x] **king_s_cream_pouch** (`supporting_prop`, 1 shots) — Ready to use
 - [x] **bar_ceiling_fan** (`supporting_prop`, 0 shots) — Ready to use
 - [x] **bar_counter_and_fridge** (`supporting_prop`, 0 shots) — Ready to use
 

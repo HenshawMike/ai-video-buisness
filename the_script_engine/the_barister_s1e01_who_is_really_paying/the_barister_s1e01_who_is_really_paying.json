@@ -155,7 +155,16 @@
 
   "linked_assets": {
     "environments": ["the_barister_interior"],
-    "props": ["bar_counter_and_fridge", "bar_ceiling_fan"],
+    "props": [
+      "bar_counter_and_fridge",
+      "bar_ceiling_fan",
+      "round_wooden_table",
+      "unbranded_beer_bottles",
+      "drinking_glasses",
+      "dave_s_smartphone",
+      "chike_s_keys",
+      "king_s_cream_pouch"
+    ],
     "motions": []
   },
 
@@ -188,7 +197,7 @@
       "shot_purpose": "Cold-open hook: ordinary drink offer turns into interrogation",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["King", "Chike", "Dave", "Bonny", "Iva"],
-      "props_in_shot": ["unbranded beer bottles", "round wooden table"],
+      "props_in_shot": ["unbranded_beer_bottles", "round_wooden_table"],
       "camera": "Warm medium wide establishing shot of all five friends around the round wooden table under the spinning 5-blade brass ceiling fan",
       "lighting_and_atmosphere": "Warm amber interior light from brass fan shades contrasting dusk-blue Nigerian street outside tall windows",
       "physical_animation": {
@@ -211,7 +220,7 @@
       "shot_purpose": "King's absurd interrogation & Dave's first roast",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["King", "Chike", "Dave"],
-      "props_in_shot": ["unbranded bottles", "Dave's smartphone"],
+      "props_in_shot": ["unbranded_beer_bottles", "dave_s_smartphone"],
       "camera": "Medium three-shot across Chike, King, and Dave leaning in from the aisle chair",
       "lighting_and_atmosphere": "Warm amber bar counter glow behind them",
       "physical_animation": {
@@ -234,7 +243,7 @@
       "shot_purpose": "Bonny & Iva jump in; King frames the beer as finance",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Bonny", "Iva", "King"],
-      "props_in_shot": ["drinking glasses"],
+      "props_in_shot": ["drinking_glasses"],
       "camera": "Medium two-shot on Bonny and Iva on the dark cushioned bench, cutting to King",
       "lighting_and_atmosphere": "Warm dusk window bounce highlighting Bonny's gold hoops and Iva's brass medallion",
       "physical_animation": {
@@ -257,7 +266,7 @@
       "shot_purpose": "King flips the spotlight onto Chike's quiet money anxiety",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["King", "Chike", "Dave"],
-      "props_in_shot": ["unbranded beer bottles"],
+      "props_in_shot": ["unbranded_beer_bottles"],
       "camera": "Over-the-shoulder from King onto Chike's face",
       "lighting_and_atmosphere": "Warm amber key light across Chike's calm face",
       "physical_animation": {
@@ -279,7 +288,7 @@
       "shot_purpose": "Dave escalates — proposes the table spending confession",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Dave", "Bonny", "King"],
-      "props_in_shot": ["round wooden table", "bottles"],
+      "props_in_shot": ["round_wooden_table", "unbranded_beer_bottles"],
       "camera": "Medium shot centered on Dave slapping the table excitedly",
       "lighting_and_atmosphere": "Warm amber glow from overhead fan",
       "physical_animation": {
@@ -301,7 +310,7 @@
       "shot_purpose": "Chike's confession — Nigerian Black Tax & buying peace",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Chike", "Bonny"],
-      "props_in_shot": ["unbranded bottle", "Chike's keys on table"],
+      "props_in_shot": ["unbranded_beer_bottles", "chike_s_keys"],
       "camera": "Medium close-up on Chike shifting his keys slightly on the table",
       "lighting_and_atmosphere": "Warm side light, grounded serious-funny mood",
       "physical_animation": {
@@ -323,7 +332,7 @@
       "shot_purpose": "Bonny exposes Dave's weekend betting slips (paying for a dream)",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Dave", "Bonny", "Iva"],
-      "props_in_shot": ["Dave's smartphone"],
+      "props_in_shot": ["dave_s_smartphone"],
       "camera": "Quick two-shot from Bonny pointing calmly toward Dave's glowing phone",
       "lighting_and_atmosphere": "Cool phone glow against warm bar amber",
       "physical_animation": {
@@ -345,7 +354,7 @@
       "shot_purpose": "Dave counter-attacks King's inflation-panic splurge",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Dave", "King", "Chike"],
-      "props_in_shot": ["King's cream pouch", "bottles"],
+      "props_in_shot": ["king_s_cream_pouch", "unbranded_beer_bottles"],
       "camera": "Medium shot on King caught off-guard while Dave grins triumphantly",
       "lighting_and_atmosphere": "Warm bar shelves glowing softly behind King",
       "physical_animation": {
@@ -367,7 +376,7 @@
       "shot_purpose": "Iva's surgical observation — nobody is crazy, everyone buys a feeling",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Iva", "Bonny", "King", "Chike", "Dave"],
-      "props_in_shot": ["drinking glasses"],
+      "props_in_shot": ["drinking_glasses"],
       "camera": "Slow subtle push-in on Iva, calm and razor-sharp, with the rest of the table going quiet",
       "lighting_and_atmosphere": "Warm golden key light on Iva's knowing half-smile",
       "physical_animation": {
@@ -388,7 +397,7 @@
       "shot_purpose": "Deadpan beat & warm Nigerian bar punchline",
       "environment_slug": "the_barister_interior",
       "characters_on_screen": ["Chike", "King", "Dave", "Bonny", "Iva"],
-      "props_in_shot": ["unbranded beer bottles", "round wooden table"],
+      "props_in_shot": ["unbranded_beer_bottles", "round_wooden_table"],
       "camera": "Wide group shot of all five friends at the table under the glowing THE BARISTER header",
       "lighting_and_atmosphere": "Rich cozy amber bar glow, evening traffic softly visible outside",
       "physical_animation": {
