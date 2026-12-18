@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "compiled_by": "ps2_keyframe_compile.py",
+  "pack_id": "AFTER_HOURS_S1E01_KEYFRAMES",
+  "series_name": "AFTER HOURS",
+  "episode_id": "S1E01",
+  "gates_passed": [
+    "GATE_1_3D_SPATIAL_LOCK",
+    "GATE_2_30_DEGREE_CUT_RULE",
+    "GATE_3_MAX_3_REFS_AUTO_PASS_PLANNER",
+    "GATE_4_WALL_FLUSH_AND_PS2_FURNITURE_LOCK",
+    "GATE_5_PS2_FIDELITY_CEILING",
+    "GATE_6_CLEAN_CINEMA_FRAME_NO_HUD",
+    "GATE_7_ANTI_CUTOUT_3D_SCENE",
+    "GATE_8_COMMERCIAL_BRAND_SAFETY"
+  ],
+  "shot_count": 6,
+  "compiled_shots": [
+    {
+      "shot_id": "S1E01_SH01",
+      "title": "The Establishing Hook",
+      "output_filename": "shot_01_establishing_hook.jpg",
+      "spatial_projection": {
+        "camera_facing": "north_east",
+        "screen_left_direction": "north",
+        "screen_right_direction": "south",
+        "background_direction": "east",
+        "screen_left_characters": [
+          "cole"
+        ],
+        "screen_right_characters": [
+          "maya",
+          "leo"
+        ],
+        "center_characters": [],
+        "ots_foreground_character": null
+      },
+      "pass_count": 2,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/cole/pics/cole_character_sheet.jpg",
+            "the_character_engine/maya/pics/maya_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "cole",
+            "maya"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH01 (The Establishing Hook).\n\nCAMERA & 3D SPATIAL LOCK:\n- Camera rig: wide_master (35mm lens, high_aisle elevation, facing north_east).\n- Screen-LEFT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Screen-RIGHT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Background directly behind subjects (EAST): adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- COLE (SCREEN-LEFT, west bench / north_window_side, faces east): 28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch.\n- MAYA (SCREEN-RIGHT, east bench / north_window_side, faces west): 27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck.\n- LEO (SCREEN-RIGHT, east bench / south_aisle_side, faces west): 25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes.\n\nACTION POSE (t=0.0s):\n- Leo reaches casually across the Formica table for the small paper check; Cole places his flat palm firmly beside the receipt looking up over his glasses; Maya holds her coffee mug watching.\n- Window/Traffic Cue: Boxy yellow PS2 city taxi and dark sedan gliding past outside the rain-streaked north window\n- Background NPC Cue: Night-shift waitress pouring coffee behind chrome counter; lone regular on far stool\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        },
+        {
+          "pass_number": 2,
+          "pass_type": "surgical_identity_lock",
+          "image_paths": [
+            "<OUTPUT_OF_PASS_1>",
+            "the_character_engine/leo/pics/leo_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "leo"
+          ],
+          "prompt": "Surgical 2-image identity lock on Pass 1. Keep EVERYTHING else in Image 1 100% IDENTICAL (camera angle, booth, table, lighting, other characters, background traffic/NPCs). ONLY update LEO (25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes) so their face, skin tone, hair, hands, and outfit match Image 2 with 100% accuracy. Authentic mid-PS2 (2003-2004) low-poly aesthetic, clean unobstructed cinema frame."
+        }
+      ],
+      "higgsfield_video_prompt": "35mm wide shot, slow smooth dolly-in toward the red-vinyl booth. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH02",
+      "title": "How We Got Here (Tight Eye-Level OTS)",
+      "output_filename": "shot_02_interrogation_ots.jpg",
+      "spatial_projection": {
+        "camera_facing": "east",
+        "screen_left_direction": "north",
+        "screen_right_direction": "south",
+        "background_direction": "east",
+        "screen_left_characters": [
+          "maya"
+        ],
+        "screen_right_characters": [
+          "leo"
+        ],
+        "center_characters": [],
+        "ots_foreground_character": "cole"
+      },
+      "pass_count": 2,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/maya/pics/maya_character_sheet.jpg",
+            "the_character_engine/leo/pics/leo_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "maya",
+            "leo"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH02 (How We Got Here (Tight Eye-Level OTS)).\n\nCAMERA & 3D SPATIAL LOCK:\n- TRUE TIGHT EYE-LEVEL 50mm OTS MEDIUM SHOT: Subjects fill 60-70% of frame chest-up; DO NOT show wide aisle floor or ceiling tiles.\n- Screen-LEFT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Screen-RIGHT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Background directly behind subjects (EAST): adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- COLE (FOREGROUND OTS EDGE, west bench / north_window_side, faces east): 28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch.\n- MAYA (SCREEN-LEFT, east bench / north_window_side, faces west): 27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck.\n- LEO (SCREEN-RIGHT, east bench / south_aisle_side, faces west): 25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes.\n\nACTION POSE (t=0.0s):\n- Maya holds her white coffee mug near her chin with a dry smirk; Leo holds a small folded diner receipt slip in exasperated disbelief; Cole's charcoal shoulder frames far-left edge.\n- Window/Traffic Cue: Rain-streaked north window visible directly beside Maya's table edge\n- Background NPC Cue: Distant quiet patron in back red booth; boxy pie case and coffee maker on right counter\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        },
+        {
+          "pass_number": 2,
+          "pass_type": "surgical_identity_lock",
+          "image_paths": [
+            "<OUTPUT_OF_PASS_1>",
+            "the_character_engine/cole/pics/cole_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "cole"
+          ],
+          "prompt": "Surgical 2-image identity lock on Pass 1. Keep EVERYTHING else in Image 1 100% IDENTICAL (camera angle, booth, table, lighting, other characters, background traffic/NPCs). ONLY update COLE (28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch) so their face, skin tone, hair, hands, and outfit match Image 2 with 100% accuracy. Authentic mid-PS2 (2003-2004) low-poly aesthetic, clean unobstructed cinema frame."
+        }
+      ],
+      "higgsfield_video_prompt": "50mm tight eye-level over-the-shoulder shot, subtle handheld breathing, gentle push-in. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH03",
+      "title": "The Neo-Noir Turn",
+      "output_filename": "shot_03_neo_noir_cole.jpg",
+      "spatial_projection": {
+        "camera_facing": "west",
+        "screen_left_direction": "south",
+        "screen_right_direction": "north",
+        "background_direction": "west",
+        "screen_left_characters": [
+          "cole"
+        ],
+        "screen_right_characters": [],
+        "center_characters": [],
+        "ots_foreground_character": null
+      },
+      "pass_count": 1,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/cole/pics/cole_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "cole"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH03 (The Neo-Noir Turn).\n\nCAMERA & 3D SPATIAL LOCK:\n- Camera rig: reverse_closeup (65mm lens, subtle_low_angle elevation, facing west).\n- Screen-LEFT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Screen-RIGHT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Background directly behind subjects (WEST): adjacent red-vinyl back booth and far rain-streaked diner window.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- COLE (SCREEN-LEFT, west bench / north_window_side, faces east): 28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch.\n\nACTION POSE (t=0.0s):\n- Cole leans forward with elbows on the Formica table, fingers steepled thoughtfully under his chin, calm Neo-Noir eye contact toward camera-right.\n- Window/Traffic Cue: Boxy dark slate-blue PS2 commuter sedan cruising past outside the rain-streaked north window on screen-right\n- Background NPC Cue: None in tight close-up frame\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        }
+      ],
+      "higgsfield_video_prompt": "65mm reverse subtle low-angle close-up, very slow creeping push-in on Cole. Dark PS2 sedan headlights sweep across his glasses. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH04",
+      "title": "The Surgical Counter-Punch",
+      "output_filename": "shot_04_rack_focus_maya.jpg",
+      "spatial_projection": {
+        "camera_facing": "east",
+        "screen_left_direction": "north",
+        "screen_right_direction": "south",
+        "background_direction": "east",
+        "screen_left_characters": [
+          "maya"
+        ],
+        "screen_right_characters": [
+          "leo"
+        ],
+        "center_characters": [],
+        "ots_foreground_character": null
+      },
+      "pass_count": 1,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/maya/pics/maya_character_sheet.jpg",
+            "the_character_engine/leo/pics/leo_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "maya",
+            "leo"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH04 (The Surgical Counter-Punch).\n\nCAMERA & 3D SPATIAL LOCK:\n- Camera rig: two_shot_tight (65mm lens, seated_eye_level elevation, facing east).\n- Screen-LEFT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Screen-RIGHT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Background directly behind subjects (EAST): adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- MAYA (SCREEN-LEFT, east bench / north_window_side, faces west): 27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck.\n- LEO (SCREEN-RIGHT, east bench / south_aisle_side, faces west): 25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes.\n\nACTION POSE (t=0.0s):\n- Maya on left leans forward sharp and perceptive with hand on her mug; Leo on right sits slumped staring awkwardly down at his mug; chunky PS2 red-vinyl booth backrest runs behind both.\n- Window/Traffic Cue: Rain-streaked north window directly beside Maya's table edge on left\n- Background NPC Cue: Back red booths and boxy diner counter with rectangular pie case behind them\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        }
+      ],
+      "higgsfield_video_prompt": "65mm tight two-shot, smooth rack-focus from slumped Leo to sharp Maya as she delivers her counter-punch. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH05",
+      "title": "The Chaos Escalation",
+      "output_filename": "shot_05_chaos_whip_pan.jpg",
+      "spatial_projection": {
+        "camera_facing": "west",
+        "screen_left_direction": "south",
+        "screen_right_direction": "north",
+        "background_direction": "west",
+        "screen_left_characters": [
+          "cole"
+        ],
+        "screen_right_characters": [
+          "maya"
+        ],
+        "center_characters": [],
+        "ots_foreground_character": "leo"
+      },
+      "pass_count": 2,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/cole/pics/cole_character_sheet.jpg",
+            "the_character_engine/maya/pics/maya_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "cole",
+            "maya"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH05 (The Chaos Escalation).\n\nCAMERA & 3D SPATIAL LOCK:\n- Camera rig: reverse_ots_group (40mm lens, seated_eye_level elevation, facing west).\n- Screen-LEFT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Screen-RIGHT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Background directly behind subjects (WEST): adjacent red-vinyl back booth and far rain-streaked diner window.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- COLE (SCREEN-LEFT, west bench / north_window_side, faces east): 28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch.\n- LEO (FOREGROUND OTS EDGE, east bench / south_aisle_side, faces west): 25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes.\n- MAYA (SCREEN-RIGHT, east bench / north_window_side, faces west): 27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck.\n\nACTION POSE (t=0.0s):\n- Cole on left bench freezes flustered mid-sip holding his mug; BOTH Leo (foreground-right aisle seat) and Maya (midground-right window seat) sit across from him.\n- Window/Traffic Cue: Boxy white PS2 delivery cargo van passing outside the rain-streaked north window on screen-right\n- Background NPC Cue: Red-vinyl back booth and checkered floor behind Cole on left\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        },
+        {
+          "pass_number": 2,
+          "pass_type": "surgical_identity_lock",
+          "image_paths": [
+            "<OUTPUT_OF_PASS_1>",
+            "the_character_engine/leo/pics/leo_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "leo"
+          ],
+          "prompt": "Surgical 2-image identity lock on Pass 1. Keep EVERYTHING else in Image 1 100% IDENTICAL (camera angle, booth, table, lighting, other characters, background traffic/NPCs). ONLY update LEO (25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes) so their face, skin tone, hair, hands, and outfit match Image 2 with 100% accuracy. Authentic mid-PS2 (2003-2004) low-poly aesthetic, clean unobstructed cinema frame."
+        }
+      ],
+      "higgsfield_video_prompt": "40mm reverse OTS on flustered Cole, then crisp movie whip-pan right across table to Leo slapping his phone down. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH06",
+      "title": "The Punchline Pull-Back",
+      "output_filename": "shot_06_punchline_pullback.jpg",
+      "spatial_projection": {
+        "camera_facing": "north_east",
+        "screen_left_direction": "north",
+        "screen_right_direction": "south",
+        "background_direction": "east",
+        "screen_left_characters": [
+          "cole"
+        ],
+        "screen_right_characters": [
+          "maya",
+          "leo"
+        ],
+        "center_characters": [],
+        "ots_foreground_character": null
+      },
+      "pass_count": 2,
+      "generation_passes": [
+        {
+          "pass_number": 1,
+          "pass_type": "base_scene_keyframe",
+          "image_paths": [
+            "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+            "the_character_engine/cole/pics/cole_character_sheet.jpg",
+            "the_character_engine/maya/pics/maya_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "cole",
+            "maya"
+          ],
+          "prompt": "Generate a 16:9 mid-PS2 (2003-2004) 3D cinematic keyframe for S1E01_SH06 (The Punchline Pull-Back).\n\nCAMERA & 3D SPATIAL LOCK:\n- Camera rig: bookend_pullback (35mm lens, high_aisle elevation, facing north_east).\n- Screen-LEFT side corresponds to NORTH (rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below).\n- Screen-RIGHT side corresponds to SOUTH (black-and-white checkered linoleum diner aisle).\n- Background directly behind subjects (EAST): adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker.\n\nLOCKED CHARACTER POSITIONS (DO NOT FLIP OR OMIT ANYONE):\n- COLE (SCREEN-LEFT, west bench / north_window_side, faces east): 28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch.\n- MAYA (SCREEN-RIGHT, east bench / north_window_side, faces west): 27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck.\n- LEO (SCREEN-RIGHT, east bench / south_aisle_side, faces west): 25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes.\n\nACTION POSE (t=0.0s):\n- Deadpan silence after Leo's dare: Leo's phone lies screen-up on the table as he grins; Maya rests her hand on her face-down phone beside a napkin; Cole sits stoically on left bench.\n- Window/Traffic Cue: Boxy silver-and-navy PS2 Night Transit Bus glowing with warm cabin light gliding past outside north window\n- Background NPC Cue: Waitress calmly wiping counter on right; older regular at far stool\n\nFURNITURE & WALL-FLUSH LOCK:\n- Table (speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs) sits FLUSH against the NORTH wall (ZERO gap, ZERO extra phantom tables).\n- Booth Seating: chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail visible continuously behind seated characters.\n\nPS2 STYLE & HARD CONSTRAINTS:\n- Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting.\n- NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh \u2014 match ENV-06-LIVE gritty PS2 fidelity 100%.\n- Clean unobstructed 16:9 cinema frame: ZERO health bars, ZERO minimaps, ZERO game HUD, ZERO readable text or brand logos."
+        },
+        {
+          "pass_number": 2,
+          "pass_type": "surgical_identity_lock",
+          "image_paths": [
+            "<OUTPUT_OF_PASS_1>",
+            "the_character_engine/leo/pics/leo_character_sheet.jpg"
+          ],
+          "anchored_characters": [
+            "leo"
+          ],
+          "prompt": "Surgical 2-image identity lock on Pass 1. Keep EVERYTHING else in Image 1 100% IDENTICAL (camera angle, booth, table, lighting, other characters, background traffic/NPCs). ONLY update LEO (25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes) so their face, skin tone, hair, hands, and outfit match Image 2 with 100% accuracy. Authentic mid-PS2 (2003-2004) low-poly aesthetic, clean unobstructed cinema frame."
+        }
+      ],
+      "higgsfield_video_prompt": "35mm wide shot, slow smooth dolly pull-back down the checkered aisle as the glowing night transit bus glides past outside. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    }
+  ]
+}

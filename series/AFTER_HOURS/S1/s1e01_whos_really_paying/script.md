@@ -35,16 +35,16 @@
 
 ---
 
-### SHOT 02 (`0:10 – 0:20`) — THE INTERROGATION BEGINS
-- **Camera Angle:** **Over-The-Shoulder (`1_seeing_2` — Over Cole's Shoulder onto Leo & Maya)** — Framed tightly past Cole's dark charcoal overshirt shoulder (foreground-left) onto Leo (midground-right) and Maya (inner-right), with the warm diner counter and waitress softly visible behind them.
-- **Why This Angle Fits:** Putting Cole's shoulder in the foreground visually frames Leo and Maya as suspects in an interrogation while letting Maya's dry side-eye land in the same frame as Leo's confusion.
+### SHOT 02 (`0:10 – 0:20`) — HOW WE GOT HERE (TIGHT EYE-LEVEL OTS SETUP & BRIDGE)
+- **Camera Angle:** **True Tight Eye-Level 50mm Over-The-Shoulder (`1_seeing_2` — Close Over Cole's Shoulder onto Leo & Maya, Chest-Up)** — Drops from Shot 01's wide aisle master straight down to seated eye-level, filling 65% of the frame with Leo and Maya from the chest up (no wide floor, no ceiling — clean 30°+ cinema cut!).
+- **Why This Angle Fits:** Instantly breaks away from the Shot 01 cold-open hook into an intimate eye-level cut that reveals the backstory of *how* they ended up in this ridiculous standoff — and bridges straight into Cole's Neo-Noir speech in Shot 03.
 - **Action & Dialogue:**
-  - *(0.0s–3.5s)* **LEO** blinks, holding the check two inches off the table.
-  - **LEO:** *(incredulous)* "Because it's twelve dollars, Cole. Not a mortgage."
-  - *(3.5s–6.5s)* **MAYA** doesn't even put her mug down; she smirks sideways over the rim.
-  - **MAYA:** *(dry, amused)* "Here we go. Background check on a cup of coffee."
-  - *(6.5s–10.0s)* **LEO** gestures back at the receipt, exasperated.
-  - **LEO:** "You always split it down to the cent — just let me get this one."
+  - *(0.0s–3.2s)* **MAYA** raises her coffee mug slightly, giving a dry look across the table to explain the chaos.
+  - **MAYA:** *(dry, deadpan)* "Two minutes ago we were just ordering coffee — until Leo touched the check."
+  - *(3.2s–7.8s)* **LEO** holds up the small folded diner receipt slip in disbelief, gesturing with his free hand.
+  - **LEO:** *(exasperated)* "Because it's twelve dollars, Cole! Last week you tracked a three-dollar tip on a spreadsheet — just let me pay!"
+  - *(7.8s–10.0s)* **MAYA** smirks sideways over her mug rim.
+  - **MAYA:** *(amused)* "Too late. You triggered the audit."
 
 ---
 

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "engine": "the_keyframe_engine",
+  "pack_id": "SERIES_S1E01_KEYFRAMES",
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "episode_id": "S1E01",
+  "aspect_ratio": "16:9",
+  "keyframe_mode": "ai_rendered_3d_scene",
+  "max_refs_per_pass": 3,
+  "era_profile": {
+    "era": "mid_ps2_2003_2004",
+    "render_fidelity": "Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm-vs-cool vertex lighting",
+    "anti_hd_drift": "NO modern HD CGI, NO raytracing, NO glossy modern furniture, NO modern golden cafe bokeh — match locked environment plate fidelity 100%",
+    "clean_cinema_frame": true,
+    "ui_overlay": []
+  },
+  "brand_safety": {
+    "logo_policy": "blank",
+    "signage_policy": "blank",
+    "subject_type": "fictional"
+  },
+  "spatial_map": {
+    "environment_id": "ENV-06-LIVE",
+    "environment_plate": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+    "wall_features": {
+      "north": "rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below",
+      "east": "adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker",
+      "south": "black-and-white checkered linoleum diner aisle",
+      "west": "adjacent red-vinyl back booth and far rain-streaked diner window"
+    },
+    "furniture_lock": {
+      "table_spec": "speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs",
+      "seating_spec": "chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail",
+      "wall_flush_side": "north",
+      "no_phantom_tables": true
+    },
+    "seat_assignments": {
+      "cole": {
+        "char_id": "AH-01",
+        "bench": "west",
+        "seat_position": "north_window_side",
+        "faces": "east",
+        "sheet": "the_character_engine/cole/pics/cole_character_sheet.jpg",
+        "visual_anchor": "28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch"
+      },
+      "maya": {
+        "char_id": "AH-02",
+        "bench": "east",
+        "seat_position": "north_window_side",
+        "faces": "west",
+        "sheet": "the_character_engine/maya/pics/maya_character_sheet.jpg",
+        "visual_anchor": "27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck"
+      },
+      "leo": {
+        "char_id": "AH-03",
+        "bench": "east",
+        "seat_position": "south_aisle_side",
+        "faces": "west",
+        "sheet": "the_character_engine/leo/pics/leo_character_sheet.jpg",
+        "visual_anchor": "25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes"
+      }
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S1E01_SH01",
+      "title": "Example Shot",
+      "output_filename": "shot_01_example.jpg",
+      "camera_rig": "wide_master",
+      "camera_elevation": "high_aisle",
+      "camera_facing": "north_east",
+      "lens_mm": 35,
+      "subject_frame_fill_pct": 40,
+      "visible_characters": ["cole", "maya", "leo"],
+      "ots_foreground_character": null,
+      "t0_action_pose": "Leo reaches across the Formica table for the small paper check while Cole rests his flat palm beside it looking up over his glasses; Maya holds her coffee mug.",
+      "window_traffic_cue": "Boxy yellow PS2 city taxi gliding past outside the rain-streaked north window",
+      "background_npc_cue": "Night-shift waitress pouring coffee behind chrome counter; lone regular at far stool",
+      "video_motion_prompt_higgsfield": "35mm wide shot, slow smooth dolly-in toward the red-vinyl booth. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    }
+  ]
+}

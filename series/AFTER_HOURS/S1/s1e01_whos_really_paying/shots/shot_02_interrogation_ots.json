@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "shot_id": "S1E01_SH02",
   "episode_id": "S1E01",
-  "title": "The Interrogation Begins",
+  "title": "How We Got Here (Tight Eye-Level OTS Bridge)",
   "duration_seconds": 10,
   "era_style": "Mid-PS2 (2003-2004) 3D cinematic cutscene — clean frame, ZERO health bars, ZERO game HUD",
   "camera_perspective": {
@@ -10,27 +10,27 @@
     "observer": "AH-01_Cole",
     "targets_in_frame": ["AH-03_Leo", "AH-02_Maya"],
     "axis_side": "aisle_side_180_locked",
-    "framing": "Over-the-shoulder (OTS) past Cole's dark charcoal shoulder on foreground-left looking across the booth at Leo (right-foreground) and Maya (inner-right)",
-    "camera_motion": "Subtle locked handheld micro-breathing (minimal drift) to keep focus tight on Leo's disbelief and Maya's dry smirk",
-    "lens_feel": "50mm cinematic OTS lens with gentle foreground shoulder softness"
+    "framing": "True tight eye-level 50mm OTS medium shot — Cole's charcoal shoulder blurred on far-left edge, Leo and Maya large chest-up filling 65% of frame, warm blurred diner counter behind",
+    "camera_motion": "Subtle intimate handheld breathing, slight gentle push-in as Leo gestures with the small receipt slip",
+    "lens_feel": "50mm eye-level cinema OTS lens (30+ degree perspective change from Shot 01 wide master)"
   },
   "environmental_motion": {
-    "window_traffic": "Warm and cool reflections from passing street headlights shift softly across the background diner wall",
-    "background_npcs": "Waitress (NPC-01) walks past behind the chrome counter carrying a coffee pot; counter regular (NPC-02) turns a page",
-    "atmosphere": "Warm interior diner lighting, faint steam curling from Maya's mug"
+    "window_traffic": "Soft passing headlight reflections drift warmly across the blurred background diner wall",
+    "background_npcs": "Soft out-of-focus movement behind the warm chrome counter",
+    "atmosphere": "Warm amber diner glow, faint steam curling from Maya's mug"
   },
   "character_blocking": {
-    "AH-01_Cole": "Foreground-left silhouette shoulder & side of head, still and composed",
-    "AH-03_Leo": "Blinks in disbelief while holding the paper check two inches above the Formica, then gestures with his free hand in exasperation",
-    "AH-02_Maya": "Keeps her mug raised near her lips, glancing sideways at Leo with a dry smirk while delivering her line without moving her shoulders"
+    "AH-01_Cole": "Softly blurred dark charcoal overshirt shoulder on far-left edge",
+    "AH-02_Maya": "Opens with dry deadpan delivery explaining how they got here, then smirks over her mug rim at 7.8s",
+    "AH-03_Leo": "Holds small folded diner receipt slip in one hand, leans forward gesturing in exasperated disbelief at 3.2s"
   },
   "audio_and_dialogue": {
-    "ambience": "Low diner hum, soft rain outside, distant refrigerator buzz",
+    "ambience": "Low diner hum, soft rain outside",
     "spoken_lines": [
-      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 0.4, "end_sec": 3.4, "delivery": "incredulous, amused disbelief", "line": "Because it's twelve dollars, Cole. Not a mortgage." },
-      { "speaker": "Maya", "voice_id": "Kore", "start_sec": 3.8, "end_sec": 6.4, "delivery": "dry, deadpan sarcasm", "line": "Here we go. Background check on a cup of coffee." },
-      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 6.7, "end_sec": 9.6, "delivery": "exasperated, gesturing at receipt", "line": "You always split it down to the cent — just let me get this one." }
+      { "speaker": "Maya", "voice_id": "Kore", "start_sec": 0.3, "end_sec": 3.1, "delivery": "dry, deadpan setup", "line": "Two minutes ago we were just ordering coffee — until Leo touched the check." },
+      { "speaker": "Leo", "voice_id": "Puck", "start_sec": 3.3, "end_sec": 7.6, "delivery": "exasperated, incredulous", "line": "Because it's twelve dollars, Cole! Last week you tracked a three-dollar tip on a spreadsheet — just let me pay!" },
+      { "speaker": "Maya", "voice_id": "Kore", "start_sec": 7.9, "end_sec": 9.7, "delivery": "amused side-eye smirk", "line": "Too late. You triggered the audit." }
     ]
   },
-  "ai_studio_video_prompt": "Mid-PS2 (2003-2004) 3D animated cinematic over-the-shoulder shot inside a 2 AM diner. Framed past Cole's dark charcoal overshirt shoulder on the far left, looking across the Formica booth table at Leo (burgundy hoodie with mustard stripes, neck headphones) and Maya (olive cropped bomber, black turtleneck, silver hoops) seated on the red vinyl bench, with the warm chrome diner counter and waitress softly visible behind them. Leo blinks in disbelief holding the paper check and says, 'Because it's twelve dollars, Cole. Not a mortgage.' Maya smirks over her coffee mug without lowering it: 'Here we go. Background check on a cup of coffee.' Leo gestures exasperatedly at the receipt: 'You always split it down to the cent — just let me get this one.' Authentic PS2 low-poly 3D facial expressions and hand gestures, subtle cinema camera breathing, ZERO health bars, ZERO game HUD."
+  "higgsfield_video_prompt": "50mm tight eye-level over-the-shoulder shot, subtle handheld breathing, gentle push-in. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame, warm amber diner light with soft passing headlight reflections drifting across the blurred counter behind them. Maya raises her coffee mug slightly and says deadpan, 'Two minutes ago we were just ordering coffee — until Leo touched the check.' Leo leans forward holding up the small folded receipt slip, gesturing exasperatedly with his free hand: 'Because it's twelve dollars, Cole! Last week you tracked a three-dollar tip on a spreadsheet — just let me pay!' Maya glances sideways at Leo with a dry smirk over her mug: 'Too late. You triggered the audit.' Crisp lip-sync, expressive eyebrows, natural hand weight, soft 2 AM rain and quiet diner hum."
 }

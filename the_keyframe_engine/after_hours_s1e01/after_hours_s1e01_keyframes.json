@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "engine": "the_keyframe_engine",
+  "pack_id": "AFTER_HOURS_S1E01_KEYFRAMES",
+  "series_id": "SER-01",
+  "series_name": "AFTER HOURS",
+  "episode_id": "S1E01",
+  "aspect_ratio": "16:9",
+  "keyframe_mode": "ai_rendered_3d_scene",
+  "max_refs_per_pass": 3,
+  "era_profile": {
+    "era": "mid_ps2_2003_2004",
+    "render_fidelity": "Authentic PlayStation 2 (2003-2004) low-poly 3D cutscene aesthetic (Silent Hill 2 / GTA San Andreas / Persona 3 era), chunky faceted low-poly geometry, muted retro 256x256/512x512 baked textures, gritty warm amber vs cool wet neon lighting",
+    "anti_hd_drift": "NO modern HD CGI, NO raytracing, NO glossy modern curved pie cases, NO modern golden cafe bokeh — match ENV-06-LIVE gritty PS2 fidelity 100%",
+    "clean_cinema_frame": true,
+    "ui_overlay": []
+  },
+  "brand_safety": {
+    "logo_policy": "blank",
+    "signage_policy": "blank",
+    "subject_type": "fictional"
+  },
+  "spatial_map": {
+    "environment_id": "ENV-06-LIVE",
+    "environment_plate": "the_environment_asset/after_hours_diner_interior/pics/establishing_shot_live_traffic.jpg",
+    "wall_features": {
+      "north": "rain-streaked rectangular PS2 diner windows looking out onto wet 2 AM neon street with passing low-poly traffic, brown wooden wainscoting below",
+      "east": "adjacent chunky red-vinyl back booth, weathered dirty-cream plaster wall, and further right the angular brown-wood & grey-top diner counter with boxy rectangular glass pie case and coffee maker",
+      "south": "black-and-white checkered linoleum diner aisle",
+      "west": "adjacent red-vinyl back booth and far rain-streaked diner window"
+    },
+    "furniture_lock": {
+      "table_spec": "speckled cream Formica tabletop with chrome edge trim, chrome napkin dispenser, salt/pepper shakers, ceramic coffee mugs",
+      "seating_spec": "chunky angular low-poly 2003 PS2 vertical-ribbed red-vinyl booth backrest with thick flat dark-wood top rail",
+      "wall_flush_side": "north",
+      "no_phantom_tables": true
+    },
+    "seat_assignments": {
+      "cole": {
+        "char_id": "AH-01",
+        "bench": "west",
+        "seat_position": "north_window_side",
+        "faces": "east",
+        "sheet": "the_character_engine/cole/pics/cole_character_sheet.jpg",
+        "visual_anchor": "28yo man, short tapered dark fade, clear rectangular glasses, open charcoal overshirt over blank white crew-neck tee, dark wristwatch"
+      },
+      "maya": {
+        "char_id": "AH-02",
+        "bench": "east",
+        "seat_position": "north_window_side",
+        "faces": "west",
+        "sheet": "the_character_engine/maya/pics/maya_character_sheet.jpg",
+        "visual_anchor": "27yo Black woman, warm rich brown skin tone, sleek dark chin-length bob, silver hoop earrings, matte olive cropped bomber jacket over blank black turtleneck"
+      },
+      "leo": {
+        "char_id": "AH-03",
+        "bench": "east",
+        "seat_position": "south_aisle_side",
+        "faces": "west",
+        "sheet": "the_character_engine/leo/pics/leo_character_sheet.jpg",
+        "visual_anchor": "25yo man, messy dark-brown hair, dark headphones resting around neck, blank burgundy hoodie with mustard-yellow sleeve stripes"
+      }
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S1E01_SH01",
+      "title": "The Establishing Hook",
+      "output_filename": "shot_01_establishing_hook.jpg",
+      "camera_rig": "wide_master",
+      "camera_elevation": "high_aisle",
+      "camera_facing": "north_east",
+      "lens_mm": 35,
+      "subject_frame_fill_pct": 40,
+      "visible_characters": ["cole", "maya", "leo"],
+      "ots_foreground_character": null,
+      "t0_action_pose": "Leo reaches casually across the Formica table for the small paper check; Cole places his flat palm firmly beside the receipt looking up over his glasses; Maya holds her coffee mug watching.",
+      "window_traffic_cue": "Boxy yellow PS2 city taxi and dark sedan gliding past outside the rain-streaked north window",
+      "background_npc_cue": "Night-shift waitress pouring coffee behind chrome counter; lone regular on far stool",
+      "video_motion_prompt_higgsfield": "35mm wide shot, slow smooth dolly-in toward the red-vinyl booth. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH02",
+      "title": "How We Got Here (Tight Eye-Level OTS)",
+      "output_filename": "shot_02_interrogation_ots.jpg",
+      "camera_rig": "tight_eye_level_ots",
+      "camera_elevation": "seated_eye_level",
+      "camera_facing": "east",
+      "lens_mm": 50,
+      "subject_frame_fill_pct": 65,
+      "visible_characters": ["cole", "maya", "leo"],
+      "ots_foreground_character": "cole",
+      "t0_action_pose": "Maya holds her white coffee mug near her chin with a dry smirk; Leo holds a small folded diner receipt slip in exasperated disbelief; Cole's charcoal shoulder frames far-left edge.",
+      "window_traffic_cue": "Rain-streaked north window visible directly beside Maya's table edge",
+      "background_npc_cue": "Distant quiet patron in back red booth; boxy pie case and coffee maker on right counter",
+      "video_motion_prompt_higgsfield": "50mm tight eye-level over-the-shoulder shot, subtle handheld breathing, gentle push-in. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH03",
+      "title": "The Neo-Noir Turn",
+      "output_filename": "shot_03_neo_noir_cole.jpg",
+      "camera_rig": "reverse_closeup",
+      "camera_elevation": "subtle_low_angle",
+      "camera_facing": "west",
+      "lens_mm": 65,
+      "subject_frame_fill_pct": 60,
+      "visible_characters": ["cole"],
+      "ots_foreground_character": null,
+      "t0_action_pose": "Cole leans forward with elbows on the Formica table, fingers steepled thoughtfully under his chin, calm Neo-Noir eye contact toward camera-right.",
+      "window_traffic_cue": "Boxy dark slate-blue PS2 commuter sedan cruising past outside the rain-streaked north window on screen-right",
+      "background_npc_cue": "None in tight close-up frame",
+      "video_motion_prompt_higgsfield": "65mm reverse subtle low-angle close-up, very slow creeping push-in on Cole. Dark PS2 sedan headlights sweep across his glasses. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH04",
+      "title": "The Surgical Counter-Punch",
+      "output_filename": "shot_04_rack_focus_maya.jpg",
+      "camera_rig": "two_shot_tight",
+      "camera_elevation": "seated_eye_level",
+      "camera_facing": "east",
+      "lens_mm": 65,
+      "subject_frame_fill_pct": 70,
+      "visible_characters": ["maya", "leo"],
+      "ots_foreground_character": null,
+      "t0_action_pose": "Maya on left leans forward sharp and perceptive with hand on her mug; Leo on right sits slumped staring awkwardly down at his mug; chunky PS2 red-vinyl booth backrest runs behind both.",
+      "window_traffic_cue": "Rain-streaked north window directly beside Maya's table edge on left",
+      "background_npc_cue": "Back red booths and boxy diner counter with rectangular pie case behind them",
+      "video_motion_prompt_higgsfield": "65mm tight two-shot, smooth rack-focus from slumped Leo to sharp Maya as she delivers her counter-punch. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH05",
+      "title": "The Chaos Escalation",
+      "output_filename": "shot_05_chaos_whip_pan.jpg",
+      "camera_rig": "reverse_ots_group",
+      "camera_elevation": "seated_eye_level",
+      "camera_facing": "west",
+      "lens_mm": 40,
+      "subject_frame_fill_pct": 60,
+      "visible_characters": ["cole", "leo", "maya"],
+      "ots_foreground_character": "leo",
+      "t0_action_pose": "Cole on left bench freezes flustered mid-sip holding his mug; BOTH Leo (foreground-right aisle seat) and Maya (midground-right window seat) sit across from him.",
+      "window_traffic_cue": "Boxy white PS2 delivery cargo van passing outside the rain-streaked north window on screen-right",
+      "background_npc_cue": "Red-vinyl back booth and checkered floor behind Cole on left",
+      "video_motion_prompt_higgsfield": "40mm reverse OTS on flustered Cole, then crisp movie whip-pan right across table to Leo slapping his phone down. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    },
+    {
+      "shot_id": "S1E01_SH06",
+      "title": "The Punchline Pull-Back",
+      "output_filename": "shot_06_punchline_pullback.jpg",
+      "camera_rig": "bookend_pullback",
+      "camera_elevation": "high_aisle",
+      "camera_facing": "north_east",
+      "lens_mm": 35,
+      "subject_frame_fill_pct": 40,
+      "visible_characters": ["cole", "maya", "leo"],
+      "ots_foreground_character": null,
+      "t0_action_pose": "Deadpan silence after Leo's dare: Leo's phone lies screen-up on the table as he grins; Maya rests her hand on her face-down phone beside a napkin; Cole sits stoically on left bench.",
+      "window_traffic_cue": "Boxy silver-and-navy PS2 Night Transit Bus glowing with warm cabin light gliding past outside north window",
+      "background_npc_cue": "Waitress calmly wiping counter on right; older regular at far stool",
+      "video_motion_prompt_higgsfield": "35mm wide shot, slow smooth dolly pull-back down the checkered aisle as the glowing night transit bus glides past outside. Authentic mid-PS2 3D cutscene animation, clean unobstructed cinema frame."
+    }
+  ]
+}
